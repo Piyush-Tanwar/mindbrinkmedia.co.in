@@ -1,0 +1,29 @@
+district,pop,sc,st,quota,seats,sc_quota,st_quota,sc_seats,st_seats_by_share,status,st_seats,order,first_no,slug,plans
+Alluri Sitharama Raju,604047,4154,547951,3.241,3,0.022,3.001,0,3,Plans ready,3,5.0,39,alluri_sitharama_raju,5
+Anakapalli,1726998,158060,47975,9.267,9,0.84,0.263,1,0,Plans ready,0,6.0,42,anakapalli,6
+Ananthapuramu,2241105,334142,70161,12.026,12,1.776,0.384,2,1,Plans ready,0,24.0,216,ananthapuramu,6
+Annamayya,1422605,166664,43181,7.634,8,0.886,0.237,1,0,Plans ready,0,26.0,240,annamayya,6
+Bapatla,1290893,281212,65100,6.927,7,1.495,0.357,1,0,Plans ready,0,16.0,136,bapatla,6
+Chittoor,1643224,361461,44367,8.818,9,1.921,0.243,2,0,Plans ready,0,28.0,258,chittoor,6
+Dr. B.R. Ambedkar Konaseema,1453149,385271,11506,7.798,8,2.048,0.063,2,0,Plans ready,0,8.0,62,dr_b_r_ambedkar_konaseema,6
+East Godavari,2098276,407831,21677,11.26,11,2.168,0.119,2,0,Plans ready,0,9.0,70,east_godavari,6
+Eluru,1999182,449266,120533,10.728,11,2.388,0.66,2,1,Plans ready,1,12.0,93,eluru,6
+Guntur,2091075,405925,69017,11.221,11,2.157,0.378,2,0,Plans ready,0,15.0,125,guntur,6
+Kakinada,2092374,331103,30803,11.228,11,1.76,0.169,2,0,Plans ready,0,7.0,51,kakinada,6
+Krishna,1735079,346989,37716,9.311,9,1.844,0.207,2,0,Plans ready,0,13.0,104,krishna,6
+Kurnool,2271686,398154,30047,12.19,12,2.116,0.165,2,0,Plans ready,0,23.0,204,kurnool,6
+Markapuram,1142313,243353,47224,6.13,6,1.293,0.259,1,0,Plans ready,0,19.0,163,markapuram,6
+NTR,2218591,406350,82101,11.905,12,2.16,0.45,2,1,Plans ready,0,14.0,113,ntr,6
+Nandyal,1781777,339791,52784,9.561,10,1.806,0.289,2,0,Plans ready,0,22.0,194,nandyal,6
+Palnadu,2041723,375554,141944,10.956,11,1.996,0.778,2,1,Plans ready,2,17.0,143,palnadu,6
+Parvathipuram Manyam,925340,110169,260419,4.966,5,0.586,1.426,1,2,Plans ready,3,2.0,13,parvathipuram_manyam,6
+Polavaram,349913,19634,240729,1.878,2,0.104,1.319,0,1,Plans ready,2,10.0,81,polavaram,5
+Prakasam,1719257,439224,74949,9.226,9,2.334,0.411,2,1,Plans ready,0,18.0,154,prakasam,1
+Sri Potti Sriramulu Nellore,2416887,497209,224882,12.969,13,2.643,1.232,3,1,Plans ready,3,20.0,169,sri_potti_sriramulu_nellore,6
+Sri Sathya Sai,1840043,248993,83966,9.874,10,1.323,0.46,1,1,Plans ready,0,27.0,248,sri_sathya_sai,6
+Srikakulam,2191437,185890,94371,11.76,12,0.988,0.517,1,1,Plans ready,1,1.0,1,srikakulam,6
+Tirupati,2240277,516319,157676,12.022,12,2.744,0.864,3,1,Plans ready,0,25.0,228,tirupati,6
+Visakhapatnam,1959544,167272,22574,10.515,11,0.889,0.124,1,0,Plans ready,0,4.0,28,visakhapatnam,6
+Vizianagaram,1930811,207333,46884,10.361,10,1.102,0.257,1,0,Plans ready,0,3.0,18,vizianagaram,6
+West Godavari,1844898,302836,16926,9.9,10,1.61,0.093,2,0,Plans ready,0,11.0,83,west_godavari,6
+Y.S.R. Kadapa,2297097,376489,50942,12.327,12,2.001,0.279,2,0,Plans ready,0,21.0,182,y_s_r_kadapa,1

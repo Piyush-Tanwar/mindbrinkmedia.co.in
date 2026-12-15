@@ -1,0 +1,322 @@
+vid,village,type,part,mandal,pop,sc,st,old_ac,P0,R1,moved_R1,R2,moved_R2,R3,moved_R3,R4,moved_R4,R5,moved_R5,R6,moved_R6
+11-28-546-04961-802961#p1,Tadepalligudem,Town,"city part 1 of 5 (equal population, no ward map)",Tadepalligudem,22037,2486,251,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-802961#p2,Tadepalligudem,Town,"city part 2 of 5 (equal population, no ward map)",Tadepalligudem,22037,2486,251,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-802961#p3,Tadepalligudem,Town,"city part 3 of 5 (equal population, no ward map)",Tadepalligudem,22037,2486,251,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-802961#p4,Tadepalligudem,Town,"city part 4 of 5 (equal population, no ward map)",Tadepalligudem,22037,2486,251,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-802961#p5,Tadepalligudem,Town,"city part 5 of 5 (equal population, no ward map)",Tadepalligudem,22037,2486,251,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04972-802963#p1,Tanuku,Town,"city part 1 of 4 (equal population, no ward map)",Tanuku,21604,2260,212,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04972-802963#p2,Tanuku,Town,"city part 2 of 4 (equal population, no ward map)",Tanuku,21604,2260,212,Tanuku,61,2,0,2,0,2,0,2,0,2,0,4,1
+11-28-546-04972-802963#p3,Tanuku,Town,"city part 3 of 4 (equal population, no ward map)",Tanuku,21604,2260,212,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04972-802963#p4,Tanuku,Town,"city part 4 of 4 (equal population, no ward map)",Tanuku,21604,2260,212,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04984-802964#p1,Bhimavaram,Town,"city part 1 of 7 (equal population, no ward map)",Bhimavaram,23417,2450,231,Bhimavaram,59,9,0,7,0,9,0,7,0,7,0,6,0
+11-28-546-04984-802964#p2,Bhimavaram,Town,"city part 2 of 7 (equal population, no ward map)",Bhimavaram,23417,2450,231,Bhimavaram,59,9,0,7,0,9,0,7,0,7,0,6,0
+11-28-546-04984-802964#p3,Bhimavaram,Town,"city part 3 of 7 (equal population, no ward map)",Bhimavaram,23417,2450,231,Bhimavaram,59,7,0,7,0,7,0,7,0,7,0,6,0
+11-28-546-04984-802964#p4,Bhimavaram,Town,"city part 4 of 7 (equal population, no ward map)",Bhimavaram,23417,2450,231,Bhimavaram,59,7,0,7,0,7,0,7,0,7,0,6,0
+11-28-546-04984-802964#p5,Bhimavaram,Town,"city part 5 of 7 (equal population, no ward map)",Bhimavaram,23417,2450,231,Bhimavaram,59,9,0,7,0,9,0,7,0,7,0,6,0
+11-28-546-04984-802964#p6,Bhimavaram,Town,"city part 6 of 7 (equal population, no ward map)",Bhimavaram,23417,2450,231,Bhimavaram,59,9,0,7,0,9,0,7,0,7,0,6,0
+11-28-546-04984-802964#p7,Bhimavaram,Town,"city part 7 of 7 (equal population, no ward map)",Bhimavaram,23417,2450,231,Bhimavaram,59,5,0,7,0,5,0,7,0,7,0,6,0
+11-28-546-04987-802965#p1,Narasapur,Town,"city part 1 of 3 (equal population, no ward map)",Narasapuram,21784,3304,325,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-802965#p2,Narasapur,Town,"city part 2 of 3 (equal population, no ward map)",Narasapuram,21784,3304,325,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-802965#p3,Narasapur,Town,"city part 3 of 3 (equal population, no ward map)",Narasapuram,21784,3304,325,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04961-588319,Veerampalem,Village,,Tadepalligudem,4316,1382,42,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588321,Kommugudem,Village,,Tadepalligudem,5074,1974,4,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588322,Apparaopeta,Village,,Tadepalligudem,7998,1566,103,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588323,Kadiyedda,Village,,Tadepalligudem,7478,1408,115,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588324,Jaggannapeta,Village,,Tadepalligudem,2283,524,78,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588325,Venkatramannagudem,Village,,Tadepalligudem,2942,315,38,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588326,Tadepalle,Village,,Tadepalligudem,11081,1938,197,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588327,Kondruprolu,Village,,Tadepalligudem,5349,810,90,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588328,Padala,Village,,Tadepalligudem,2446,864,0,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588330,Arugolanu,Village,,Tadepalligudem,10580,1815,44,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588331,Madhavaram,Village,,Tadepalligudem,6509,2350,94,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588332,Jagannadhapuram,Village,,Tadepalligudem,7862,1683,203,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588333,Nandamuru,Village,,Tadepalligudem,1505,442,12,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588334,Arulla,Village,,Tadepalligudem,970,542,0,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588335,Nawabpalem,Village,,Tadepalligudem,2711,633,4,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04961-588336,Krishnayapalem,Village,,Tadepalligudem,2874,717,27,Tadepalligudem,62,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-546-04969-588490,Jatlapalem,Village,,Pentapadu,4304,1021,0,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588492,Padamara Vipparru,Village,,Pentapadu,5403,549,45,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588493,Parimella,Village,,Pentapadu,2728,705,18,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588494,Yanalapalle,Village,,Pentapadu,1156,515,8,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588495,Umamaheswaram,Village,,Pentapadu,1198,677,0,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588496,Pentapadu,Village,,Pentapadu,12889,1944,53,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588497,Devaracheruvukhandrika,Village,,Pentapadu,518,265,10,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588498,Kaspapentapadu,Village,,Pentapadu,3326,666,10,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588499,Akuteegapadu,Village,,Pentapadu,2124,817,25,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588500,Mudunuru,Village,,Pentapadu,2538,681,8,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588501,Darsiparru R,Village,,Pentapadu,4330,668,6,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588502,Prathipadu,Village,,Pentapadu,5080,1278,22,Tadepalligudem,62,2,1,2,1,2,1,2,1,2,1,3,0
+11-28-546-04969-588503,Alampuram,Village,,Pentapadu,5751,920,68,Tadepalligudem,62,2,1,2,1,2,1,2,1,2,1,3,0
+11-28-546-04969-588504,Racharla,Village,,Pentapadu,2450,614,0,Tadepalligudem,62,2,1,2,1,2,1,2,1,2,1,3,0
+11-28-546-04969-588505,Vallurupalle,Village,,Pentapadu,2499,793,14,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588506,Bodapadu,Village,,Pentapadu,1197,40,21,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588507,Ravipadu,Village,,Pentapadu,3395,454,34,Tadepalligudem,62,2,1,2,1,2,1,2,1,2,1,3,0
+11-28-546-04969-588508,B Kondepadu,Village,,Pentapadu,2686,480,12,Tadepalligudem,62,2,1,2,1,2,1,2,1,2,1,3,0
+11-28-546-04969-588509,Korumilli,Village,,Pentapadu,1452,398,0,Tadepalligudem,62,2,1,2,1,2,1,2,1,2,1,3,0
+11-28-546-04969-588510,Chintapalle,Village,,Pentapadu,1297,611,7,Tadepalligudem,62,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-546-04969-588511,Meena Valluru,Village,,Pentapadu,4137,569,20,Tadepalligudem,62,3,0,3,0,2,1,3,0,3,0,3,0
+11-28-546-04972-588541,Konala,Village,,Tanuku,2098,711,42,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04972-588542,Muddapuram,Village,,Tanuku,2873,677,21,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04972-588543,Duvva,Village,,Tanuku,13596,1545,116,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04972-588544,Tetali,Village,,Tanuku,7215,1644,49,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04972-588545,Pydiparru,Village,,Tanuku,10089,1022,79,Tanuku,61,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-546-04972-588547,Velpuru,Village,,Tanuku,22768,2905,104,Tanuku,61,2,0,2,0,2,0,2,0,2,0,4,1
+11-28-546-04972-588548,Komaravaram,Village,,Tanuku,3474,580,0,Tanuku,61,2,0,2,0,2,0,2,0,2,0,4,1
+11-28-546-04973-588549,Tirupatipuram,Village,,Attili,3329,227,35,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588550,Varighedu,Village,,Attili,4133,617,17,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588551,Gummampadu,Village,,Attili,1895,603,1,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588552,Ballipadu,Village,,Attili,4116,539,10,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588553,Attili,Village,,Attili,25004,2687,409,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588554,Pali,Village,,Attili,2628,179,19,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588555,Manchili,Village,,Attili,5422,917,35,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588556,Paluru,Village,,Attili,2887,902,93,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588557,Kommara,Village,,Attili,2859,822,43,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588558,Eduru,Village,,Attili,2323,715,0,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588559,Kanchumarru,Village,,Attili,2087,578,5,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588560,Skinnerapuram,Village,,Attili,2035,605,9,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588561,Unikili,Village,,Attili,5386,1096,17,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04973-588562,Aravalli,Village,,Attili,4777,703,14,Tanuku,61,5,0,3,0,5,0,3,0,3,0,2,0
+11-28-546-04974-588563,Jagannadhapuram,Village,,Ganapavaram,1207,167,56,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588564,Chinaramachandrapuram,Village,,Ganapavaram,1516,25,15,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588565,Saripalle,Village,,Ganapavaram,4203,316,91,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588566,Ganapavaram,Village,,Ganapavaram,11749,1836,72,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588567,Kommara,Village,,Ganapavaram,3260,266,3,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588568,Velagapalle,Village,,Ganapavaram,664,165,11,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588569,Varadarajapuram,Village,,Ganapavaram,1209,348,4,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588570,Kothapalle,Village,,Ganapavaram,1217,543,3,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588571,Ardhavaram,Village,,Ganapavaram,3627,1217,8,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588572,Jallikakinada,Village,,Ganapavaram,1657,827,12,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588573,Muggula,Village,,Ganapavaram,1400,217,7,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588574,Valluru,Village,,Ganapavaram,1423,361,14,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588575,Veereswarapuram,Village,,Ganapavaram,715,296,0,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588576,Vakapalle,Village,,Ganapavaram,1350,162,22,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588577,Cherukuganuma Agraharam,Village,,Ganapavaram,2323,0,12,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588578,Kasipadu,Village,,Ganapavaram,2311,818,10,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588579,Pippara,Village,,Ganapavaram,7719,2194,65,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588580,Komarru,Village,,Ganapavaram,2393,347,11,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588581,Dasulakumudavalli,Village,,Ganapavaram,986,132,22,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588582,Moyyeru,Village,,Ganapavaram,3392,940,48,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588583,Mupparthipadu,Village,,Ganapavaram,1551,456,32,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588584,Venkatrajapuram,Village,,Ganapavaram,1029,467,52,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588585,Agraharagopavaram,Village,,Ganapavaram,1558,602,2,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588586,Kesavaram,Village,,Ganapavaram,4875,785,78,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04974-588587,Seethalamkonde Padu,Village,,Ganapavaram,1629,154,12,Ungutur,63,3,0,4,0,3,0,4,0,4,0,3,0
+11-28-546-04975-588588,Kolleru,Village,,Akividu,154,0,0,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588589,Pedakapavaram,Village,,Akividu,4440,465,19,Undi,60,7,0,4,0,7,0,4,0,4,0,3,1
+11-28-546-04975-588590,Chinakapavaram,Village,,Akividu,3111,30,8,Undi,60,7,0,4,0,7,0,4,0,4,0,3,1
+11-28-546-04975-588591,Gummuluru,Village,,Akividu,4346,456,5,Undi,60,7,0,4,0,7,0,4,0,4,0,3,1
+11-28-546-04975-588592,Taratava,Village,,Akividu,640,53,11,Undi,60,7,0,4,0,7,0,4,0,4,0,3,1
+11-28-546-04975-588593,Kollaparru,Village,,Akividu,2894,156,8,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588594,Siddapuram,Village,,Akividu,6312,114,3,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588595,Dharmapuram,Village,,Akividu,1010,300,9,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588596,Madivada,Village,,Akividu,6896,132,7,Undi,60,7,0,4,0,7,0,4,0,4,0,3,1
+11-28-546-04975-588597,Ajjamuru,Village,,Akividu,1811,313,7,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588598,Akividu,Village,,Akividu,24506,2533,786,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588599,Dumpagadapa,Village,,Akividu,5467,160,18,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588600,A I Bheemavaram,Village,,Akividu,4554,214,10,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588601,Cherukumilli,Village,,Akividu,3750,33,5,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04975-588602,Kuppanapudi,Village,,Akividu,3998,420,6,Undi,60,7,0,4,0,7,0,4,0,4,0,7,0
+11-28-546-04976-588603,Kaligotla,Village,,Undi,2025,104,21,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588604,Aredu,Village,,Undi,1104,124,59,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588605,Panduvva,Village,,Undi,2455,635,5,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588606,Panduvvakhandrika,Village,,Undi,243,0,7,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588607,Unudurru,Village,,Undi,2079,704,23,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588608,Yendagandi,Village,,Undi,5892,1117,35,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588609,Uppuluru,Village,,Undi,3160,186,14,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588610,Chilukuru,Village,,Undi,2127,164,4,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588611,Kolamuru,Village,,Undi,3298,612,19,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588612,Pamulaparru,Village,,Undi,2099,81,328,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588613,Arthamuru,Village,,Undi,1927,25,30,Undi,60,3,0,4,1,3,0,4,1,4,1,3,0
+11-28-546-04976-588614,Cherukuwada,Village,,Undi,5639,954,131,Undi,60,3,0,9,0,3,0,9,0,9,0,7,1
+11-28-546-04976-588615,Kalisipudi,Village,,Undi,1560,83,4,Undi,60,3,0,9,0,3,0,9,0,9,0,7,1
+11-28-546-04976-588616,Undi,Village,,Undi,15322,1650,332,Undi,60,3,0,9,0,3,0,9,0,9,0,3,0
+11-28-546-04976-588617,Pedapulleru,Village,,Undi,2919,95,14,Undi,60,3,0,9,0,3,0,9,0,9,0,7,1
+11-28-546-04976-588618,Chinapulluru,Village,,Undi,1403,419,0,Undi,60,3,0,9,0,3,0,9,0,9,0,7,1
+11-28-546-04976-588619,Vandrum,Village,,Undi,2393,492,35,Undi,60,3,0,9,0,3,0,9,0,9,0,7,1
+11-28-546-04976-588620,Narasimharajapura Agraharam,Village,,Undi,3156,528,65,Undi,60,3,0,9,0,3,0,9,0,9,0,7,1
+11-28-546-04976-588621,Velivarru,Village,,Undi,1234,6,24,Undi,60,3,0,4,1,3,0,4,1,4,1,7,1
+11-28-546-04976-588622,Mahadevapatnam,Village,,Undi,6014,665,31,Undi,60,3,0,4,1,3,0,4,1,4,1,7,1
+11-28-546-04977-588623,Garagaparru,Village,,Palacoderu,5092,852,42,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588624,Mypa,Village,,Palacoderu,980,204,0,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588625,Korukollu,Village,,Palacoderu,3478,878,138,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588626,Mogallu,Village,,Palacoderu,7102,1102,119,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588627,Kondepudi,Village,,Palacoderu,1294,48,19,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588628,Vendra Agraharam,Village,,Palacoderu,599,0,0,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588629,Vendra,Village,,Palacoderu,4122,645,26,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588630,Palakoderu,Village,,Palacoderu,6701,1499,4,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588631,Gollalakoderu,Village,,Palacoderu,4506,354,45,Undi,60,5,0,7,1,5,0,6,0,6,0,9,0
+11-28-546-04977-588632,Kumudavalli,Village,,Palacoderu,4236,146,15,Undi,60,5,0,7,1,5,0,6,0,6,0,9,0
+11-28-546-04977-588633,Vissakoderu,Village,,Palacoderu,9204,1390,110,Undi,60,5,0,7,1,5,0,6,0,6,0,9,0
+11-28-546-04977-588634,Goraganamudi,Village,,Palacoderu,2122,696,4,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588635,Pennada Agraharam,Village,,Palacoderu,5603,555,38,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04977-588636,Srungavruksham,Village,,Palacoderu,11080,2839,46,Undi,60,5,0,6,0,5,0,6,0,6,0,9,0
+11-28-546-04978-588637,Somarajuillindalaparru,Village,,Penumantra,2512,321,9,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588638,Mallipudi,Village,,Penumantra,3045,786,16,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588639,Nattarameswaram,Village,,Penumantra,2657,417,26,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588640,Juttiga,Village,,Penumantra,3201,365,25,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588641,Penumantra,Village,,Penumantra,10658,2204,39,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588642,Mamuduru,Village,,Penumantra,4487,448,33,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588643,Polamuru,Village,,Penumantra,6170,1045,43,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588644,Bhatlamagutur,Village,,Penumantra,1540,807,5,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588645,Alamuru,Village,,Penumantra,3857,1021,11,Achanta,56,4,1,6,0,4,1,5,1,5,1,4,0
+11-28-546-04978-588646,Koyyetipadu,Village,,Penumantra,1405,582,22,Achanta,56,4,1,6,0,4,1,5,1,5,1,4,0
+11-28-546-04978-588647,Satyavaram,Village,,Penumantra,1682,671,7,Achanta,56,4,1,6,0,4,1,5,1,5,1,4,0
+11-28-546-04978-588648,Neggipudi,Village,,Penumantra,4679,475,6,Achanta,56,4,1,6,0,4,1,5,1,5,1,4,0
+11-28-546-04978-588649,Marteru,Village,,Penumantra,7527,1226,20,Achanta,56,4,1,6,0,4,1,5,1,5,1,4,0
+11-28-546-04978-588650,Velagaleru,Village,,Penumantra,2193,444,2,Achanta,56,4,1,6,0,4,1,5,1,5,1,4,0
+11-28-546-04978-588651,Oduru,Village,,Penumantra,2124,1067,24,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04978-588652,Nelamuru,Village,,Penumantra,2416,901,19,Achanta,56,6,0,6,0,6,0,6,0,6,0,4,0
+11-28-546-04979-588653,Relangi,Village,,Iragavaram,14559,2503,120,Tanuku,61,5,0,3,0,5,0,3,0,3,0,4,0
+11-28-546-04979-588654,Kavalipuram,Village,,Iragavaram,2632,376,84,Tanuku,61,5,0,3,0,5,0,3,0,3,0,4,0
+11-28-546-04979-588655,Goteru,Village,,Iragavaram,2254,275,5,Tanuku,61,5,0,3,0,5,0,3,0,3,0,4,0
+11-28-546-04979-588656,Kakulaillindalaparru,Village,,Iragavaram,4637,879,49,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588657,Surampudi,Village,,Iragavaram,1724,400,5,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588658,Rapaka,Village,,Iragavaram,1768,463,7,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588659,Thurupuvipparru,Village,,Iragavaram,5093,401,26,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588660,Kannayakumudavalli,Village,,Iragavaram,1242,405,28,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588661,Repakakhandrika,Village,,Iragavaram,827,0,0,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588662,Pekeru,Village,,Iragavaram,4436,437,12,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588663,Itempudi,Village,,Iragavaram,1241,146,0,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588664,Eletipadu,Village,,Iragavaram,1852,94,31,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588665,Garuvuguntakhandrika,Village,,Iragavaram,572,161,0,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588666,Iragavaram,Village,,Iragavaram,9568,1442,52,Tanuku,61,5,0,3,0,5,0,3,0,3,0,4,0
+11-28-546-04979-588667,Kothapadu,Village,,Iragavaram,1565,250,5,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588668,Ogidi,Village,,Iragavaram,1803,750,15,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588669,Inaparru,Village,,Iragavaram,2234,369,0,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588670,Kantheru,Village,,Iragavaram,2665,761,7,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588671,Podalada,Village,,Iragavaram,891,229,0,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588672,Kathavapadu,Village,,Iragavaram,1708,448,0,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04979-588673,Kakileru,Village,,Iragavaram,2560,797,39,Tanuku,61,4,1,3,0,4,1,3,0,3,0,4,0
+11-28-546-04980-588674,Cherukuwada,Village,,Penugonda,7391,1737,212,Achanta,56,4,0,3,1,4,0,3,1,3,1,4,1
+11-28-546-04980-588675,Vadali,Village,,Penugonda,5705,985,32,Achanta,56,4,0,3,1,4,0,3,1,3,1,4,1
+11-28-546-04980-588676,Sidhantham,Village,,Penugonda,13188,2391,125,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588677,Ilaparru,Village,,Penugonda,2872,1187,11,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588678,Ramannapalem,Village,,Penugonda,3059,210,3,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588679,Munamarru,Village,,Penugonda,1204,50,0,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588680,Venkatramapuram,Village,,Penugonda,1412,628,0,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588681,Penugonda,Village,,Penugonda,16038,1798,63,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588682,Kothalaparru,Village,,Penugonda,2327,553,8,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588683,Tamarada,Village,,Penugonda,1823,244,14,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588684,Deva,Village,,Penugonda,2946,1265,18,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588685,Mulaparru,Village,,Penugonda,4669,2092,2,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588686,Nadipudi,Village,,Penugonda,3342,600,9,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04980-588687,Chinamallam,Village,,Penugonda,3341,683,73,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588688,Achanta,Village,,Achanta,19507,3429,95,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588689,Kodamanchili,Village,,Achanta,6151,2353,23,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588690,Pedamallam,Village,,Achanta,3278,1780,7,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588691,Koderu,Village,,Achanta,1729,392,9,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588692,Kandaravalli,Village,,Achanta,1049,228,0,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588693,Karugorumilli,Village,,Achanta,3243,1288,63,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588694,Penumanchili,Village,,Achanta,3924,1603,48,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588695,Achanta Vemavaram,Village,,Achanta,7566,1601,42,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588696,Valluru,Village,,Achanta,8962,1946,81,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04981-588697,Bhimalapuram,Village,,Achanta,5302,1539,6,Achanta,56,4,0,5,0,4,0,5,0,5,0,5,0
+11-28-546-04983-588712,Andaluru,Village,,Veeravasaram,2298,903,16,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588713,Navuduru,Village,,Veeravasaram,3218,980,36,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588714,Konithiwada,Village,,Veeravasaram,8537,605,140,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588715,Nelapogula,Village,,Veeravasaram,1111,417,0,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588716,Madugupolavaram,Village,,Veeravasaram,1920,413,13,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588717,Rayakuduru,Village,,Veeravasaram,8883,1337,60,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588718,Panjavemavaram,Village,,Veeravasaram,1561,353,6,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588719,Tholeru,Village,,Veeravasaram,5765,983,42,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588720,Thokalapudi,Village,,Veeravasaram,1902,428,0,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588721,Veeravasaram,Village,,Veeravasaram,21718,4546,361,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588722,Machipuri,Village,,Veeravasaram,5314,1123,28,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588723,Machipuripalem,Village,,Veeravasaram,875,347,0,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588724,Mentepudi,Village,,Veeravasaram,723,157,0,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04983-588725,Bobbanapalle,Village,,Veeravasaram,1087,366,38,Bhimavaram,59,6,0,6,0,6,0,6,0,6,0,10,0
+11-28-546-04984-588726,Annavaram,Village,,Bhimavaram,1396,96,19,Bhimavaram,59,7,0,7,0,7,0,7,0,7,0,6,0
+11-28-546-04984-588727,Narasimhapuram,Village,,Bhimavaram,2075,331,50,Bhimavaram,59,7,0,7,0,7,0,7,0,7,0,6,0
+11-28-546-04984-588728,Kovvada,Village,,Bhimavaram,2861,216,5,Bhimavaram,59,7,0,7,0,7,0,7,0,7,0,6,0
+11-28-546-04984-588731,Taderu,Village,,Bhimavaram,3666,282,27,Bhimavaram,59,9,0,10,0,9,0,10,0,10,0,9,0
+11-28-546-04984-588732,Yenamadurru,Village,,Bhimavaram,3878,472,20,Bhimavaram,59,9,0,10,0,9,0,10,0,10,0,9,0
+11-28-546-04984-588733,Komarada,Village,,Bhimavaram,2289,65,69,Bhimavaram,59,9,0,10,0,9,0,10,0,10,0,9,0
+11-28-546-04984-588734,Anakoderu,Village,,Bhimavaram,5697,328,12,Bhimavaram,59,9,0,9,0,9,0,9,0,9,0,7,0
+11-28-546-04984-588735,Losarigutlapadu,Village,,Bhimavaram,22831,1545,75,Bhimavaram,59,9,0,9,0,9,0,9,0,9,0,7,0
+11-28-546-04984-588736,Dirusumarru,Village,,Bhimavaram,8645,339,55,Bhimavaram,59,9,0,10,0,9,0,10,0,10,0,9,0
+11-28-546-04984-588737,Bethapudi,Village,,Bhimavaram,3326,678,26,Bhimavaram,59,9,0,10,0,9,0,10,0,10,0,9,0
+11-28-546-04984-588738,Tundurru,Village,,Bhimavaram,5418,739,64,Bhimavaram,59,9,0,10,0,9,0,10,0,10,0,9,0
+11-28-546-04984-588739,Vempa,Village,,Bhimavaram,6892,2136,22,Bhimavaram,59,9,0,10,0,9,0,10,0,10,0,9,0
+11-28-546-04985-588740,Elurupadu,Village,,Kalla,9423,345,169,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588741,Kallakuru,Village,,Kalla,3973,76,16,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588742,Prathallameraka,Village,,Kalla,1151,152,8,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588743,Kalavapudi,Village,,Kalla,7982,314,55,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588744,Doddanapudi,Village,,Kalla,6066,400,35,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588745,Kalla,Village,,Kalla,6853,599,96,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588746,Kolanapalle,Village,,Kalla,3296,152,21,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588747,Seesali,Village,,Kalla,4896,196,22,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588748,Jakkaram,Village,,Kalla,2049,269,2,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588749,Pedamiram,Village,,Kalla,5778,408,21,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588750,Vempadu,Village,,Kalla,2370,394,1,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588751,Kopalle,Village,,Kalla,4431,339,65,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04985-588752,Bondada,Village,,Kalla,9850,589,83,Undi,60,7,0,9,0,7,0,9,0,9,0,7,0
+11-28-546-04986-588753,Kalipatnam,Village,,Mogalthur,11839,944,47,Narasapuram,58,9,1,9,0,9,1,9,0,9,0,9,0
+11-28-546-04986-588754,Mutyalapalle,Village,,Mogalthur,10906,237,36,Narasapuram,58,10,0,9,0,10,0,9,0,9,0,9,0
+11-28-546-04986-588755,Seripalem,Village,,Mogalthur,4445,889,8,Narasapuram,58,10,0,9,0,10,0,9,0,9,0,9,0
+11-28-546-04986-588756,Mogalthur,Village,,Mogalthur,24189,3780,186,Narasapuram,58,10,0,9,0,10,0,9,0,9,0,9,0
+11-28-546-04986-588757,Perupalem,Village,,Mogalthur,12466,1124,28,Narasapuram,58,10,0,9,0,10,0,9,0,9,0,9,0
+11-28-546-04986-588758,Kummarapurugupalem,Village,,Mogalthur,8410,1051,14,Narasapuram,58,10,0,9,0,10,0,9,0,9,0,9,0
+11-28-546-04987-588759,Kamsalibethapudi,Village,,Narasapuram,1060,167,0,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588760,Kopparru,Village,,Narasapuram,5777,1494,19,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588761,Mallavaram,Village,,Narasapuram,3664,1810,17,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588762,Likhithapudi,Village,,Narasapuram,1741,565,2,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588763,Saripalle,Village,,Narasapuram,2614,1401,18,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588764,Chittavaram,Village,,Narasapuram,3462,1123,33,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588765,Gondi,Village,,Narasapuram,1261,380,0,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588766,Navarasapuram,Village,,Narasapuram,1808,916,190,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588769,Seetharamapuram,Village,,Narasapuram,7461,2230,190,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588770,Lakshmaneswaram,Village,,Narasapuram,13292,1374,22,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588771,Lingana Boinacherla,Village,,Narasapuram,10376,794,1,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588772,Thurputallu,Village,,Narasapuram,9650,426,10,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04987-588773,Vemuladeevi,Village,,Narasapuram,11223,915,2,Narasapuram,58,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-546-04988-588774,Aratlakatla,Village,,Palacole,2739,728,5,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588775,Kapavaram,Village,,Palacole,3974,1299,22,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588776,Chintaparru,Village,,Palacole,3440,899,44,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588777,Lankalakoderu,Village,,Palacole,6759,2419,26,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588778,Dagguluru,Village,,Palacole,5881,566,185,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588779,Ballipadu,Village,,Palacole,1400,668,1,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588780,Palamuru,Village,,Palacole,927,256,0,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588781,Sivadevunichikkala,Village,,Palacole,3555,1222,27,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588782,Tillapudi,Village,,Palacole,2914,538,17,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588783,Velivela,Village,,Palacole,2160,707,1,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588784,Agarru,Village,,Palacole,4363,1613,26,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588785,Gorintada,Village,,Palacole,2449,514,0,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588786,Chandaparru,Village,,Palacole,809,723,0,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588787,Digamarru,Village,,Palacole,4028,1422,10,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588788,Varidhanam,Village,,Palacole,1645,178,21,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-588789,Pedamamidipalle,Village,,Palacole,1475,147,0,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588793,Neredumilli,Village,,Yelamanchili,1324,501,1,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588794,Penumarru,Village,,Yelamanchili,1795,429,0,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588795,Gumparru,Village,,Yelamanchili,4729,961,25,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588796,Burugupalle,Village,,Yelamanchili,2182,378,9,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588797,Doddipatla,Village,,Yelamanchili,13258,2477,29,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588798,Ilapakurru,Village,,Yelamanchili,9711,2474,39,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588799,Siragalapalle,Village,,Yelamanchili,2228,648,9,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588800,Medapadu,Village,,Yelamanchili,3800,961,27,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588801,Kontheru,Village,,Yelamanchili,7432,2151,31,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588802,Utada,Village,,Yelamanchili,908,333,25,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588803,Kaza,Village,,Yelamanchili,3419,1018,35,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588804,Kalagampudi,Village,,Yelamanchili,1283,88,28,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588805,Yenuguvanilanka,Village,,Yelamanchili,6792,1037,13,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588806,Chinchinada,Village,,Yelamanchili,4045,1098,32,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04989-588807,Yelamanchili,Village,,Yelamanchili,8984,2186,26,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-802966#p1,Palacole,Town,"city part 1 of 4 (equal population, no ward map)",Palacole,20300,3303,208,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-802966#p2,Palacole,Town,"city part 2 of 4 (equal population, no ward map)",Palacole,20300,3303,208,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-802966#p3,Palacole,Town,"city part 3 of 4 (equal population, no ward map)",Palacole,20300,3303,208,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04988-802966#p4,Palacole,Town,"city part 4 of 4 (equal population, no ward map)",Palacole,20300,3303,208,Palacole,57,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-546-04982-588698,Kavitam,Village,,Poduru,7909,1902,43,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588699,Jagannadhapuram,Village,,Poduru,2302,1275,12,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588700,Pandithavilluru,Village,,Poduru,5597,1413,31,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588701,Miniminchilipadu,Village,,Poduru,781,404,23,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588702,Poduru,Village,,Poduru,9578,1864,78,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588703,Pemmarajupolavaram,Village,,Poduru,1456,349,11,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588704,Kommuchikkala,Village,,Poduru,3676,800,1,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588704/2,Kommuchikkala,Village,,Poduru,153,33,0,Palacole,57,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588705,Vedangi,Village,,Poduru,4914,1161,44,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588705/2,Vedangi,Village,,Poduru,201,47,2,Palacole,57,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588706,Jinnuru,Village,,Poduru,7055,1245,60,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588707,Mettaparru,Village,,Poduru,3814,884,31,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588708,Penumadam,Village,,Poduru,8746,3121,77,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588709,Gummaluru,Village,,Poduru,5889,2033,47,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588710,Ravipadu,Village,,Poduru,1345,508,5,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0
+11-28-546-04982-588711,Vaddiparru,Village,,Poduru,2290,636,20,Achanta,56,6,0,5,0,6,0,5,0,5,0,5,0

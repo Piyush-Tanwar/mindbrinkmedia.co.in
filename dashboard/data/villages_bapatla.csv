@@ -1,0 +1,208 @@
+vid,village,type,part,mandal,pop,sc,st,old_ac,P0,R1,moved_R1,R2,moved_R2,R3,moved_R3,R4,moved_R4,R5,moved_R5,R6,moved_R6
+11-28-548-05093-802984#p1,Bapatla,Town,"city part 1 of 4 (equal population, no ward map)",Bapatla,24325,4166,1011,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-802984#p2,Bapatla,Town,"city part 2 of 4 (equal population, no ward map)",Bapatla,24325,4166,1011,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-802984#p3,Bapatla,Town,"city part 3 of 4 (equal population, no ward map)",Bapatla,24325,4166,1011,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-802984#p4,Bapatla,Town,"city part 4 of 4 (equal population, no ward map)",Bapatla,24325,4166,1011,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05096-802985,Repalle,Town,,Repalle,53009,7935,3234,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-549-05123-802987#p1,Chirala,Town,"city part 1 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05123-802987#p2,Chirala,Town,"city part 2 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05123-802987#p3,Chirala,Town,"city part 3 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05123-802987#p4,Chirala,Town,"city part 4 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05123-802987#p5,Chirala,Town,"city part 5 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05123-802987#p6,Chirala,Town,"city part 6 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05123-802987#p7,Chirala,Town,"city part 7 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05123-802987#p8,Chirala,Town,"city part 8 of 8 (equal population, no ward map)",Chirala,22652,3426,1303,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-548-05085-590374,Penugudurupadu,Village,,Tsundur,1974,1052,85,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590375,Valiveru,Village,,Tsundur,5034,1952,193,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590376,Edlapalle,Village,,Tsundur,8300,1199,149,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590377,Chinaparimi,Village,,Tsundur,3623,1200,160,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590378,Manduru,Village,,Tsundur,2632,752,126,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590379,Pedagadelavarru,Village,,Tsundur,2698,1075,82,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590380,Tsundur,Village,,Tsundur,5965,2804,462,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590381,Vetapalem,Village,,Tsundur,5459,1807,488,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590382,Kothapalle Narikellapalle,Village,,Tsundur,533,139,25,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590383,Thottempudi,Village,,Tsundur,1177,465,15,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590384,Modukuru,Village,,Tsundur,6354,1844,334,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05085-590385,Alapadu,Village,,Tsundur,2029,1090,71,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590386,Kuchipudi,Village,,Amruthalur,6788,2320,246,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590387,Mulpur,Village,,Amruthalur,5387,3045,101,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590388,Peddapudi,Village,,Amruthalur,3395,1956,181,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590389,Koditadiparru,Village,,Amruthalur,757,83,20,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590390,Moparru,Village,,Amruthalur,3324,1593,14,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590391,Thurumella,Village,,Amruthalur,1422,932,17,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590392,Amruthalur,Village,,Amruthalur,6524,2382,524,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590393,Panchalavaram,Village,,Amruthalur,1848,1247,72,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590394,Yelavarru,Village,,Amruthalur,2055,1267,82,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590395,Pyaparru,Village,,Amruthalur,2465,1199,13,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590396,Bodapadu,Village,,Amruthalur,1423,722,29,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590397,Intur,Village,,Amruthalur,5715,2603,348,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05086-590398,Govada,Village,,Amruthalur,3610,1227,301,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590400,Jampani,Village,,Vemuru,7863,2533,190,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590401,Chadalawada,Village,,Vemuru,2955,1105,112,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590402,Kuchallapadu,Village,,Vemuru,2407,1316,7,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590403,Varahapuram,Village,,Vemuru,1824,1405,12,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590404,Vemuru,Village,,Vemuru,9796,4421,912,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590405,Pothumarru,Village,,Vemuru,1383,954,60,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590406,Peravalipalem,Village,,Vemuru,2897,616,41,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590407,Peravali,Village,,Vemuru,3663,562,145,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590408,Chavali,Village,,Vemuru,6524,1156,218,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590409,Balijepalle,Village,,Vemuru,1640,372,246,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590410,Abbanagudavalli,Village,,Vemuru,1055,201,63,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05087-590411,Penumarru,Village,,Vemuru,1579,1023,2,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590412,Ananthavaram,Village,,Kollur,2806,1252,188,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590413,Chilumuru,Village,,Kollur,3174,1124,12,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590414,Ipur,Village,,Kollur,4034,1847,51,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590415,Gajullanka,Village,,Kollur,3735,628,21,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590416,Pedalanka,Village,,Kollur,4246,826,0,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590417,Kollur,Village,,Kollur,16079,4416,1740,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590418,Boddulurupadu,Village,,Kollur,1034,210,0,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590419,Ravikampadu,Village,,Kollur,4462,2098,148,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590421,Chinapulivarru,Village,,Kollur,1881,552,6,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590422,Donepudi,Village,,Kollur,4033,2486,56,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05088-590423,Potharlanka,Village,,Kollur,9839,4529,75,Vemuru,89,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-548-05089-590424,Sivangulapalem,Village,,Bhattiprolu,268,162,0,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590425,Addepalli,Village,,Bhattiprolu,8376,1921,397,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590426,Bhattiprolu,Village,,Bhattiprolu,11092,1627,522,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590427,Surepalle,Village,,Bhattiprolu,2633,638,128,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590428,Konetipuram,Village,,Bhattiprolu,2894,731,49,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590429,Pallekona,Village,,Bhattiprolu,4047,1804,59,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590430,Gorigapudi,Village,,Bhattiprolu,2229,693,11,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590431,Pedapulivarru,Village,,Bhattiprolu,5578,2781,85,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590432,Vellaturu,Village,,Bhattiprolu,5956,1223,993,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590433,Pesarlanka,Village,,Bhattiprolu,2527,1052,6,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590434,Pedalanka,Village,,Bhattiprolu,1385,603,4,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05089-590435,Oleru,Village,,Bhattiprolu,3267,1226,45,Vemuru,89,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590436,Rambhotlapalem,Village,,Cherukupalle H O Arumbaka,6015,141,154,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590437,Kavuru,Village,,Cherukupalle H O Arumbaka,6270,1247,252,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590438,Balusulapalem,Village,,Cherukupalle H O Arumbaka,2569,266,34,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590439,Arumbaka,Village,,Cherukupalle H O Arumbaka,19104,2484,1294,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590440,Ponnapalle,Village,,Cherukupalle H O Arumbaka,3267,13,349,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590441,Nadimpalle,Village,,Cherukupalle H O Arumbaka,2653,328,6,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590442,Gudavalli,Village,,Cherukupalle H O Arumbaka,4022,1071,264,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590443,Kanagala,Village,,Cherukupalle H O Arumbaka,7192,266,231,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590444,Rajavolu,Village,,Cherukupalle H O Arumbaka,3755,211,32,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05090-590445,Arepalle,Village,,Cherukupalle H O Arumbaka,5538,605,156,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05091-590446,Komali,Village,,Pittalavanipalem,845,315,53,Bapatla,92,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05091-590447,Sangupalem Kodur,Village,,Pittalavanipalem,2800,400,134,Bapatla,92,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05091-590448,Chandole,Village,,Pittalavanipalem,11342,2428,396,Bapatla,92,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05091-590449,Pittalavanipalem,Village,,Pittalavanipalem,12036,770,353,Bapatla,92,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05091-590450,Khajipalem,Village,,Pittalavanipalem,6440,1136,202,Bapatla,92,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05091-590451,Allur,Village,,Pittalavanipalem,5146,1401,762,Bapatla,92,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05092-590452,Yazali,Village,,Karlapalem,7975,1469,289,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05092-590453,Buddam,Village,,Karlapalem,1682,69,124,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05092-590454,Karlapalem,Village,,Karlapalem,19874,1950,1262,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05092-590455,Ganapavaram,Village,,Karlapalem,9754,1237,1205,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05092-590456,Perali,Village,,Karlapalem,11035,3774,429,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590457,Jillellamudi,Village,,Bapatla,1070,35,16,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590458,Gopapuram,Village,,Bapatla,1021,823,0,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590459,Poondla,Village,,Bapatla,2846,1065,160,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590460,Etheru,Village,,Bapatla,3433,1596,219,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590462,Gudipudi,Village,,Bapatla,1698,477,5,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590463,Neredupalle,Village,,Bapatla,57,0,57,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590464,Bharthipudi,Village,,Bapatla,1341,242,85,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590465,Appikatla,Village,,Bapatla,1831,258,9,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590467,Mulapalem,Village,,Bapatla,1634,1432,165,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590468,Jammulapalem,Village,,Bapatla,1399,156,0,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590469,Cheruvu,Village,,Bapatla,4263,1590,189,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590470,Narasayapalem,Village,,Bapatla,5219,2083,92,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590471,Murukondapadu,Village,,Bapatla,8820,1277,2994,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590472,Kankatapalem,Village,,Bapatla,4313,1010,266,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05093-590476,Adivi,Village,,Bapatla,7581,97,190,Bapatla,92,5,0,4,0,5,0,5,0,5,0,5,0
+11-28-548-05094-590477,Muthupalle Agraharam,Village,,Nizampatnam,1463,376,48,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05094-590478,Pallapatla,Village,,Nizampatnam,3190,668,126,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05094-590479,Kuchinapudi,Village,,Nizampatnam,7200,1391,262,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05094-590480,Pregnam,Village,,Nizampatnam,1917,244,294,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05094-590481,Amudalapalli,Village,,Nizampatnam,6923,741,267,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05094-590482,Nizampatnam,Village,,Nizampatnam,20982,1418,623,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05094-590483,Adavuladeevi,Village,,Nizampatnam,8594,1069,237,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05094-590484,Dindi,Village,,Nizampatnam,9704,3,215,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05095-590485,Peddavaram,Village,,Nagaram,1381,300,3,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590486,Thotapalle,Village,,Nagaram,1082,478,73,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590487,Dhulipudi,Village,,Nagaram,7881,1907,126,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590488,Pamidimarru,Village,,Nagaram,1183,910,21,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590489,Eletipalem,Village,,Nagaram,5309,1632,125,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590490,Nagaram,Village,,Nagaram,4824,747,347,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590491,Pudiwada,Village,,Nagaram,3484,710,64,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590492,Siripudi,Village,,Nagaram,2385,504,114,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590493,Pedapalle,Village,,Nagaram,3706,544,113,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590494,Pedamatlapudi,Village,,Nagaram,5971,444,22,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590495,Edupalle,Village,,Nagaram,3765,206,174,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05095-590496,Allaparru,Village,,Nagaram,9291,2957,240,Repalle,90,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-548-05096-590498,Karumuru,Village,,Repalle,2713,513,115,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590499,Bethapudi,Village,,Repalle,6883,2732,89,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590500,Peteru,Village,,Repalle,8547,1500,89,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590501,Penumudi,Village,,Repalle,3534,793,126,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590502,Chatragadda,Village,,Repalle,1893,524,0,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590503,Kamarajugadda,Village,,Repalle,1985,428,18,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590504,Nalluru,Village,,Repalle,1862,771,20,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590505,Aravapalle,Village,,Repalle,1900,388,0,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590506,Uppudi,Village,,Repalle,2982,1218,262,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590508,Singupalem,Village,,Repalle,3656,1851,140,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590509,Visweswaram,Village,,Repalle,794,201,38,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590510,Chodayapalem,Village,,Repalle,5387,2016,184,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590511,Kaithepalle,Village,,Repalle,2520,319,33,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590512,Potumeraka,Village,,Repalle,5126,402,834,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-548-05096-590513,Gangadipalem,Village,,Repalle,9198,652,237,Repalle,90,4,0,3,0,4,0,4,0,4,0,4,0
+11-28-549-05106-590693,Nagaraju Palle,Village,,Martur,3872,775,667,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590694,Rajupalem,Village,,Martur,4270,1629,451,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590695,Martur,Village,,Martur,21434,4331,1791,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590696,Bobbe Palle,Village,,Martur,5371,1207,161,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590697,Jonna Thali Agraharam,Village,,Martur,2387,598,184,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590698,Darsiagraharam,Village,,Martur,3911,616,17,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590699,Valaparla,Village,,Martur,10151,1735,260,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590700,Jangamaheswarapuram,Village,,Martur,209,0,7,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590701,Lakkavaram Agraharam,Village,,Martur,843,838,0,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590702,Bolla Palle,Village,,Martur,4575,1424,23,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590703,Kolala Pudi,Village,,Martur,4061,1126,78,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590704,Konanki,Village,,Martur,5857,2333,104,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05106-590705,Dronadula,Village,,Martur,6921,1666,380,Parchur,104,3,0,6,0,3,0,3,0,3,0,3,0
+11-28-549-05107-590706,Ananthavaram,Village,,Yeddana Pudi,3359,656,72,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05107-590707,Enamadala,Village,,Yeddana Pudi,4099,1678,71,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05107-590708,Yeddanapudi,Village,,Yeddana Pudi,4112,1460,89,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05107-590709,Vinjanampadu,Village,,Yeddana Pudi,1053,546,11,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05107-590710,Poluru,Village,,Yeddana Pudi,4036,957,109,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05107-590711,Gannavaram,Village,,Yeddana Pudi,2212,858,20,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05107-590712,Punuru,Village,,Yeddana Pudi,6047,2081,241,Parchur,104,3,0,6,1,3,0,3,0,3,0,3,0
+11-28-549-05107-590713,Jagarlamudi,Village,,Yeddana Pudi,3455,1044,4,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590714,Garnepudi,Village,,Parchur,2777,959,98,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590715,Edubadu,Village,,Parchur,1270,674,17,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590716,Inagallu,Village,,Parchur,2538,715,368,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590717,Adusumalle,Village,,Parchur,2064,585,247,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590718,Gollapudi,Village,,Parchur,1149,583,9,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590719,Cherukuru,Village,,Parchur,7080,1081,528,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590720,Ramanayapalem,Village,,Parchur,1932,395,396,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590721,Bodawadamandagunta,Village,,Parchur,1259,289,0,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590722,Devara Palle,Village,,Parchur,1930,788,21,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590723,Chennubhotla Palem,Village,,Parchur,642,435,0,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590724,Parchur,Village,,Parchur,13375,2911,1491,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590725,Nuthalapadu,Village,,Parchur,5822,865,163,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590726,Upputur,Village,,Parchur,7448,2083,261,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05108-590727,Veeranna Palem,Village,,Parchur,5382,1637,92,Parchur,104,3,0,5,0,3,0,3,0,3,0,3,0
+11-28-549-05109-590728,Daggubadu,Village,,Karamchedu,5387,1081,51,Parchur,104,7,0,5,0,7,1,7,1,7,1,7,0
+11-28-549-05109-590729,Kesavarappadu,Village,,Karamchedu,814,304,9,Parchur,104,7,0,5,0,7,1,7,1,7,1,7,0
+11-28-549-05109-590730,Kodavalivari Palem,Village,,Karamchedu,3472,2166,17,Parchur,104,7,0,5,0,7,1,7,1,7,1,7,0
+11-28-549-05109-590731,Swarna,Village,,Karamchedu,8260,1664,537,Parchur,104,7,0,5,0,7,1,7,1,7,1,7,0
+11-28-549-05109-590732,Audi Pudi,Village,,Karamchedu,4597,1645,9,Parchur,104,7,0,5,0,7,1,7,1,7,1,7,0
+11-28-549-05109-590733,Kunkalamarru,Village,,Karamchedu,4719,1439,51,Parchur,104,7,0,5,0,3,0,3,0,3,0,7,0
+11-28-549-05109-590734,Karamchedu,Village,,Karamchedu,11667,1159,884,Parchur,104,7,0,5,0,3,0,3,0,3,0,7,0
+11-28-549-05110-590735,Nagandla,Village,,Inkollu,4126,1046,391,Parchur,104,3,1,6,0,7,0,7,0,7,0,7,0
+11-28-549-05110-590736,Idupulapadu,Village,,Inkollu,5638,1836,93,Parchur,104,3,1,6,0,7,0,7,0,7,0,3,1
+11-28-549-05110-590737,Pusapadu,Village,,Inkollu,5815,1757,99,Parchur,104,3,1,6,0,7,0,7,0,7,0,3,1
+11-28-549-05110-590738,Pavulur,Village,,Inkollu,5652,1714,175,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05110-590739,Inkollu,Village,,Inkollu,17581,3799,688,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05110-590740,Ganga Varam,Village,,Inkollu,2949,748,58,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05110-590741,Koniki,Village,,Inkollu,2812,1008,91,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05110-590742,Duddukur,Village,,Inkollu,3013,780,195,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05110-590743,Bhimavaram,Village,,Inkollu,1960,819,76,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05123-591017,Gavinivari Palem,Village,,Chirala,12108,1163,85,Chirala,106,6,0,7,0,6,0,6,0,6,0,6,0
+11-28-549-05124-591019,Pandilla Palle,Village,,Vetapalem,7243,386,282,Chirala,106,7,0,5,0,7,0,7,0,7,0,7,0
+11-28-549-05124-591020,Pullari Palem,Village,,Vetapalem,2791,79,265,Chirala,106,7,0,5,0,7,0,7,0,7,0,7,0
+11-28-549-05124-591022,Nayani Palle,Village,,Vetapalem,6019,131,605,Chirala,106,7,0,5,0,7,0,7,0,7,0,7,0
+11-28-549-05125-591024,Santharavuru,Village,,Chinaganjam,3920,1832,139,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05125-591025,Gonasapudi,Village,,Chinaganjam,2300,768,4,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05125-591026,Chinthagum Palle,Village,,Chinaganjam,1312,796,4,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05125-591027,Kadavakuduru,Village,,Chinaganjam,4337,406,435,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05125-591028,Motu Palle,Village,,Chinaganjam,3567,1,165,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05125-591029,Chinaganjam,Village,,Chinaganjam,19060,2281,1360,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05125-591030,Pedaganjam,Village,,Chinaganjam,7972,773,290,Parchur,104,7,0,6,0,7,0,7,0,7,0,7,0
+11-28-549-05124-591023,Vetapalem,Town,,Vetapalem,38671,4736,3057,Chirala,106,7,0,5,0,7,0,7,0,7,0,7,0

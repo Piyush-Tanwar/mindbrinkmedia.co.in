@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP Delimitation 2026 — 266 assembly seats</title>
+<style>
+:root{--color-fg:#1f1e1d;--color-fg-muted:#6b6a68;--color-bg:#ffffff;--color-panel:#faf9f7;--color-border-line:#e5e3df;--color-ok:#1a8a5a;--color-warn:#c0571a;--color-bad:#c23b22;
+--font-anthropic-sans:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--font-anthropic-serif:Georgia,'Times New Roman',serif;
+--cds-font-size-caption:12px;--cds-font-size-body:14px;--cds-font-size-heading:17px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:16px;--cds-radius:8px;
+--cds-chart-muted:#9a9894;--cds-chart-grid:#ecebe8;--cds-surface-popover:#ffffff;--cds-border:#dcdad6;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.12)}
+@media (prefers-color-scheme:dark){:root{--color-fg:#f0efec;--color-fg-muted:#a9a7a2;--color-bg:#1d1c1b;--color-panel:#262524;--color-border-line:#3a3937;--cds-chart-grid:#33322f;--cds-surface-popover:#2b2a28;--cds-border:#44423f}}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:14px}
+.ap-page{max-width:1400px;margin:0 auto;padding:20px}
+.ap-foot{color:var(--color-fg-muted);font-size:12px;margin-top:8px}
+
+.ap{display:flex;flex-direction:column;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ap-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.ap-sub{margin:4px 0 0;color:var(--color-fg-muted)}
+.ap-crumbs{display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-height:32px}
+.ap-crumb{background:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:4px 10px;cursor:pointer;color:var(--color-fg);font:inherit}
+.ap-crumb.is-on{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.ap-sep{color:var(--color-fg-muted)}
+.ap-tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ap-tabs-label{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-right:4px}
+.ap-tab{border:1px solid var(--color-border-line);background:var(--color-panel);border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit;color:var(--color-fg)}
+.ap-tab.is-on{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.ap-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:var(--cds-gap-lg)}
+@media (max-width:860px){.ap-grid{grid-template-columns:1fr}}
+.ap-side{display:flex;flex-direction:column;gap:var(--cds-gap-lg);min-width:0}
+.ap-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.ap-h{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 8px}
+.ap-map{position:relative;min-height:420px}
+.ap-map svg{display:block;width:100%}
+.ap-map path{cursor:pointer}
+.ap-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 9px;font-size:var(--cds-font-size-caption);max-width:240px;z-index:5}
+.ap-hint,.ap-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:8px 0 0}
+.ap-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:8px 0}
+.ap-stat-l{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ap-stat-v{font-size:var(--cds-font-size-heading);font-variant-numeric:tabular-nums}
+.ap-k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:10px 0 2px;text-transform:uppercase;letter-spacing:.04em}
+.ap-p{margin:2px 0;line-height:1.45}
+.ap-badge{display:inline-block;padding:1px 7px;border-radius:999px;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line);margin-left:6px}
+.ap-badge.sc{border-color:var(--color-warn);color:var(--color-warn)}
+.ap-badge.st{border-color:var(--color-ok);color:var(--color-ok)}
+.ap-tab:disabled{opacity:.35;cursor:default}
+.ap-bars{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.ap-bar{display:grid;grid-template-columns:130px 1fr 44px;gap:8px;align-items:center;font-size:var(--cds-font-size-caption)}
+.ap-bar-t{height:8px;background:var(--cds-chart-grid);border-radius:4px;overflow:hidden}
+.ap-bar-f{height:100%;border-radius:4px}
+.ap-tablewrap{overflow-x:auto}
+.ap-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ap-table th{text-align:left;color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);border-bottom:1px solid var(--color-border-line);padding:6px 8px;white-space:nowrap}
+.ap-table td{border-bottom:1px solid var(--color-border-line);padding:6px 8px;vertical-align:top}
+.ap-table tbody tr{cursor:pointer}
+.ap-table tbody tr:hover{background:var(--color-bg)}
+.ap-table tr.is-on td{background:var(--color-bg);font-weight:var(--cds-font-weight-medium)}
+.ap-num{text-align:right;white-space:nowrap}
+.ap-rules ol{margin:6px 0 0;padding-left:18px;line-height:1.45}
+.ap-rules summary{cursor:pointer;color:var(--color-fg-muted);margin-top:10px}
+.ap-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:6px}
+.ap-sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+</style></head>
+<body><div class="ap-page">
+<div class='ap'>
+<header id='ap-head'>
+<h1 class='ap-title'>AP Delimitation 2026 — 266 assembly seats, state to village</h1>
+<p class='ap-sub'>Census 2011 population, 266 assembly seats, average <b data-draw='avg' data-source='state_tot' data-field='avg' data-row='0' class='dash-skeleton'>—</b> people per seat, each seat within ±10%. Every district has up to 6 ranked plans; pick a district, then a plan.</p>
+</header>
+<nav id='ap-crumbs' class='ap-crumbs' data-draw='crumbs' aria-label='Drill-down path'>—</nav>
+<div id='ap-plans' class='ap-tabs' role='group' aria-label='Plan'>
+<span class='ap-tabs-label'>Plan</span>
+<button class='ap-tab' data-plan='P0' aria-pressed='false'>Existing 2008</button>
+<button class='ap-tab' data-plan='R1' aria-pressed='false'>Rank 1</button>
+<button class='ap-tab' data-plan='R2' aria-pressed='false'>Rank 2</button>
+<button class='ap-tab' data-plan='R3' aria-pressed='false'>Rank 3</button>
+<button class='ap-tab' data-plan='R4' aria-pressed='false'>Rank 4</button>
+<button class='ap-tab' data-plan='R5' aria-pressed='false'>Rank 5</button>
+<button class='ap-tab' data-plan='R6' aria-pressed='false'>Rank 6</button>
+</div>
+<div class='ap-grid'>
+<section id='ap-mapcard' class='ap-card' data-embeddable>
+<h2 class='ap-h' data-draw='maptitle'>—</h2>
+<div id='ap-map' class='ap-map dash-skeleton' data-draw='map' data-source='geo_state districts'></div>
+<div class='ap-legend' data-draw='legend'></div>
+<p class='ap-hint'>Click an area to go one level down (state → district → AC → mandal → village). Use the path above to go back up.</p>
+</section>
+<aside class='ap-side'>
+<section id='ap-info' class='ap-card'><div data-draw='info'>—</div></section>
+<section id='ap-why' class='ap-card'>
+<h2 class='ap-h'>Why this map</h2>
+<div data-draw='why'>—</div>
+<details class='ap-rules'><summary>Rules every plan follows</summary>
+<ol>
+<li>Seats per district = district population ÷ state average, rounded so the state total is 266.</li>
+<li>Every AC lies inside one district and is one connected area.</li>
+<li>Every AC is within ±10% of the state average (1,67,717 to 2,04,987).</li>
+<li>Whole mandals first. A mandal is split only when no whole-mandal plan fits, and plans with the fewest splits found rank first. Mandals bigger than one AC (cities) are divided into neighbouring parts; city parts are equal-population blocks until ward maps are added.</li>
+<li>Split rule: the mandal gives whole villages to the neighbouring AC, starting from the villages on that border and moving inward; the moved part and the rest each stay one piece; the mandal HQ village never moves.</li>
+<li>SC seats: the district's share of the 45 SC seats goes to its ACs with the highest SC share. ST seats: the 15 ACs with the highest ST share in the state.</li>
+<li>ACs are numbered north to south: districts in 2008 order, then ACs by latitude inside each district.</li>
+<li>Plans are ranked by four equal criteria: largest population deviation, compactness (average km from the AC centre), people kept with their 2008 AC, and people moved by splits.</li>
+</ol>
+</details>
+</section>
+<section id='ap-res' class='ap-card'>
+<h2 class='ap-h'>SC / ST reserved seats</h2>
+<div data-draw='res'>—</div>
+</section>
+</aside>
+</div>
+<section id='ap-compare' class='ap-card' data-embeddable>
+<h2 class='ap-h'>Compare the plans</h2>
+<p class='ap-note'>For a district: its existing 2008 map and up to 6 best plans, each clearly different (at least two ACs differ). At state level: the Rank 1 plan of every district. Score 0 = best on every criterion within the district. Click a row to show it.</p>
+<div class='ap-tablewrap'>
+<table class='ap-table' data-source='plans' data-row-key='district,plan'>
+<thead><tr>
+<th data-field='district'>District</th><th data-field='label'>Plan</th><th data-field='splits'>Split mandals</th>
+<th data-field='max_dev' class='ap-num'>Max dev %</th><th data-field='mean_dev' class='ap-num'>Avg dev %</th>
+<th data-field='compact_km' class='ap-num'>Avg km from centre</th><th data-field='keep_old' class='ap-num'>% with old AC</th>
+<th data-field='people_moved' class='ap-num'>People in moved parts</th><th data-field='score' class='ap-num'>Score</th>
+<th data-field='sc_acs'>SC seats</th><th data-field='st_acs'>ST seats</th>
+</tr></thead>
+<tbody data-draw='matrix'></tbody>
+</table>
+</div>
+</section>
+<section id='ap-actable' class='ap-card' data-embeddable>
+<h2 class='ap-h' data-draw='actitle'>—</h2>
+<div class='ap-tablewrap'>
+<table class='ap-table' data-source='acs' data-row-key='district,plan,ac_no'>
+<thead><tr>
+<th data-field='state_no' class='ap-num'>State no.</th><th data-field='district'>District</th><th data-field='ac_no' class='ap-num'>No.</th><th data-field='ac_name'>AC</th><th data-field='reservation'>Res.</th>
+<th data-field='pop' class='ap-num'>Population</th><th data-field='dev' class='ap-num'>Dev %</th>
+<th data-field='sc_pct' class='ap-num'>SC %</th><th data-field='st_pct' class='ap-num'>ST %</th>
+<th data-field='villages' class='ap-num'>Villages</th><th data-field='mandals'>Mandals</th><th data-field='old_mix'>From 2008 ACs</th>
+</tr></thead>
+<tbody data-draw='actable'></tbody>
+</table>
+</div>
+</section>
+</div>
+
+<p class="ap-foot">Model based on Census 2011 (Primary Census Abstract), the Delimitation Order 2008, LGD directory and SHRUG v2.2 village boundaries (CC BY-NC-SA). Unofficial working model, not an Election Commission or Delimitation Commission product.</p>
+</div>
+<script src="js/d3.min.js"></script>
+<script src="js/dash-shim.js"></script>
+<script src="js/app1.js"></script>
+<script src="js/app2.js"></script>
+<script src="js/app3.js"></script>
+</body></html>

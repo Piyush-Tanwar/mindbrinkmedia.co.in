@@ -1,0 +1,337 @@
+vid,village,type,part,mandal,pop,sc,st,old_ac,P0,R1,moved_R1,R2,moved_R2,R3,moved_R3,R4,moved_R4,R5,moved_R5,R6,moved_R6
+11-28-547-04990-588808,Polampalle,Village,,Vatsavai,3985,1161,64,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588809,Dabbakupalle,Village,,Vatsavai,3971,888,36,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588810,Lingala,Village,,Vatsavai,1763,413,6,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588811,Gangavalli,Village,,Vatsavai,447,217,4,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588812,Pochavaram,Village,,Vatsavai,560,203,24,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588813,Kanneveedu,Village,,Vatsavai,2182,714,565,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588814,Indugapalle,Village,,Vatsavai,2311,744,3,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588815,Peda Modugapalle,Village,,Vatsavai,1150,627,0,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588816,China Modugapalle,Village,,Vatsavai,978,495,1,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588817,Gopinenipalem,Village,,Vatsavai,2752,811,828,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588818,Mangollu,Village,,Vatsavai,4392,1467,101,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588819,Dechupalem,Village,,Vatsavai,1125,444,9,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588821,Bhimavaram,Village,,Vatsavai,5543,1662,100,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588822,Makkapeta,Village,,Vatsavai,4306,1216,413,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588824,Chittela,Village,,Vatsavai,3175,1518,80,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588825,Vemavaram,Village,,Vatsavai,1860,845,40,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588826,Allurupadu,Village,,Vatsavai,1207,564,0,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588827,Vatsavai,Village,,Vatsavai,9554,1865,657,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588828,Vemulanarva,Village,,Vatsavai,1506,410,46,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588829,Kakaravai,Village,,Vatsavai,1856,829,3,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588830,Machinenipalem,Village,,Vatsavai,1696,626,651,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588831,Talluru,Village,,Vatsavai,1311,1,30,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04990-588832,Kambampadu,Village,,Vatsavai,4119,1330,70,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588834,Takkellapadu,Village,,Jaggayyapeta,1852,645,395,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588835,Ramachandrunipeta,Village,,Jaggayyapeta,764,290,4,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588836,Gandrai,Village,,Jaggayyapeta,5734,1460,312,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588837,Buchavaram,Village,,Jaggayyapeta,836,229,54,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588838,Malkapuram,Village,,Jaggayyapeta,2798,1149,56,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588839,Tirumalagiri,Village,,Jaggayyapeta,1478,459,8,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588840,Ravikampadu,Village,,Jaggayyapeta,16,2,0,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588841,Shermohammedpet,Village,,Jaggayyapeta,7002,667,419,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588842,Anumanchipalle,Village,,Jaggayyapeta,3583,652,75,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588843,Garikapadu,Village,,Jaggayyapeta,332,34,0,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588844,Balusupadu,Village,,Jaggayyapeta,2205,717,54,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588845,Annavaram,Village,,Jaggayyapeta,1757,353,153,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588846,Budawada,Village,,Jaggayyapeta,4805,429,2411,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588847,Tripuravaram,Village,,Jaggayyapeta,128,0,90,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588848,Torraguntapalem,Village,,Jaggayyapeta,3295,577,263,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588849,Chillakallu,Village,,Jaggayyapeta,11734,2220,1396,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588850,Gowravaram,Village,,Jaggayyapeta,4781,933,31,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588851,Pochampalle,Village,,Jaggayyapeta,3798,1075,21,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588852,Jayanthipuram,Village,,Jaggayyapeta,2348,520,1339,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588853,Kowthavari Agraharam,Village,,Jaggayyapeta,2759,387,148,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588854,Mukteswarapuram,Village,,Jaggayyapeta,2742,331,541,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588855,Ravirala,Village,,Jaggayyapeta,1275,465,0,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588856,Vedadri,Village,,Jaggayyapeta,2155,30,502,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04991-588857,Bandipalem,Village,,Jaggayyapeta,4568,1500,13,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04992-588858,Lingagudem,Village,,Penuganchiprolu,1847,663,143,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588859,Penuganchiprolu,Village,,Penuganchiprolu,14374,3659,326,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588860,Muchintala Bodapadu,Village,,Penuganchiprolu,2577,1567,116,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588861,Anigandlapadu,Village,,Penuganchiprolu,8062,2070,1052,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588862,Gummadidurru,Village,,Penuganchiprolu,3132,1032,0,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588863,Venkatapuram,Village,,Penuganchiprolu,1318,648,21,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588864,Kollikulla,Village,,Penuganchiprolu,1392,0,110,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588865,Subbayagudem,Village,,Penuganchiprolu,1713,720,1,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588866,Mundlapadu,Village,,Penuganchiprolu,3254,756,11,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588867,Konakanchi,Village,,Penuganchiprolu,3372,922,61,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588868,Nawabpeta,Village,,Penuganchiprolu,4826,1281,80,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588869,Thotacherla,Village,,Penuganchiprolu,2028,910,19,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04992-588870,Sanagapadu,Village,,Penuganchiprolu,3916,1869,120,Jaggayyapeta,84,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588871,Pedavaram,Village,,Nandigama,4466,916,629,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588872,Thakkellapadu,Village,,Nandigama,1609,952,6,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588873,Munagacherla,Village,,Nandigama,1296,278,0,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588874,Latchapalem,Village,,Nandigama,340,0,116,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588875,Lingalapadu,Village,,Nandigama,1901,608,78,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588876,Adiviravulapadu,Village,,Nandigama,2101,929,106,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588878,Chandapuram,Village,,Nandigama,2084,867,0,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588879,Kethaveeruni Padu,Village,,Nandigama,1980,877,79,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588880,Kanchela,Village,,Nandigama,2027,303,5,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588881,Ithavaram,Village,,Nandigama,2401,32,59,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588882,Ambarupeta,Village,,Nandigama,2379,1430,164,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588883,Nandigama,Village,,Nandigama,44359,7954,2142,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588884,Satyavaram,Village,,Nandigama,163,131,2,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588885,Pallagiri,Village,,Nandigama,1778,726,6,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588886,Magallu,Village,,Nandigama,3830,1523,24,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588887,Konduru,Village,,Nandigama,1866,987,29,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588888,Ramireddipalle,Village,,Nandigama,2410,1048,95,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588889,Jonnalagadda,Village,,Nandigama,1983,615,17,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588890,Konathamatmakuru,Village,,Nandigama,1634,462,4,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588891,Torragudipadu,Village,,Nandigama,551,0,2,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588892,Damuluru,Village,,Nandigama,1817,754,3,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588893,Somavaram,Village,,Nandigama,1324,454,15,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588894,Rudravaram,Village,,Nandigama,1833,1000,60,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588895,Gollamudi,Village,,Nandigama,2127,940,112,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04993-588896,Raghavapuram,Village,,Nandigama,4032,1873,550,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-04994-588897,Vairidhari Annavaram,Village,,Veerullapadu,1227,739,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588898,Dodda Devarapadu,Village,,Veerullapadu,2144,647,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588899,Jayanthi,Village,,Veerullapadu,4433,1260,4,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588900,Gudem Madhavaram,Village,,Veerullapadu,1520,614,11,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588901,Peddapuram,Village,,Veerullapadu,3624,1107,66,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588902,Chavatapalle,Village,,Veerullapadu,2115,1140,120,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588903,Veerullapadu,Village,,Veerullapadu,2723,1744,152,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588905,Pallampalle,Village,,Veerullapadu,320,11,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588906,Konatalapalle,Village,,Veerullapadu,2664,1074,2,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588907,Dachavaram,Village,,Veerullapadu,888,261,23,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588908,Chattannavaram,Village,,Veerullapadu,1123,761,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588909,Alluru,Village,,Veerullapadu,5372,2089,126,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588910,Thimmapuram,Village,,Veerullapadu,216,0,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588911,Chennaraopalem,Village,,Veerullapadu,1281,370,301,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588912,Jujjuru,Village,,Veerullapadu,7236,1527,500,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588914,Vellanki,Village,,Veerullapadu,2887,636,48,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588915,Tatigummi,Village,,Veerullapadu,976,554,18,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588916,Nandaluru,Village,,Veerullapadu,950,797,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588917,Bodavada,Village,,Veerullapadu,1247,659,49,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588918,Gokarajupalle,Village,,Veerullapadu,670,38,211,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588919,Jammavaram,Village,,Veerullapadu,1157,708,46,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588920,Ponnavaram,Village,,Veerullapadu,1856,858,23,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588921,Jagannadhapuram,Village,,Veerullapadu,784,548,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04994-588922,Narasimharaopalem,Village,,Veerullapadu,1676,186,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-04995-588923,Morusumilli,Village,,Mylavaram,3832,1551,299,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588924,Pulluru,Village,,Mylavaram,7651,1241,655,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588925,Tholukodu,Village,,Mylavaram,2390,954,0,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588926,Jangalapalle,Village,,Mylavaram,731,218,0,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588927,Dasullapalem,Village,,Mylavaram,1067,566,7,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588928,Mulakalapanta,Village,,Mylavaram,110,0,0,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588929,Chandragudem,Village,,Mylavaram,5065,373,316,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588930,Pondugula,Village,,Mylavaram,4362,531,1413,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588931,Mylavaram,Village,,Mylavaram,21763,3083,889,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588932,Sabjapadu,Village,,Mylavaram,789,352,0,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588933,Velvadam,Village,,Mylavaram,6905,2377,23,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588934,Keerthirayanigudem,Village,,Mylavaram,1084,351,49,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588935,Vedurubeedem,Village,,Mylavaram,1176,64,108,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588936,Kanimerla,Village,,Mylavaram,1422,157,1133,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588938,T Gannavaram,Village,,Mylavaram,823,380,0,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588939,Chandrala,Village,,Mylavaram,4100,978,83,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04995-588940,Ganapavaram,Village,,Mylavaram,3677,1334,32,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04996-588941,Ummadidevarapalle,Village,,Gampalagudem,862,388,45,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588942,Nemali,Village,,Gampalagudem,2867,1167,5,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588943,Konijerla,Village,,Gampalagudem,3652,1375,158,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588944,Utukuru,Village,,Gampalagudem,7633,1765,62,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588945,Dundiralapadu,Village,,Gampalagudem,3134,1376,47,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588946,Tunikipadu,Village,,Gampalagudem,3422,1004,159,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588947,Rajavaram,Village,,Gampalagudem,955,457,7,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588948,Penugolanu,Village,,Gampalagudem,7045,1647,113,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588949,Gosaveedu,Village,,Gampalagudem,2914,1052,30,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588950,Peda Komira,Village,,Gampalagudem,2881,1074,57,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588951,Chennavaram,Village,,Gampalagudem,644,239,0,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588952,Meduru,Village,,Gampalagudem,4924,2034,2,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588953,Arlapadu,Village,,Gampalagudem,2974,1115,4,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588954,Gullapudi,Village,,Gampalagudem,2287,789,9,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588955,Lingala,Village,,Gampalagudem,3088,1184,5,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588956,Gampalagudem,Village,,Gampalagudem,8256,2157,80,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588957,Kanumuru,Village,,Gampalagudem,3677,773,4,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588958,Anumollanka,Village,,Gampalagudem,2042,829,0,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588959,Kothapalle,Village,,Gampalagudem,4838,1395,69,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588960,Vinagadapa,Village,,Gampalagudem,3129,517,350,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04996-588961,Narikampadu,Village,,Gampalagudem,320,0,27,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588962,Peddavaram,Village,,Tiruvuru,1231,260,2,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588963,Vavilala,Village,,Tiruvuru,4057,1644,225,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588964,Munukulla,Village,,Tiruvuru,3954,1215,11,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588965,Akkapalem,Village,,Tiruvuru,1494,298,4,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588966,Rajupeta,Village,,Tiruvuru,9489,2197,363,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588967,Kokilampadu,Village,,Tiruvuru,2360,815,182,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588968,Patha Tiruvuru,Village,,Tiruvuru,6567,2399,334,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588969,Vamakuntla,Village,,Tiruvuru,2039,517,5,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588970,Mustikuntla,Village,,Tiruvuru,4044,2143,32,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588971,Erramadu,Village,,Tiruvuru,1606,763,5,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588972,Chintalapadu,Village,,Tiruvuru,3032,1824,24,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588973,Rolupadi,Village,,Tiruvuru,2950,1274,182,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588974,Ganugapadu,Village,,Tiruvuru,6164,1578,30,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588975,Chittela,Village,,Tiruvuru,1315,397,50,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588976,Anjaneyapuram,Village,,Tiruvuru,1483,855,82,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588977,Laxmipuram,Village,,Tiruvuru,2092,944,16,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588978,Ramannapalem,Village,,Tiruvuru,1637,749,26,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04997-588979,Mallela,Village,,Tiruvuru,2650,1048,142,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588981,Marepalle,Village,,A Konduru,1508,625,20,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588982,Polisettipadu,Village,,A Konduru,4164,1143,947,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588983,Vallampatla,Village,,A Konduru,2548,797,702,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588984,Gollamandala,Village,,A Konduru,3387,1021,835,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588985,Kambampadu,Village,,A Konduru,5536,1848,345,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588986,Koduru,Village,,A Konduru,3228,1271,51,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588987,Atlapragada,Village,,A Konduru,1052,393,21,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588988,A Konduru,Village,,A Konduru,6462,1541,2700,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588989,Repudi,Village,,A Konduru,4918,1114,1506,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588990,Kummarakuntla,Village,,A Konduru,1632,13,1596,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588991,Cheemalapadu,Village,,A Konduru,11322,1717,3360,Tiruvuru,69,3,1,3,1,3,1,3,1,3,1,3,1
+11-28-547-04998-588992,Madhavaram West,Village,,A Konduru,1502,5,423,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04998-588993,Madhavaram East,Village,,A Konduru,1204,551,98,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-04999-588994,Mutchinapalle,Village,,Reddigudem,4617,1621,9,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-588995,Maddulaparva,Village,,Reddigudem,4268,962,83,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-588996,Kunaparajuparva,Village,,Reddigudem,5370,1847,19,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-588997,Anneraopeta,Village,,Reddigudem,2590,871,379,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-588998,Reddigudem,Village,,Reddigudem,9873,2694,24,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-588999,Kudapa,Village,,Reddigudem,2785,594,465,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-589000,Rudravaram,Village,,Reddigudem,3231,972,602,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-589001,Narukullapadu,Village,,Reddigudem,2029,536,119,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-589002,Rangapuram,Village,,Reddigudem,6588,2295,109,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-589003,Naguluru,Village,,Reddigudem,3644,561,481,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-04999-589004,Patha Naguluru,Village,,Reddigudem,1231,327,8,Mylavaram,82,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589005,Vemireddipalle,Village,,Vissannapet,4649,1124,543,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589006,Korlamanda,Village,,Vissannapet,3162,474,3,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589007,Kalagara,Village,,Vissannapet,5054,1688,212,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589008,Putrela,Village,,Vissannapet,9329,3222,220,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589009,Tella Devarapalle,Village,,Vissannapet,3349,1599,582,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589010,Chandrupatla,Village,,Vissannapet,3143,292,1452,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589011,Narasapuram,Village,,Vissannapet,5755,2213,319,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589012,Tata Kuntla,Village,,Vissannapet,4295,1879,280,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589013,Vissannapet,Village,,Vissannapet,17852,3190,713,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05000-589014,Kondaparva,Village,,Vissannapet,3210,1051,66,Tiruvuru,69,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-547-05006-589124,Duggiralapadu,Village,,G Konduru,1063,208,58,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589126,Ganginenipalem,Village,,G Konduru,2619,598,113,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589127,Telladevarapadu,Village,,G Konduru,600,230,4,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589128,Sunnampadu,Village,,G Konduru,770,112,0,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589129,Munagapadu,Village,,G Konduru,437,390,2,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589130,Cheruvu Madhavaram,Village,,G Konduru,2912,235,1036,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589131,Gaddamanugu,Village,,G Konduru,1989,949,129,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589132,Konduru,Village,,G Konduru,8158,1698,327,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589133,Chevuturu,Village,,G Konduru,3256,623,96,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589134,Venkatapuram,Village,,G Konduru,1538,346,11,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589135,Gurrajupalem,Village,,G Konduru,915,3,43,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589136,Kuntamukkala,Village,,G Konduru,3616,1626,47,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589137,Nandigama,Village,,G Konduru,1253,389,1,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589138,Koduru,Village,,G Konduru,3507,1058,96,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589139,Bhimavarappadu,Village,,G Konduru,892,544,0,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589140,Vellaturu,Village,,G Konduru,4617,2205,129,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589141,Atukuru,Village,,G Konduru,1409,668,0,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589142,Pinapaka,Village,,G Konduru,1518,921,6,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589143,Loya,Village,,G Konduru,136,72,63,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589144,Kadimpothavaram,Village,,G Konduru,214,81,20,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589145,Kavuluru,Village,,G Konduru,8067,1950,639,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589147,Velagaleru,Village,,G Konduru,5057,1752,16,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589148,Haveli Mutyalampadu,Village,,G Konduru,1393,953,5,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589149,Kandulapadu,Village,,G Konduru,1171,558,0,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05006-589150,Chegireddipadu,Village,,G Konduru,586,451,4,Mylavaram,82,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589151,Keesara,Village,,Kanchikacherla,3676,1492,156,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589152,Gandepalle,Village,,Kanchikacherla,3476,1838,72,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589153,Perakalapadu,Village,,Kanchikacherla,1493,933,2,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589154,Gottumukkala,Village,,Kanchikacherla,4390,1035,158,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589155,Kanchikacherla,Village,,Kanchikacherla,22756,5419,884,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589157,Pendyala,Village,,Kanchikacherla,6951,33,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589158,Vemulapalle,Village,,Kanchikacherla,2131,1065,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589159,Seri Amaravaram,Village,,Kanchikacherla,1067,439,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589160,Moguluru,Village,,Kanchikacherla,5578,1218,215,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589161,Munnaluru,Village,,Kanchikacherla,913,0,23,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589162,Kunikinapadu,Village,,Kanchikacherla,1004,3,117,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589163,Chevitikallu,Village,,Kanchikacherla,2588,1124,18,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589164,Bathinapadu,Village,,Kanchikacherla,696,589,0,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589165,Ganiatukuru,Village,,Kanchikacherla,4630,1305,137,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05007-589166,Paritala,Village,,Kanchikacherla,9726,1270,257,Nandigama,83,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-547-05008-589168,Gudimetla,Village,,Chandarlapadu,4516,453,4,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589169,Brahmabotlapalem,Village,,Chandarlapadu,543,0,97,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589170,Konayapalem,Village,,Chandarlapadu,5965,1736,513,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589172,Munagala Palle,Village,,Chandarlapadu,1353,846,16,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589173,Muppalla,Village,,Chandarlapadu,5877,1257,25,Nandigama,83,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-547-05008-589174,Bobbellapadu,Village,,Chandarlapadu,1346,332,62,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589176,Ustepalle,Village,,Chandarlapadu,640,112,1,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589177,Chandarlapadu,Village,,Chandarlapadu,10958,2453,396,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589178,Thurlapadu,Village,,Chandarlapadu,4390,1816,41,Nandigama,83,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-547-05008-589179,Thotaravulapadu,Village,,Chandarlapadu,3516,1204,4,Nandigama,83,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-547-05008-589180,Chintalapadu,Village,,Chandarlapadu,4361,1231,13,Nandigama,83,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-547-05008-589181,Patempadu,Village,,Chandarlapadu,270,19,0,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589182,Kodavatikallu,Village,,Chandarlapadu,4112,1267,268,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589183,Kasarabada,Village,,Chandarlapadu,1288,357,42,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589184,Pokkunuru,Village,,Chandarlapadu,1941,792,43,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589185,Punnavalli,Village,,Chandarlapadu,910,398,0,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589186,Veladi,Village,,Chandarlapadu,2722,1042,28,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589187,Popuru,Village,,Chandarlapadu,676,176,0,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589188,Vibhareetapadu,Village,,Chandarlapadu,1444,89,55,Nandigama,83,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-547-05008-589189,Eturu,Village,,Chandarlapadu,3115,1312,208,Nandigama,83,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-547-05009-589191,N Pothavaram,Village,,Ibrahimpatnam,270,29,3,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589192,Trilochanapuram,Village,,Ibrahimpatnam,1178,12,11,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589193,Zami Machavaram,Village,,Ibrahimpatnam,63,0,0,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589194,Kethanakonda,Village,,Ibrahimpatnam,5170,1718,30,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589195,Kachavaram,Village,,Ibrahimpatnam,2212,175,64,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589196,Chilukuru,Village,,Ibrahimpatnam,1003,568,6,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589197,Damuluru,Village,,Ibrahimpatnam,2112,612,80,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589198,Kotikalapudi,Village,,Ibrahimpatnam,3059,2552,6,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589199,Mulapadu,Village,,Ibrahimpatnam,4188,1231,51,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589200,Jupudi,Village,,Ibrahimpatnam,4765,1334,762,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589201,Malkapuram,Village,,Ibrahimpatnam,773,134,18,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589203,Elaprolu,Village,,Ibrahimpatnam,2076,1114,5,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589204,Tummalapalem,Village,,Ibrahimpatnam,2698,143,70,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-04991-802967,Jaggaiahpet,Town,,Jaggayyapeta,53530,7678,2308,Jaggayyapeta,84,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-547-04997-588980,Nadim Tiruvuru,Town,,Tiruvuru,18567,2652,466,Tiruvuru,69,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-547-05009-589205,Kondapalle,Town,,Ibrahimpatnam,33373,7143,1643,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589206,Ibrahimpatnam,Town,,Ibrahimpatnam,29432,4339,1228,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05009-589207,Guntupalle,Town,,Ibrahimpatnam,11187,3475,1228,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589208,Kotturu,Village,,Vijayawada Rural,1018,514,0,Gannavaram,71,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589208/2,Kotturu,Village,,Vijayawada Rural,34,17,0,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589209,Tadepalle,Village,,Vijayawada Rural,3998,936,651,Gannavaram,71,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589210,Vemavaram,Village,,Vijayawada Rural,508,32,32,Gannavaram,71,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589211,Shabada,Village,,Vijayawada Rural,804,0,3,Gannavaram,71,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589212,Paidurupadu,Village,,Vijayawada Rural,1955,1220,0,Gannavaram,71,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589212/2,Paidurupadu,Village,,Vijayawada Rural,455,284,0,Mylavaram,82,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589213,Rayanapadu,Village,,Vijayawada Rural,3504,1125,185,Gannavaram,71,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05011-589214,Gudavalli,Village,,Vijayawada Rural,6653,1157,157,Gannavaram,71,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05010-802969#p1,Vijayawada Part,Town,"city part 1 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-547-05010-802969#p2,Vijayawada Part,Town,"city part 2 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-547-05010-802969#p3,Vijayawada Part,Town,"city part 3 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969#p4,Vijayawada Part,Town,"city part 4 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,6,0,6,0,9,0,9,0,9,0,9,0
+11-28-547-05010-802969#p5,Vijayawada Part,Town,"city part 5 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-547-05010-802969#p6,Vijayawada Part,Town,"city part 6 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-547-05010-802969#p7,Vijayawada Part,Town,"city part 7 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-547-05010-802969#p8,Vijayawada Part,Town,"city part 8 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,6,0,9,0,6,0,9,0
+11-28-547-05010-802969#p9,Vijayawada Part,Town,"city part 9 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,8,0,8,0,8,0,6,0,8,0,6,0
+11-28-547-05010-802969#p10,Vijayawada Part,Town,"city part 10 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-547-05010-802969#p11,Vijayawada Part,Town,"city part 11 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-547-05010-802969#p12,Vijayawada Part,Town,"city part 12 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969#p13,Vijayawada Part,Town,"city part 13 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,9,0,9,0,9,0,8,0,9,0,8,0
+11-28-547-05010-802969#p14,Vijayawada Part,Town,"city part 14 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-547-05010-802969#p15,Vijayawada Part,Town,"city part 15 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-547-05010-802969#p16,Vijayawada Part,Town,"city part 16 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969#p17,Vijayawada Part,Town,"city part 17 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969#p18,Vijayawada Part,Town,"city part 18 of 18 (equal population, no ward map)",Vijayawada,24323,2533,440,Vijayawada West,79,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969/2#p1,Vijayawada Part,Town,"city part 1 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-547-05010-802969/2#p2,Vijayawada Part,Town,"city part 2 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-547-05010-802969/2#p3,Vijayawada Part,Town,"city part 3 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-547-05010-802969/2#p4,Vijayawada Part,Town,"city part 4 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-547-05010-802969/2#p5,Vijayawada Part,Town,"city part 5 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-547-05010-802969/2#p6,Vijayawada Part,Town,"city part 6 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-547-05010-802969/2#p7,Vijayawada Part,Town,"city part 7 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969/2#p8,Vijayawada Part,Town,"city part 8 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-547-05010-802969/2#p9,Vijayawada Part,Town,"city part 9 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-547-05010-802969/2#p10,Vijayawada Part,Town,"city part 10 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,10,0,7,0,10,0,10,0,7,0,7,0
+11-28-547-05010-802969/2#p11,Vijayawada Part,Town,"city part 11 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-547-05010-802969/2#p12,Vijayawada Part,Town,"city part 12 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969/2#p13,Vijayawada Part,Town,"city part 13 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-547-05010-802969/2#p14,Vijayawada Part,Town,"city part 14 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-547-05010-802969/2#p15,Vijayawada Part,Town,"city part 15 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-547-05010-802969/2#p16,Vijayawada Part,Town,"city part 16 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-547-05010-802969/2#p17,Vijayawada Part,Town,"city part 17 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-547-05010-802969/2#p18,Vijayawada Part,Town,"city part 18 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-547-05010-802969/2#p19,Vijayawada Part,Town,"city part 19 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-547-05010-802969/2#p20,Vijayawada Part,Town,"city part 20 of 20 (equal population, no ward map)",Vijayawada,24894,2592,451,Vijayawada Central,80,7,0,10,0,7,0,7,0,10,0,10,0
+11-28-547-05010-802969/3#p1,Vijayawada Part,Town,"city part 1 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-547-05010-802969/3#p2,Vijayawada Part,Town,"city part 2 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p3,Vijayawada Part,Town,"city part 3 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p4,Vijayawada Part,Town,"city part 4 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p5,Vijayawada Part,Town,"city part 5 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-547-05010-802969/3#p6,Vijayawada Part,Town,"city part 6 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p7,Vijayawada Part,Town,"city part 7 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p8,Vijayawada Part,Town,"city part 8 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p9,Vijayawada Part,Town,"city part 9 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-547-05010-802969/3#p10,Vijayawada Part,Town,"city part 10 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p11,Vijayawada Part,Town,"city part 11 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-547-05010-802969/3#p12,Vijayawada Part,Town,"city part 12 of 12 (equal population, no ward map)",Vijayawada,23156,2411,419,Vijayawada East,81,10,0,10,0,10,0,10,0,10,0,10,0

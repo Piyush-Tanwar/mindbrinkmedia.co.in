@@ -1,0 +1,477 @@
+vid,village,type,part,mandal,pop,sc,st,old_ac,P0,R1,moved_R1
+11-28-549-05139-802988#p1,Ongole,Town,"city part 1 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p2,Ongole,Town,"city part 2 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p3,Ongole,Town,"city part 3 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p4,Ongole,Town,"city part 4 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p5,Ongole,Town,"city part 5 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,4,0
+11-28-549-05139-802988#p6,Ongole,Town,"city part 6 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p7,Ongole,Town,"city part 7 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p8,Ongole,Town,"city part 8 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p9,Ongole,Town,"city part 9 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,6,0
+11-28-549-05139-802988#p10,Ongole,Town,"city part 10 of 10 (equal population, no ward map)",Ongole,23649,3664,624,Ongole,108,4,0
+11-28-549-05149-591553,Singarayakonda,Town,,Singarayakonda,30615,4080,4579,Kondapi,110,7,0
+11-28-549-05102-590619,Battepadu,Village,,Donakonda,402,104,0,Darsi,103,2,0
+11-28-549-05102-590620,Chandavaram,Village,,Donakonda,4016,976,86,Darsi,103,2,0
+11-28-549-05102-590621,Pole Palle,Village,,Donakonda,3101,1018,0,Darsi,103,2,0
+11-28-549-05102-590622,Padamara Lakshmipuram,Village,,Donakonda,1493,300,21,Darsi,103,2,0
+11-28-549-05102-590623,Ramapuram,Village,,Donakonda,1675,407,0,Darsi,103,2,0
+11-28-549-05102-590624,Rudra Samudram,Village,,Donakonda,2629,748,40,Darsi,103,2,0
+11-28-549-05102-590625,Bada Puram,Village,,Donakonda,4162,1201,61,Darsi,103,2,0
+11-28-549-05102-590626,Veera Venkata Puram,Village,,Donakonda,798,310,0,Darsi,103,2,0
+11-28-549-05102-590627,Yerrabalem,Village,,Donakonda,886,485,14,Darsi,103,2,0
+11-28-549-05102-590628,Vabbapuram,Village,,Donakonda,1255,592,54,Darsi,103,2,0
+11-28-549-05102-590629,Narasimhanayuni Palem,Village,,Donakonda,1012,481,1,Darsi,103,2,0
+11-28-549-05102-590630,Indla Cheruvu,Village,,Donakonda,1903,393,20,Darsi,103,2,0
+11-28-549-05102-590631,Ragamakka Palle,Village,,Donakonda,446,445,0,Darsi,103,2,0
+11-28-549-05102-590632,Bhumanapalle,Village,,Donakonda,1345,554,0,Darsi,103,2,0
+11-28-549-05102-590633,Mallam Peta,Village,,Donakonda,2658,1095,27,Darsi,103,2,0
+11-28-549-05102-590634,Kotcherla Kota,Village,,Donakonda,4012,1776,2,Darsi,103,2,0
+11-28-549-05102-590635,Siddayapalem,Village,,Donakonda,990,17,0,Darsi,103,2,0
+11-28-549-05102-590636,Ananthavaram,Village,,Donakonda,691,29,0,Darsi,103,2,0
+11-28-549-05102-590637,Manginapudi,Village,,Donakonda,1753,651,18,Darsi,103,2,0
+11-28-549-05102-590639,Padamati Venkata Puram,Village,,Donakonda,1665,559,4,Darsi,103,2,0
+11-28-549-05102-590641,Peddanna Palem,Village,,Donakonda,1442,0,0,Darsi,103,2,0
+11-28-549-05102-590642,Gudipadu,Village,,Donakonda,3384,1046,0,Darsi,103,2,0
+11-28-549-05102-590643,Aravallipadu,Village,,Donakonda,2442,363,28,Darsi,103,2,0
+11-28-549-05102-590644,Vaddipadu,Village,,Donakonda,1473,482,0,Darsi,103,2,0
+11-28-549-05102-590646,Sangapuram,Village,,Donakonda,1139,186,0,Darsi,103,2,0
+11-28-549-05102-590647,Tella Padu,Village,,Donakonda,678,213,6,Darsi,103,2,0
+11-28-549-05102-590648,West Kambhampadu,Village,,Donakonda,698,270,0,Darsi,103,2,0
+11-28-549-05103-590650,West Kasipuram,Village,,Kurichedu,783,252,0,Darsi,103,2,0
+11-28-549-05103-590651,Kallur,Village,,Kurichedu,2786,657,18,Darsi,103,2,0
+11-28-549-05103-590652,West Naidupalem,Village,,Kurichedu,2515,373,444,Darsi,103,2,0
+11-28-549-05103-590653,Avulamanda,Village,,Kurichedu,3497,891,202,Darsi,103,2,0
+11-28-549-05103-590654,Mustla Gangavaram,Village,,Kurichedu,1135,42,288,Darsi,103,2,0
+11-28-549-05103-590655,West Veeraya Palem,Village,,Kurichedu,4224,651,101,Darsi,103,2,0
+11-28-549-05103-590656,Bayya Varam,Village,,Kurichedu,783,269,0,Darsi,103,2,0
+11-28-549-05103-590657,Dekanakonda,Village,,Kurichedu,2536,829,5,Darsi,103,2,0
+11-28-549-05103-590658,Peddavaram,Village,,Kurichedu,1158,284,8,Darsi,103,2,0
+11-28-549-05103-590659,Namassivaya Puram,Village,,Kurichedu,2110,425,9,Darsi,103,2,0
+11-28-549-05103-590661,Kurichedu,Village,,Kurichedu,9027,1463,351,Darsi,103,2,0
+11-28-549-05103-590662,Perambotla Palem,Village,,Kurichedu,548,73,0,Darsi,103,2,0
+11-28-549-05103-590663,Potlapadu,Village,,Kurichedu,2616,685,19,Darsi,103,2,0
+11-28-549-05103-590664,Gangadona Konda,Village,,Kurichedu,1871,404,0,Darsi,103,2,0
+11-28-549-05103-590665,West Gangavaram,Village,,Kurichedu,2101,351,0,Darsi,103,2,0
+11-28-549-05103-590666,Alavalapadu,Village,,Kurichedu,1120,371,0,Darsi,103,2,0
+11-28-549-05103-590667,Bodanampadu,Village,,Kurichedu,1991,425,0,Darsi,103,2,0
+11-28-549-05104-590668,Vellala Cheruvu,Village,,Santhamaguluru,5485,1174,204,Addanki,105,1,0
+11-28-549-05104-590670,Kamepalle,Village,,Santhamaguluru,2557,600,140,Addanki,105,1,0
+11-28-549-05104-590671,Santhamaguluru,Village,,Santhamaguluru,9687,2317,443,Addanki,105,1,0
+11-28-549-05104-590672,Tangedu Malli,Village,,Santhamaguluru,6604,1449,224,Addanki,105,1,0
+11-28-549-05104-590673,Gurijepalle,Village,,Santhamaguluru,1642,977,94,Addanki,105,1,0
+11-28-549-05104-590674,Kopparam,Village,,Santhamaguluru,8740,1746,1066,Addanki,105,1,0
+11-28-549-05104-590675,Elchur,Village,,Santhamaguluru,8915,1475,255,Addanki,105,1,0
+11-28-549-05104-590676,Kunduru West,Village,,Santhamaguluru,3598,128,344,Addanki,105,1,0
+11-28-549-05104-590677,Kunduru East,Village,,Santhamaguluru,3750,978,124,Addanki,105,1,0
+11-28-549-05104-590678,Kommala Padu,Village,,Santhamaguluru,8550,1146,81,Addanki,105,1,0
+11-28-549-05105-590679,Koppera Palem,Village,,Ballikurava,2517,878,96,Addanki,105,1,0
+11-28-549-05105-590680,Uppumaguluru,Village,,Ballikurava,4479,1278,445,Addanki,105,1,0
+11-28-549-05105-590681,Vemavaram,Village,,Ballikurava,1901,185,409,Addanki,105,1,0
+11-28-549-05105-590682,Konidena,Village,,Ballikurava,9650,1951,352,Addanki,105,1,0
+11-28-549-05105-590683,Ballikurava,Village,,Ballikurava,2688,958,125,Addanki,105,1,0
+11-28-549-05105-590684,Chennupalle,Village,,Ballikurava,2210,799,12,Addanki,105,1,0
+11-28-549-05105-590685,Sankaralingam Gudipadu,Village,,Ballikurava,2051,448,158,Addanki,105,1,0
+11-28-549-05105-590686,Mukteswaram,Village,,Ballikurava,3313,806,69,Addanki,105,1,0
+11-28-549-05105-590687,Guntupalle,Village,,Ballikurava,4680,1137,43,Addanki,105,1,0
+11-28-549-05105-590688,Vaidana,Village,,Ballikurava,3182,737,104,Addanki,105,1,0
+11-28-549-05105-590689,Kukatla Palle,Village,,Ballikurava,3268,917,403,Addanki,105,1,0
+11-28-549-05105-590690,Gorre Padu,Village,,Ballikurava,4140,1506,545,Addanki,105,1,0
+11-28-549-05105-590691,Koppera Padu,Village,,Ballikurava,3285,824,393,Addanki,105,1,0
+11-28-549-05105-590692,Valla Palle,Village,,Ballikurava,5905,1834,177,Addanki,105,1,0
+11-28-549-05111-590744,Ramakuru,Village,,Janakavarampanguluru,3881,103,377,Addanki,105,3,0
+11-28-549-05111-590745,Konda Manjulur,Village,,Janakavarampanguluru,5811,2461,226,Addanki,105,3,0
+11-28-549-05111-590746,Bytamanjulur,Village,,Janakavarampanguluru,1627,440,40,Addanki,105,3,0
+11-28-549-05111-590747,Muppavaram,Village,,Janakavarampanguluru,4038,1017,277,Addanki,105,3,0
+11-28-549-05111-590748,Kondamur,Village,,Janakavarampanguluru,2380,397,0,Addanki,105,3,0
+11-28-549-05111-590749,Kotapadu,Village,,Janakavarampanguluru,2366,863,69,Addanki,105,3,0
+11-28-549-05111-590750,Budavada,Village,,Janakavarampanguluru,4107,1335,331,Addanki,105,3,0
+11-28-549-05111-590751,Janakavaram Panguluru,Village,,Janakavarampanguluru,6087,1762,206,Addanki,105,3,0
+11-28-549-05111-590752,Reningavaram,Village,,Janakavarampanguluru,1590,409,44,Addanki,105,3,0
+11-28-549-05111-590753,Kasyapuram,Village,,Janakavarampanguluru,820,187,2,Addanki,105,3,0
+11-28-549-05111-590754,Alavalapadu,Village,,Janakavarampanguluru,2995,369,18,Addanki,105,3,0
+11-28-549-05111-590755,Thurpu Thakkella Padu,Village,,Janakavarampanguluru,1652,674,63,Addanki,105,3,0
+11-28-549-05111-590756,Thurpu Koppera Padu,Village,,Janakavarampanguluru,1912,642,0,Addanki,105,3,0
+11-28-549-05111-590757,Chandalur,Village,,Janakavarampanguluru,4476,1309,88,Addanki,105,3,0
+11-28-549-05111-590758,Nuzendla Palle,Village,,Janakavarampanguluru,1444,536,98,Addanki,105,3,0
+11-28-549-05112-590759,Mylavaram,Village,,Addanki,1097,467,53,Addanki,105,3,0
+11-28-549-05112-590760,Uppalapadu,Village,,Addanki,1423,263,26,Addanki,105,3,0
+11-28-549-05112-590761,Vemparala,Village,,Addanki,2296,768,66,Addanki,105,3,0
+11-28-549-05112-590762,Chinakotha Palle,Village,,Addanki,4664,1611,173,Addanki,105,3,0
+11-28-549-05112-590763,Dharmavaram,Village,,Addanki,5842,1625,123,Addanki,105,3,0
+11-28-549-05112-590764,Kalavakuru,Village,,Addanki,5395,1078,315,Addanki,105,3,0
+11-28-549-05112-590765,Chakraya Palem,Village,,Addanki,1314,507,55,Addanki,105,3,0
+11-28-549-05112-590766,Gopalapuram,Village,,Addanki,1057,289,373,Addanki,105,3,0
+11-28-549-05112-590768,Bommanampadu,Village,,Addanki,2872,711,66,Addanki,105,3,0
+11-28-549-05112-590770,Ramayapalem U,Village,,Addanki,3494,1196,90,Addanki,105,3,0
+11-28-549-05112-590771,Kotikalapudi,Village,,Addanki,2349,611,26,Addanki,105,3,0
+11-28-549-05112-590772,Kunkupadu,Village,,Addanki,1288,546,0,Addanki,105,3,0
+11-28-549-05112-590773,Modepalle,Village,,Addanki,1226,417,4,Addanki,105,3,0
+11-28-549-05112-590774,Dhenuva Konda,Village,,Addanki,4931,996,445,Addanki,105,3,0
+11-28-549-05112-590775,Nannurupadu,Village,,Addanki,714,440,30,Addanki,105,3,0
+11-28-549-05112-590776,Mani Keswaram,Village,,Addanki,1785,760,41,Addanki,105,3,0
+11-28-549-05113-590778,Kommavaram,Village,,Mundlamuru,762,4,0,Darsi,103,1,0
+11-28-549-05113-590779,Edara,Village,,Mundlamuru,4412,521,6,Darsi,103,1,0
+11-28-549-05113-590780,Bheemavaram,Village,,Mundlamuru,1574,406,26,Darsi,103,1,0
+11-28-549-05113-590781,Jammalamadaka,Village,,Mundlamuru,1347,360,71,Darsi,103,1,0
+11-28-549-05113-590782,Purimetla,Village,,Mundlamuru,2223,295,0,Darsi,103,1,0
+11-28-549-05113-590783,Marella,Village,,Mundlamuru,4510,1780,73,Darsi,103,1,0
+11-28-549-05113-590784,Bhatla Palle,Village,,Mundlamuru,535,104,0,Darsi,103,1,0
+11-28-549-05113-590785,Khambham Padu East,Village,,Mundlamuru,1101,238,0,Darsi,103,1,0
+11-28-549-05113-590786,Nuzella Palle,Village,,Mundlamuru,1986,265,0,Darsi,103,1,0
+11-28-549-05113-590787,Thammaluru,Village,,Mundlamuru,1108,239,0,Darsi,103,1,0
+11-28-549-05113-590788,Umamaheswarapuram,Village,,Mundlamuru,3433,453,48,Darsi,103,1,0
+11-28-549-05113-590789,Vemulabanda,Village,,Mundlamuru,1957,827,49,Darsi,103,1,0
+11-28-549-05113-590790,Vemula,Village,,Mundlamuru,3370,508,0,Darsi,103,1,0
+11-28-549-05113-590791,Chintalapudi,Village,,Mundlamuru,1052,377,34,Darsi,103,1,0
+11-28-549-05113-590792,Kellam Palle,Village,,Mundlamuru,2815,359,627,Darsi,103,2,1
+11-28-549-05113-590793,Brundavanam,Village,,Mundlamuru,1241,631,597,Darsi,103,2,1
+11-28-549-05113-590794,Pulipadu,Village,,Mundlamuru,1907,223,100,Darsi,103,2,1
+11-28-549-05113-590795,Basava Puram,Village,,Mundlamuru,1112,264,5,Darsi,103,2,1
+11-28-549-05113-590796,Pedavullagallu,Village,,Mundlamuru,3590,407,0,Darsi,103,2,1
+11-28-549-05113-590797,Chinnavullagallu,Village,,Mundlamuru,741,734,5,Darsi,103,2,1
+11-28-549-05113-590799,Pasupugallu,Village,,Mundlamuru,2802,774,46,Darsi,103,2,1
+11-28-549-05113-590800,Singana Palem,Village,,Mundlamuru,1861,827,21,Darsi,103,2,1
+11-28-549-05113-590801,Mundlamuru,Village,,Mundlamuru,2493,859,95,Darsi,103,1,0
+11-28-549-05113-590802,Vempadu,Village,,Mundlamuru,1633,1032,22,Darsi,103,2,1
+11-28-549-05113-590803,Peddaravipadu,Village,,Mundlamuru,2118,622,67,Darsi,103,1,0
+11-28-549-05113-590804,Polavaram,Village,,Mundlamuru,2688,1119,12,Darsi,103,2,1
+11-28-549-05113-590805,Sankarapuram,Village,,Mundlamuru,2332,529,138,Darsi,103,1,0
+11-28-549-05113-590806,Avisanavaripalem,Village,,Mundlamuru,80,0,0,Darsi,103,1,0
+11-28-549-05114-590808,Abbaya Palem,Village,,Darsi,811,217,0,Darsi,103,2,0
+11-28-549-05114-590809,Thummedalapadu,Village,,Darsi,449,30,0,Darsi,103,2,0
+11-28-549-05114-590810,Chandaluru,Village,,Darsi,4427,443,9,Darsi,103,2,0
+11-28-549-05114-590811,Chalivendra,Village,,Darsi,838,334,0,Darsi,103,2,0
+11-28-549-05114-590812,Venkatachalam Palle,Village,,Darsi,1069,237,17,Darsi,103,2,0
+11-28-549-05114-590813,Thanam Chinthala,Village,,Darsi,1579,397,3,Darsi,103,2,0
+11-28-549-05114-590814,Potha Varam,Village,,Darsi,1634,357,12,Darsi,103,2,0
+11-28-549-05114-590815,Devavaram,Village,,Darsi,2243,576,11,Darsi,103,2,0
+11-28-549-05114-590816,Thimmaya Palem,Village,,Darsi,1441,197,662,Darsi,103,2,0
+11-28-549-05114-590817,Darsi,Village,,Darsi,33418,4845,1203,Darsi,103,2,0
+11-28-549-05114-590819,Lankojana Palle,Village,,Darsi,1833,389,0,Darsi,103,2,0
+11-28-549-05114-590820,Jammigumpala K S Palem,Village,,Darsi,944,233,0,Darsi,103,2,0
+11-28-549-05114-590822,Bandiveligandla,Village,,Darsi,1235,104,12,Darsi,103,2,0
+11-28-549-05114-590823,Yerrobana Palle,Village,,Darsi,1520,482,91,Darsi,103,2,0
+11-28-549-05114-590824,Ganeswara Puram,Village,,Darsi,426,122,0,Darsi,103,2,0
+11-28-549-05114-590825,East Venkata Puram,Village,,Darsi,2062,554,0,Darsi,103,2,0
+11-28-549-05114-590826,Ramachandra Puram,Village,,Darsi,1546,475,45,Darsi,103,2,0
+11-28-549-05114-590827,Rajam Palle,Village,,Darsi,3919,1830,112,Darsi,103,2,0
+11-28-549-05114-590828,East Choutapalem,Village,,Darsi,3235,1636,23,Darsi,103,2,0
+11-28-549-05114-590829,East Veeraya Palem,Village,,Darsi,3049,986,91,Darsi,103,2,0
+11-28-549-05114-590831,Cheruvu Komma Palem,Village,,Darsi,1188,554,0,Darsi,103,2,0
+11-28-549-05114-590833,Potha Kamuru,Village,,Darsi,5724,1200,462,Darsi,103,2,0
+11-28-549-05114-590834,Samanthapudi,Village,,Darsi,3136,565,155,Darsi,103,2,0
+11-28-549-05114-590836,Jamukuladinne,Village,,Darsi,982,0,0,Darsi,103,2,0
+11-28-549-05114-590837,Anna Varam,Village,,Darsi,1205,284,47,Darsi,103,2,0
+11-28-549-05114-590838,Lakshmi Narayana Puram,Village,,Darsi,765,141,0,Darsi,103,2,0
+11-28-549-05114-590839,Kothapalle,Village,,Darsi,2118,607,107,Darsi,103,2,0
+11-28-549-05114-590840,Korlamadugu,Village,,Darsi,770,188,8,Darsi,103,2,0
+11-28-549-05114-590841,Thripura Sundari Puram,Village,,Darsi,972,227,8,Darsi,103,2,0
+11-28-549-05114-590842,Krishna Puram,Village,,Darsi,934,450,7,Darsi,103,2,0
+11-28-549-05114-590843,Pedauyyalawada,Village,,Darsi,776,153,0,Darsi,103,2,0
+11-28-549-05114-590844,China Uyyalawada,Village,,Darsi,454,136,17,Darsi,103,2,0
+11-28-549-05121-590989,Dosakayalapadu,Village,,Thallur,1402,390,17,Darsi,103,1,0
+11-28-549-05121-590990,Mannepalle,Village,,Thallur,5792,1421,5,Darsi,103,1,0
+11-28-549-05121-590991,Vithalapuram,Village,,Thallur,1075,201,30,Darsi,103,1,0
+11-28-549-05121-590992,Malkapuram,Village,,Thallur,1926,471,72,Darsi,103,1,0
+11-28-549-05121-590993,Tallur,Village,,Thallur,8313,2453,206,Darsi,103,1,0
+11-28-549-05121-590994,Madhavaram,Village,,Thallur,2439,805,69,Darsi,103,1,0
+11-28-549-05121-590995,Ramabhadrapuram,Village,,Thallur,755,0,5,Darsi,103,1,0
+11-28-549-05121-590996,Bellamkondavari Palem,Village,,Thallur,1115,72,116,Darsi,103,1,0
+11-28-549-05121-590998,Lakkavaram,Village,,Thallur,4474,1687,54,Darsi,103,1,0
+11-28-549-05121-591000,Boddikura Padu,Village,,Thallur,7028,2055,72,Darsi,103,1,0
+11-28-549-05121-591002,Nagambhotla Palem,Village,,Thallur,8972,1794,123,Darsi,103,1,0
+11-28-549-05121-591003,Somavrappadu,Village,,Thallur,1388,355,237,Darsi,103,1,0
+11-28-549-05121-591004,Sivarampuram,Village,,Thallur,3721,1129,18,Darsi,103,1,0
+11-28-549-05122-591005,Anamanamur,Village,,Korisapadu,1068,375,20,Addanki,105,3,0
+11-28-549-05122-591006,Bodduvani Palem,Village,,Korisapadu,17885,5038,706,Addanki,105,3,0
+11-28-549-05122-591007,Somavarappadu,Village,,Korisapadu,947,421,129,Addanki,105,3,0
+11-28-549-05122-591008,Korisapadu,Village,,Korisapadu,4009,1718,124,Addanki,105,3,0
+11-28-549-05122-591009,Pichikalagudipadu,Village,,Korisapadu,1965,634,30,Addanki,105,3,0
+11-28-549-05122-591010,Ravinuthala,Village,,Korisapadu,8279,2660,239,Addanki,105,3,0
+11-28-549-05122-591011,Dyvala Ravuru,Village,,Korisapadu,3205,1334,117,Addanki,105,3,0
+11-28-549-05122-591012,Pamidi Padu,Village,,Korisapadu,6850,2200,75,Addanki,105,3,0
+11-28-549-05122-591013,Rachapudi,Village,,Korisapadu,2897,1374,26,Addanki,105,3,0
+11-28-549-05122-591014,Prasangula Padu,Village,,Korisapadu,1168,625,0,Addanki,105,3,0
+11-28-549-05126-591031,Kothakota,Village,,Naguluppala Padu,2023,1060,54,Santhanuthalapadu,107,5,0
+11-28-549-05126-591032,Nidamanur,Village,,Naguluppala Padu,5693,2471,53,Santhanuthalapadu,107,5,0
+11-28-549-05126-591033,Pothavaram,Village,,Naguluppala Padu,2669,1160,45,Santhanuthalapadu,107,5,0
+11-28-549-05126-591034,Chadalawada,Village,,Naguluppala Padu,3053,911,116,Santhanuthalapadu,107,5,0
+11-28-549-05126-591035,Maddirala Padu,Village,,Naguluppala Padu,2488,1301,85,Santhanuthalapadu,107,5,0
+11-28-549-05126-591036,Chekura Padu,Village,,Naguluppala Padu,1688,1041,40,Santhanuthalapadu,107,5,0
+11-28-549-05126-591037,Cheervanuppala Padu,Village,,Naguluppala Padu,2988,1306,4,Santhanuthalapadu,107,5,0
+11-28-549-05126-591038,Ammana Brolu,Village,,Naguluppala Padu,7515,1873,602,Santhanuthalapadu,107,5,0
+11-28-549-05126-591039,Naguluppala Padu,Village,,Naguluppala Padu,3768,1054,35,Santhanuthalapadu,107,5,0
+11-28-549-05126-591040,Kandlagunta,Village,,Naguluppala Padu,3851,1884,29,Santhanuthalapadu,107,5,0
+11-28-549-05126-591041,Thimmasamudram,Village,,Naguluppala Padu,5993,2255,135,Santhanuthalapadu,107,5,0
+11-28-549-05126-591042,Maddirala Muppalla,Village,,Naguluppala Padu,1702,463,36,Santhanuthalapadu,107,5,0
+11-28-549-05126-591043,Edumudi,Village,,Naguluppala Padu,2748,921,43,Santhanuthalapadu,107,5,0
+11-28-549-05126-591044,Mattigunta,Village,,Naguluppala Padu,909,411,75,Santhanuthalapadu,107,5,0
+11-28-549-05126-591045,Uppugundur,Village,,Naguluppala Padu,9060,2512,1276,Santhanuthalapadu,107,5,0
+11-28-549-05126-591046,Machavaram,Village,,Naguluppala Padu,2183,833,1,Santhanuthalapadu,107,5,0
+11-28-549-05126-591047,Raparla,Village,,Naguluppala Padu,3475,1322,169,Santhanuthalapadu,107,5,0
+11-28-549-05126-591048,Kanuparthi,Village,,Naguluppala Padu,5927,787,127,Santhanuthalapadu,107,5,0
+11-28-549-05127-591049,Garlapadu,Village,,Maddipadu,947,379,0,Santhanuthalapadu,107,4,0
+11-28-549-05127-591051,Annangi,Village,,Maddipadu,2243,514,67,Santhanuthalapadu,107,4,0
+11-28-549-05127-591052,Gundla Palle,Village,,Maddipadu,4627,1993,139,Santhanuthalapadu,107,4,0
+11-28-549-05127-591053,Rachavari Palem,Village,,Maddipadu,2756,1312,15,Santhanuthalapadu,107,4,0
+11-28-549-05127-591054,Keerthi Padu,Village,,Maddipadu,1295,950,0,Santhanuthalapadu,107,4,0
+11-28-549-05127-591055,Vellam Palle,Village,,Maddipadu,2592,579,37,Santhanuthalapadu,107,4,0
+11-28-549-05127-591056,Kolachanakota,Village,,Maddipadu,1855,889,259,Santhanuthalapadu,107,4,0
+11-28-549-05127-591057,Mallavaram,Village,,Maddipadu,2116,485,22,Santhanuthalapadu,107,4,0
+11-28-549-05127-591059,Doddavaram,Village,,Maddipadu,4760,1783,26,Santhanuthalapadu,107,4,0
+11-28-549-05127-591060,Nelatur,Village,,Maddipadu,2807,1084,69,Santhanuthalapadu,107,4,0
+11-28-549-05127-591061,Maddipadu,Village,,Maddipadu,6480,1908,58,Santhanuthalapadu,107,4,0
+11-28-549-05127-591062,Seetharampuram,Village,,Maddipadu,907,70,0,Santhanuthalapadu,107,4,0
+11-28-549-05127-591063,Nandipadu,Village,,Maddipadu,1157,549,14,Santhanuthalapadu,107,4,0
+11-28-549-05127-591064,Inamanamellur,Village,,Maddipadu,6871,2312,535,Santhanuthalapadu,107,4,0
+11-28-549-05127-591065,Doddavarappadu,Village,,Maddipadu,2059,953,15,Santhanuthalapadu,107,4,0
+11-28-549-05127-591066,Peda Kotha Palle,Village,,Maddipadu,3736,1680,21,Santhanuthalapadu,107,4,0
+11-28-549-05127-591067,Lingamgunta,Village,,Maddipadu,2831,853,213,Santhanuthalapadu,107,4,0
+11-28-549-05127-591068,Edugundlapadu,Village,,Maddipadu,2314,1260,19,Santhanuthalapadu,107,4,0
+11-28-549-05128-591069,Devarapalem,Village,,Chimakurthi,3408,865,164,Santhanuthalapadu,107,4,0
+11-28-549-05128-591070,Ilapavuluru,Village,,Chimakurthi,3048,675,0,Santhanuthalapadu,107,4,0
+11-28-549-05128-591071,Rangasai Puram,Village,,Chimakurthi,921,488,28,Santhanuthalapadu,107,4,0
+11-28-549-05128-591072,Palla Malli,Village,,Chimakurthi,3436,1187,61,Santhanuthalapadu,107,4,0
+11-28-549-05128-591073,Nekunambadu,Village,,Chimakurthi,976,372,25,Santhanuthalapadu,107,4,0
+11-28-549-05128-591074,Chandrapadu,Village,,Chimakurthi,3095,1014,13,Santhanuthalapadu,107,4,0
+11-28-549-05128-591075,Yerragudipadu,Village,,Chimakurthi,898,405,74,Santhanuthalapadu,107,4,0
+11-28-549-05128-591076,Manchikalapadu,Village,,Chimakurthi,2165,1158,2,Santhanuthalapadu,107,4,0
+11-28-549-05128-591077,Torragudi Padu,Village,,Chimakurthi,1311,594,6,Santhanuthalapadu,107,4,0
+11-28-549-05128-591078,Bandlamudi,Village,,Chimakurthi,1504,583,0,Santhanuthalapadu,107,4,0
+11-28-549-05128-591079,Padamatinaidupalem,Village,,Chimakurthi,3933,2098,25,Santhanuthalapadu,107,4,0
+11-28-549-05128-591080,Kandurivari Agraharam,Village,,Chimakurthi,689,363,23,Santhanuthalapadu,107,4,0
+11-28-549-05128-591081,Chimakurthi,Village,,Chimakurthi,30279,4058,1640,Santhanuthalapadu,107,4,0
+11-28-549-05128-591082,Nippatlapadu,Village,,Chimakurthi,2798,616,152,Santhanuthalapadu,107,4,0
+11-28-549-05128-591083,Budavada,Village,,Chimakurthi,3442,1034,115,Santhanuthalapadu,107,4,0
+11-28-549-05128-591084,Mylavaram,Village,,Chimakurthi,678,274,49,Santhanuthalapadu,107,4,0
+11-28-549-05128-591085,Rajupalem Laxmipuram,Village,,Chimakurthi,3437,1366,96,Santhanuthalapadu,107,4,0
+11-28-549-05128-591086,Pulikonda,Village,,Chimakurthi,1622,754,14,Santhanuthalapadu,107,4,0
+11-28-549-05128-591087,China Ravipadu,Village,,Chimakurthi,1080,282,0,Santhanuthalapadu,107,4,0
+11-28-549-05128-591088,Bhusura Palle,Village,,Chimakurthi,859,339,2,Santhanuthalapadu,107,4,0
+11-28-549-05128-591089,Ramachandra Puram,Village,,Chimakurthi,1271,312,76,Santhanuthalapadu,107,4,0
+11-28-549-05128-591090,Pidathalapudi,Village,,Chimakurthi,851,331,33,Santhanuthalapadu,107,4,0
+11-28-549-05128-591091,Gunduvari Laxmipuram,Village,,Chimakurthi,801,105,13,Santhanuthalapadu,107,4,0
+11-28-549-05128-591092,Gonugunta,Village,,Chimakurthi,6841,2448,180,Santhanuthalapadu,107,4,0
+11-28-549-05129-591093,Raju Palem,Village,,Marripudi,185,0,185,Kondapi,110,8,0
+11-28-549-05129-591094,Gundla Samudram,Village,,Marripudi,2455,1139,7,Kondapi,110,8,0
+11-28-549-05129-591095,Gosukonda Agraharam,Village,,Marripudi,1172,537,0,Kondapi,110,8,0
+11-28-549-05129-591096,Kellam Palle,Village,,Marripudi,2334,849,0,Kondapi,110,8,0
+11-28-549-05129-591097,Pannuru,Village,,Marripudi,1274,489,30,Kondapi,110,8,0
+11-28-549-05129-591098,Kakarla,Village,,Marripudi,3112,1256,43,Kondapi,110,8,0
+11-28-549-05129-591099,Chilamkuru,Village,,Marripudi,1592,544,1,Kondapi,110,8,0
+11-28-549-05129-591100,Ramayapalem,Village,,Marripudi,788,303,17,Kondapi,110,8,0
+11-28-549-05129-591101,Chimata,Village,,Marripudi,3456,849,8,Kondapi,110,8,0
+11-28-549-05129-591102,Vallaya Palem,Village,,Marripudi,1207,592,0,Kondapi,110,8,0
+11-28-549-05129-591103,Nirmanapuram,Village,,Marripudi,159,6,0,Kondapi,110,8,0
+11-28-549-05129-591104,Marripudi,Village,,Marripudi,5932,1247,26,Kondapi,110,8,0
+11-28-549-05129-591106,Ankepalle,Village,,Marripudi,757,225,13,Kondapi,110,8,0
+11-28-549-05129-591107,Kuchipudi,Village,,Marripudi,2163,294,31,Kondapi,110,8,0
+11-28-549-05129-591108,Garla Peta,Village,,Marripudi,2020,469,47,Kondapi,110,8,0
+11-28-549-05129-591109,Vankamarri Palem,Village,,Marripudi,400,0,0,Kondapi,110,8,0
+11-28-549-05129-591111,Vema Varam,Village,,Marripudi,1554,345,0,Kondapi,110,8,0
+11-28-549-05129-591112,Ganjipalem,Village,,Marripudi,80,21,0,Kondapi,110,8,0
+11-28-549-05129-591113,Sannamur,Village,,Marripudi,989,327,29,Kondapi,110,8,0
+11-28-549-05129-591114,Juvvi Gunta,Village,,Marripudi,1117,18,26,Kondapi,110,8,0
+11-28-549-05129-591115,Dharamavaram,Village,,Marripudi,1797,401,0,Kondapi,110,8,0
+11-28-549-05129-591116,Venkata Krishna Puram,Village,,Marripudi,633,225,0,Kondapi,110,8,0
+11-28-549-05129-591117,Thangella,Village,,Marripudi,2476,297,23,Kondapi,110,8,0
+11-28-549-05129-591118,Ayyaparaju Palem,Village,,Marripudi,1196,261,22,Kondapi,110,8,0
+11-28-549-05137-591290,Mugachintala,Village,,Kondapi,2061,996,0,Kondapi,110,8,1
+11-28-549-05137-591291,Nennurupadu,Village,,Kondapi,1680,180,8,Kondapi,110,8,1
+11-28-549-05137-591292,Gurrappadia,Village,,Kondapi,1290,643,0,Kondapi,110,8,1
+11-28-549-05137-591293,Petluru,Village,,Kondapi,3990,1433,100,Kondapi,110,8,1
+11-28-549-05137-591295,C G Anantha Bhotla Vari Khandrika,Village,,Kondapi,258,0,19,Kondapi,110,7,0
+11-28-549-05137-591297,Anakarlapudi,Village,,Kondapi,2398,741,2,Kondapi,110,7,0
+11-28-549-05137-591298,Kondapi Gadiyaram Vari Khandrika,Village,,Kondapi,3378,1471,76,Kondapi,110,7,0
+11-28-549-05137-591299,Chinakandla Gunta,Village,,Kondapi,1993,456,159,Kondapi,110,7,0
+11-28-549-05137-591303,Pedakandlagunta,Village,,Kondapi,2834,727,103,Kondapi,110,8,1
+11-28-549-05137-591304,Ilavera,Village,,Kondapi,3081,679,134,Kondapi,110,7,0
+11-28-549-05137-591305,Kondapi,Village,,Kondapi,4928,771,83,Kondapi,110,7,0
+11-28-549-05137-591306,Peridepi,Village,,Kondapi,2819,1293,56,Kondapi,110,7,0
+11-28-549-05137-591307,Muppavaram,Village,,Kondapi,3406,1099,15,Kondapi,110,7,0
+11-28-549-05137-591308,Chodavaram,Village,,Kondapi,1638,638,33,Kondapi,110,7,0
+11-28-549-05137-591309,Vennuru,Village,,Kondapi,3312,836,31,Kondapi,110,7,0
+11-28-549-05137-591310,China Venkana Palem,Village,,Kondapi,970,500,0,Kondapi,110,7,0
+11-28-549-05137-591311,K Uppalapadu,Village,,Kondapi,2968,953,150,Kondapi,110,7,0
+11-28-549-05138-591312,Lakshmi Puram,Village,,Santhanuthala Padu,809,298,32,Santhanuthalapadu,107,7,0
+11-28-549-05138-591313,Rudravaram,Village,,Santhanuthala Padu,1943,771,7,Santhanuthalapadu,107,7,0
+11-28-549-05138-591314,Guruvareddy Palem,Village,,Santhanuthala Padu,1548,594,11,Santhanuthalapadu,107,7,0
+11-28-549-05138-591315,Mynampadu,Village,,Santhanuthala Padu,5283,1301,273,Santhanuthalapadu,107,7,0
+11-28-549-05138-591316,Endluru,Village,,Santhanuthala Padu,2867,932,46,Santhanuthalapadu,107,7,0
+11-28-549-05138-591318,Gangavaram,Village,,Santhanuthala Padu,12400,3024,494,Santhanuthalapadu,107,7,0
+11-28-549-05138-591319,Konagani Vari Palem,Village,,Santhanuthala Padu,566,0,32,Santhanuthalapadu,107,7,0
+11-28-549-05138-591320,Pidathalagudi Padu,Village,,Santhanuthala Padu,2148,752,14,Santhanuthalapadu,107,7,0
+11-28-549-05138-591321,Gummalam Padu,Village,,Santhanuthala Padu,2061,354,10,Santhanuthalapadu,107,7,0
+11-28-549-05138-591322,Yenikapadu,Village,,Santhanuthala Padu,2119,964,57,Santhanuthalapadu,107,7,0
+11-28-549-05138-591323,Bhatla Machavaram,Village,,Santhanuthala Padu,3861,1029,16,Santhanuthalapadu,107,7,0
+11-28-549-05138-591324,Matti Padu,Village,,Santhanuthala Padu,2642,844,59,Santhanuthalapadu,107,7,0
+11-28-549-05138-591325,Chilakapadu,Village,,Santhanuthala Padu,2202,580,86,Santhanuthalapadu,107,7,0
+11-28-549-05138-591326,Padamati Thakkella Padu,Village,,Santhanuthala Padu,1247,545,0,Santhanuthalapadu,107,7,0
+11-28-549-05138-591327,Mangamuru,Village,,Santhanuthala Padu,3851,1897,20,Santhanuthalapadu,107,7,0
+11-28-549-05139-591328,Throvagunta,Village,,Ongole,7992,3128,123,Ongole,108,4,0
+11-28-549-05139-591329,Karavadi,Village,,Ongole,6327,2681,210,Ongole,108,4,0
+11-28-549-05139-591330,Ulichi,Village,,Ongole,2667,1146,20,Ongole,108,5,0
+11-28-549-05139-591331,Devaram Padu,Village,,Ongole,6366,1015,64,Ongole,108,5,0
+11-28-549-05139-591332,Chejerla,Village,,Ongole,1240,417,14,Ongole,108,4,0
+11-28-549-05139-591334,Gudimella Padu,Village,,Ongole,543,333,0,Ongole,108,4,0
+11-28-549-05139-591337,Vengamukka Palem,Village,,Ongole,2404,1468,37,Ongole,108,6,0
+11-28-549-05139-591338,Sarvereddy Palem,Village,,Ongole,2181,733,23,Ongole,108,6,0
+11-28-549-05139-591339,Yerajerla,Village,,Ongole,2913,864,20,Ongole,108,6,0
+11-28-549-05139-591340,Cheruvu Kommu Palem,Village,,Ongole,3062,1265,234,Ongole,108,6,0
+11-28-549-05139-591341,Mangaladri Puram,Village,,Ongole,892,0,0,Ongole,108,6,0
+11-28-549-05139-591343,Narasa Puram,Village,,Ongole,684,65,19,Ongole,108,6,0
+11-28-549-05140-591345,Allur,Village,,Kotha Patnam,2246,877,34,Ongole,108,5,0
+11-28-549-05140-591346,Padarthi,Village,,Kotha Patnam,8439,1208,469,Ongole,108,5,0
+11-28-549-05140-591347,Alluru Kotha Patnam,Village,,Kotha Patnam,21729,2828,2746,Ongole,108,5,0
+11-28-549-05140-591348,Raju Palem,Village,,Kotha Patnam,3427,583,116,Ongole,108,5,0
+11-28-549-05140-591349,Ethamukkala,Village,,Kotha Patnam,6995,1183,1179,Ongole,108,5,0
+11-28-549-05140-591350,Payakari Khandrika,Village,,Kotha Patnam,572,571,0,Ongole,108,5,0
+11-28-549-05140-591351,Madanur,Village,,Kotha Patnam,6598,1565,672,Ongole,108,5,0
+11-28-549-05141-591352,Konijedu,Village,,Tangutur,4005,806,14,Kondapi,110,5,0
+11-28-549-05141-591353,Ponduru,Village,,Tangutur,3746,1287,194,Kondapi,110,5,0
+11-28-549-05141-591354,M Nidamalur,Village,,Tangutur,3847,1844,2,Kondapi,110,5,0
+11-28-549-05141-591355,Marlapadu,Village,,Tangutur,2808,1175,35,Kondapi,110,5,0
+11-28-549-05141-591356,Kandukur,Village,,Tangutur,3227,1541,30,Kondapi,110,5,0
+11-28-549-05141-591357,Karumanchi,Village,,Tangutur,4031,2092,223,Kondapi,110,5,0
+11-28-549-05141-591358,Jayavaram,Village,,Tangutur,1627,751,52,Kondapi,110,5,0
+11-28-549-05141-591359,Mallavar Padu,Village,,Tangutur,1823,352,139,Kondapi,110,5,0
+11-28-549-05141-591361,Valluru,Village,,Tangutur,3476,1011,43,Kondapi,110,5,0
+11-28-549-05141-591362,Vasepallepadu,Village,,Tangutur,1044,412,4,Kondapi,110,5,0
+11-28-549-05141-591365,Turupunaidupalem,Village,,Tangutur,1913,572,157,Kondapi,110,5,0
+11-28-549-05141-591366,Tangutur,Village,,Tangutur,27652,10262,720,Kondapi,110,5,0
+11-28-549-05141-591367,Ananthavaram,Village,,Tangutur,2447,933,122,Kondapi,110,5,0
+11-28-549-05141-591368,Velagapudi,Village,,Tangutur,972,629,0,Kondapi,110,5,0
+11-28-549-05142-591370,Narasimhanayani Khandrika,Village,,Zarugumilli,1465,364,26,Kondapi,110,7,0
+11-28-549-05142-591371,Vardhineni Palem,Village,,Zarugumilli,1919,421,40,Kondapi,110,7,0
+11-28-549-05142-591372,Patcheva,Village,,Zarugumilli,2721,1231,46,Kondapi,110,7,0
+11-28-549-05142-591373,Kamepalle Agraharam,Village,,Zarugumilli,244,46,0,Kondapi,110,7,0
+11-28-549-05142-591374,Kame Palle,Village,,Zarugumilli,3284,722,73,Kondapi,110,7,0
+11-28-549-05142-591376,Chatukupadu,Village,,Zarugumilli,1555,996,85,Kondapi,110,7,0
+11-28-549-05142-591377,Paidi Padu,Village,,Zarugumilli,3428,796,10,Kondapi,110,7,0
+11-28-549-05142-591378,Ramachandrapuram,Village,,Zarugumilli,976,384,0,Kondapi,110,7,0
+11-28-549-05142-591380,Narasingolu,Village,,Zarugumilli,1941,470,30,Kondapi,110,7,0
+11-28-549-05142-591382,Yeduluru Padu,Village,,Zarugumilli,2710,659,248,Kondapi,110,7,0
+11-28-549-05142-591383,Chirrikura Padu,Village,,Zarugumilli,2225,883,45,Kondapi,110,7,0
+11-28-549-05142-591384,Davagudur,Village,,Zarugumilli,1601,391,85,Kondapi,110,7,0
+11-28-549-05142-591385,Thumadu,Village,,Zarugumilli,1458,750,88,Kondapi,110,7,0
+11-28-549-05142-591386,Paleti Padumacharlavari Khandrika,Village,,Zarugumilli,376,376,0,Kondapi,110,7,0
+11-28-549-05142-591387,Paleti Padu,Village,,Zarugumilli,2038,762,20,Kondapi,110,7,0
+11-28-549-05142-591388,Vavileti Padu,Village,,Zarugumilli,2017,994,152,Kondapi,110,7,0
+11-28-549-05142-591390,Zarugumilli,Village,,Zarugumilli,5912,2883,155,Kondapi,110,7,0
+11-28-549-05142-591391,N M V Khandrika,Village,,Zarugumilli,98,0,10,Kondapi,110,7,0
+11-28-549-05142-591392,Nandanavanam,Village,,Zarugumilli,2310,739,18,Kondapi,110,7,0
+11-28-549-05142-591393,K Bitragunta,Village,,Zarugumilli,4588,1045,568,Kondapi,110,7,0
+11-28-549-05143-591394,Mekapadu Z,Village,,Ponnaluru,943,261,16,Kondapi,110,8,0
+11-28-549-05143-591395,Kotapadu,Village,,Ponnaluru,2676,518,12,Kondapi,110,8,0
+11-28-549-05143-591396,Rajolupadu,Village,,Ponnaluru,1357,669,0,Kondapi,110,8,0
+11-28-549-05143-591397,Manginapadu,Village,,Ponnaluru,318,179,0,Kondapi,110,8,0
+11-28-549-05143-591398,Chennipadu,Village,,Ponnaluru,1997,601,17,Kondapi,110,8,0
+11-28-549-05143-591400,Ravula Kollu,Village,,Ponnaluru,2292,681,84,Kondapi,110,8,0
+11-28-549-05143-591401,Uppala Dinne,Village,,Ponnaluru,1113,721,0,Kondapi,110,8,0
+11-28-549-05143-591402,Vempadu,Village,,Ponnaluru,922,382,0,Kondapi,110,8,0
+11-28-549-05143-591403,Muppalla,Village,,Ponnaluru,1705,593,14,Kondapi,110,8,0
+11-28-549-05143-591404,Singara Botla Palem,Village,,Ponnaluru,1758,698,41,Kondapi,110,8,0
+11-28-549-05143-591405,Vellaturikalidasuvarikhandrika,Village,,Ponnaluru,193,0,0,Kondapi,110,8,0
+11-28-549-05143-591406,Vellaturu,Village,,Ponnaluru,1428,481,3,Kondapi,110,8,0
+11-28-549-05143-591407,Ponnaluru,Village,,Ponnaluru,7461,1332,403,Kondapi,110,8,0
+11-28-549-05143-591408,Ponnaluru Gudavari Khandrika,Village,,Ponnaluru,132,0,0,Kondapi,110,8,0
+11-28-549-05143-591409,Cherukuru,Village,,Ponnaluru,7275,1822,221,Kondapi,110,8,0
+11-28-549-05143-591410,Boganampadu,Village,,Ponnaluru,2931,708,70,Kondapi,110,8,0
+11-28-549-05143-591411,Malepadu,Village,,Ponnaluru,1590,274,31,Kondapi,110,8,0
+11-28-549-05143-591412,Lingam Gunta,Village,,Ponnaluru,1137,228,24,Kondapi,110,8,0
+11-28-549-05143-591413,Chouta Palem,Village,,Ponnaluru,1784,532,0,Kondapi,110,8,0
+11-28-549-05143-591414,Ippagunta,Village,,Ponnaluru,2721,793,64,Kondapi,110,8,0
+11-28-549-05143-591415,Pedavenkanna Palem,Village,,Ponnaluru,1283,571,0,Kondapi,110,8,0
+11-28-549-05147-591505,Veeranna Palem,Village,,Voletivaripalem,251,0,27,Kandukur,109,8,0
+11-28-549-05147-591506,Polineni Cheruvu,Village,,Voletivaripalem,1589,669,107,Kandukur,109,8,0
+11-28-549-05147-591507,Ramachandrapuram,Village,,Voletivaripalem,1856,308,70,Kandukur,109,8,0
+11-28-549-05147-591508,Nawabpalem,Village,,Voletivaripalem,1420,742,16,Kandukur,109,8,0
+11-28-549-05147-591509,East Polineni Palem,Village,,Voletivaripalem,2017,551,10,Kandukur,109,8,0
+11-28-549-05147-591510,Voletivaripalem,Village,,Voletivaripalem,3622,806,136,Kandukur,109,8,0
+11-28-549-05147-591511,Chundi,Village,,Voletivaripalem,4350,404,133,Kandukur,109,8,0
+11-28-549-05147-591512,Ramalingapuram,Village,,Voletivaripalem,119,0,0,Kandukur,109,8,0
+11-28-549-05147-591513,Ayyavaripalle,Village,,Voletivaripalem,1521,263,45,Kandukur,109,8,0
+11-28-549-05147-591514,Z Uppalapadu,Village,,Voletivaripalem,790,201,24,Kandukur,109,8,0
+11-28-549-05147-591515,Kondasamudram,Village,,Voletivaripalem,1251,310,4,Kandukur,109,8,0
+11-28-549-05147-591516,Sameerapalem,Village,,Voletivaripalem,1837,675,130,Kandukur,109,8,0
+11-28-549-05147-591517,Nekunampuram Pokur,Village,,Voletivaripalem,7870,3449,149,Kandukur,109,8,0
+11-28-549-05147-591518,Nukavaram,Village,,Voletivaripalem,535,286,0,Kandukur,109,8,0
+11-28-549-05147-591519,Kakutur,Village,,Voletivaripalem,1527,576,2,Kandukur,109,8,0
+11-28-549-05147-591521,Singamnenipalle,Village,,Voletivaripalem,1469,549,32,Kandukur,109,8,0
+11-28-549-05147-591522,Kondareddipalem,Village,,Voletivaripalem,299,203,0,Kandukur,109,8,0
+11-28-549-05147-591523,Naladalapur,Village,,Voletivaripalem,2059,837,0,Kandukur,109,8,0
+11-28-549-05147-591524,Sakhavaram,Village,,Voletivaripalem,2992,1069,8,Kandukur,109,8,0
+11-28-549-05147-591525,Kalavalla,Village,,Voletivaripalem,2481,805,19,Kandukur,109,8,0
+11-28-549-05148-591526,G Meka Padu,Village,,Kandukur,1237,653,0,Kandukur,109,9,0
+11-28-549-05148-591528,Pandalapadu,Village,,Kandukur,1173,385,0,Kandukur,109,9,0
+11-28-549-05148-591529,Jillelamudi,Village,,Kandukur,1713,321,47,Kandukur,109,9,0
+11-28-549-05148-591530,Vikkiralapeta,Village,,Kandukur,1493,545,82,Kandukur,109,9,0
+11-28-549-05148-591531,Palukur,Village,,Kandukur,5849,1800,235,Kandukur,109,9,0
+11-28-549-05148-591532,Kondikandukur,Village,,Kandukur,1587,527,7,Kandukur,109,9,0
+11-28-549-05148-591533,Kovur,Village,,Kandukur,2246,571,135,Kandukur,109,9,0
+11-28-549-05148-591534,Anantha Sagaram,Village,,Kandukur,1115,391,0,Kandukur,109,9,0
+11-28-549-05148-591535,Mahadevapuram R,Village,,Kandukur,3512,542,491,Kandukur,109,9,0
+11-28-549-05148-591536,Ogur,Village,,Kandukur,3319,993,114,Kandukur,109,9,0
+11-28-549-05148-591537,Kancharagunta,Village,,Kandukur,805,319,0,Kandukur,109,9,0
+11-28-549-05148-591538,Kondamudusu Palem,Village,,Kandukur,2886,619,84,Kandukur,109,9,0
+11-28-549-05148-591539,Anandapuram,Village,,Kandukur,2547,855,49,Kandukur,109,9,0
+11-28-549-05148-591540,Mopadu,Village,,Kandukur,3010,685,97,Kandukur,109,9,0
+11-28-549-05148-591541,Machavaram,Village,,Kandukur,6415,1711,463,Kandukur,109,9,0
+11-28-549-05148-591542,Madanagopalapuram,Village,,Kandukur,409,246,120,Kandukur,109,9,0
+11-28-549-05148-591543,Palur,Village,,Kandukur,1730,786,329,Kandukur,109,9,0
+11-28-549-05148-591544,Donda Padu,Village,,Kandukur,477,159,0,Kandukur,109,9,0
+11-28-549-05149-591545,Kalikivaya,Village,,Singarayakonda,2340,859,31,Kondapi,110,7,0
+11-28-549-05149-591546,Kanumalla,Village,,Singarayakonda,2727,332,307,Kondapi,110,7,0
+11-28-549-05149-591547,Sanampudi,Village,,Singarayakonda,4264,1996,211,Kondapi,110,7,0
+11-28-549-05149-591550,Pakala,Village,,Singarayakonda,14467,2744,353,Kondapi,110,7,0
+11-28-549-05149-591551,Bingini Palle,Village,,Singarayakonda,4226,803,838,Kondapi,110,7,0
+11-28-549-05150-591554,Jagamreddi Khandrika,Village,,Lingasamudram,1099,86,83,Kandukur,109,8,0
+11-28-549-05150-591555,Vengalapuram,Village,,Lingasamudram,947,312,26,Kandukur,109,8,0
+11-28-549-05150-591556,Mukteswaram,Village,,Lingasamudram,196,118,0,Kandukur,109,8,0
+11-28-549-05150-591557,Mala Konda Rayunipalem,Village,,Lingasamudram,927,186,59,Kandukur,109,8,0
+11-28-549-05150-591558,Veera Raghavuni Kota,Village,,Lingasamudram,2715,541,74,Kandukur,109,8,0
+11-28-549-05150-591559,Viswanadhapuram,Village,,Lingasamudram,852,256,0,Kandukur,109,8,0
+11-28-549-05150-591560,Thimmareddy Palem,Village,,Lingasamudram,2199,328,1,Kandukur,109,8,0
+11-28-549-05150-591561,Lingasamudram,Village,,Lingasamudram,6718,1206,252,Kandukur,109,8,0
+11-28-549-05150-591562,Mogilicherla,Village,,Lingasamudram,2768,453,59,Kandukur,109,8,0
+11-28-549-05150-591564,Racheruvurajupalem,Village,,Lingasamudram,675,162,4,Kandukur,109,8,0
+11-28-549-05150-591565,Cheemalapenta,Village,,Lingasamudram,857,344,0,Kandukur,109,8,0
+11-28-549-05150-591566,Pentrala,Village,,Lingasamudram,1018,356,135,Kandukur,109,8,0
+11-28-549-05150-591567,Rallapadu,Village,,Lingasamudram,886,258,0,Kandukur,109,8,0
+11-28-549-05150-591568,Gangapalem,Village,,Lingasamudram,863,422,0,Kandukur,109,8,0
+11-28-549-05150-591570,Thunugunta,Village,,Lingasamudram,632,253,13,Kandukur,109,8,0
+11-28-549-05150-591571,Anneboinapalle,Village,,Lingasamudram,3056,1125,11,Kandukur,109,8,0
+11-28-549-05150-591572,Chinapavani,Village,,Lingasamudram,3226,732,195,Kandukur,109,8,0
+11-28-549-05150-591573,Mutyalapadu,Village,,Lingasamudram,8460,1870,737,Kandukur,109,8,0
+11-28-549-05151-591574,Parakonda Paduagraharam,Village,,Gudluru,461,328,0,Kandukur,109,8,1
+11-28-549-05151-591575,Parakondapadu,Village,,Gudluru,1303,657,4,Kandukur,109,8,1
+11-28-549-05151-591576,Dappalampadu,Village,,Gudluru,981,306,51,Kandukur,109,8,1
+11-28-549-05151-591577,Gundlapalem,Village,,Gudluru,1640,769,54,Kandukur,109,8,1
+11-28-549-05151-591578,Kothapeta,Village,,Gudluru,1387,516,32,Kandukur,109,9,0
+11-28-549-05151-591579,Swarnajipuram,Village,,Gudluru,3624,1083,595,Kandukur,109,9,0
+11-28-549-05151-591580,Gudluru,Village,,Gudluru,8989,2281,1213,Kandukur,109,9,0
+11-28-549-05151-591581,Basireddy Palem,Village,,Gudluru,2686,707,44,Kandukur,109,8,1
+11-28-549-05151-591582,Darakanipadu,Village,,Gudluru,2251,536,0,Kandukur,109,8,1
+11-28-549-05151-591583,Puretipalle,Village,,Gudluru,2686,909,308,Kandukur,109,8,1
+11-28-549-05151-591584,Venkam Peta,Village,,Gudluru,347,0,40,Kandukur,109,9,0
+11-28-549-05151-591585,Chinala Trapi,Village,,Gudluru,3188,754,580,Kandukur,109,9,0
+11-28-549-05151-591586,Nayudupalem,Village,,Gudluru,1439,427,212,Kandukur,109,9,0
+11-28-549-05151-591587,Ammavari Palem,Village,,Gudluru,2577,834,39,Kandukur,109,9,0
+11-28-549-05151-591588,Potluru,Village,,Gudluru,1480,234,375,Kandukur,109,9,0
+11-28-549-05151-591589,Mocherla,Village,,Gudluru,3784,1076,647,Kandukur,109,9,0
+11-28-549-05151-591590,Ravur,Village,,Gudluru,3195,441,249,Kandukur,109,9,0
+11-28-549-05151-591591,Chevuru,Village,,Gudluru,4865,1817,653,Kandukur,109,9,0
+11-28-549-05152-591592,Atmakur,Village,,Ulavapadu,1818,840,2,Kandukur,109,9,0
+11-28-549-05152-591593,Manneti Kota,Village,,Ulavapadu,2877,801,554,Kandukur,109,9,0
+11-28-549-05152-591594,Karedu,Village,,Ulavapadu,12573,1431,2970,Kandukur,109,9,0
+11-28-549-05152-591595,K Rajupalem,Village,,Ulavapadu,13106,3786,1733,Kandukur,109,9,0
+11-28-549-05152-591597,Bheemavaram,Village,,Ulavapadu,5321,1837,53,Kandukur,109,9,0
+11-28-549-05152-591598,Baddepudi,Village,,Ulavapadu,1773,792,17,Kandukur,109,9,0
+11-28-549-05152-591599,Krishnapuram,Village,,Ulavapadu,1505,74,219,Kandukur,109,9,0
+11-28-549-05152-591600,Veerepalle,Village,,Ulavapadu,2069,511,995,Kandukur,109,9,0
+11-28-549-05152-591601,Chagallu,Village,,Ulavapadu,2418,421,587,Kandukur,109,9,0
+11-28-549-05152-591602,Chaki Cherla,Village,,Ulavapadu,8222,937,800,Kandukur,109,9,0
+11-28-549-05152-591603,Ramayapatnam,Village,,Ulavapadu,2236,317,169,Kandukur,109,9,0
+11-28-549-05112-590769,Addanki North U,Village,,Addanki,48022,10027,2241,Addanki,105,3,0
+11-28-549-05148-802989,Kandukur,Town,,Kandukur,57246,8734,2217,Kandukur,109,9,0
+11-28-549-05149-591552,Mulaguntapadu,Town,,Singarayakonda,7145,1285,162,Kondapi,110,7,0

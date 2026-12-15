@@ -1,0 +1,521 @@
+vid,village,type,part,mandal,pop,sc,st,old_ac,P0,R1,moved_R1,R2,moved_R2,R3,moved_R3,R4,moved_R4,R5,moved_R5,R6,moved_R6
+11-28-553-05309-803007#p1,Guntakal,Town,"city part 1 of 6 (equal population, no ward map)",Guntakal,21357,3152,475,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-803007#p2,Guntakal,Town,"city part 2 of 6 (equal population, no ward map)",Guntakal,21357,3152,475,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-803007#p3,Guntakal,Town,"city part 3 of 6 (equal population, no ward map)",Guntakal,21357,3152,475,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-803007#p4,Guntakal,Town,"city part 4 of 6 (equal population, no ward map)",Guntakal,21357,3152,475,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-803007#p5,Guntakal,Town,"city part 5 of 6 (equal population, no ward map)",Guntakal,21357,3152,475,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-803007#p6,Guntakal,Town,"city part 6 of 6 (equal population, no ward map)",Guntakal,21357,3152,475,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05310-594760,Gooty,Town,,Gooty,48838,9217,1120,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05313-803008#p1,Tadpatri,Town,"city part 1 of 5 (equal population, no ward map)",Tadpatri,24367,2918,401,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-803008#p2,Tadpatri,Town,"city part 2 of 5 (equal population, no ward map)",Tadpatri,24367,2918,401,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-803008#p3,Tadpatri,Town,"city part 3 of 5 (equal population, no ward map)",Tadpatri,24367,2918,401,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-803008#p4,Tadpatri,Town,"city part 4 of 5 (equal population, no ward map)",Tadpatri,24367,2918,401,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-803008#p5,Tadpatri,Town,"city part 5 of 5 (equal population, no ward map)",Tadpatri,24367,2918,401,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05321-594956,Kalyandurg,Town,,Kalyandurg,39855,4396,902,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05304-594641,Malapanagudi,Village,,D Hirehal,970,147,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594642,H Siddapuram,Village,,D Hirehal,1758,86,627,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594643,Obulapuram,Village,,D Hirehal,3541,754,16,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594644,D Hirehal,Village,,D Hirehal,8996,840,171,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594646,Lakshmipuram,Village,,D Hirehal,158,0,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594647,Madenahalli,Village,,D Hirehal,1393,0,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594648,Lingamanahalli,Village,,D Hirehal,872,109,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594649,Jajarakal,Village,,D Hirehal,960,312,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594650,Hirdehal,Village,,D Hirehal,912,189,12,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594651,Pulakurthi,Village,,D Hirehal,5102,628,6,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594652,Nagalapuram,Village,,D Hirehal,4038,586,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594653,Somalapuram,Village,,D Hirehal,1712,441,5,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594654,Kudulur,Village,,D Hirehal,4426,124,3,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594655,Dodagatta,Village,,D Hirehal,1145,288,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594656,Kadalur,Village,,D Hirehal,2365,495,3,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594657,Hulikal,Village,,D Hirehal,2120,255,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05304-594658,Muradi,Village,,D Hirehal,6145,1628,48,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-594659,Mechiri,Village,,Rayadurg,1946,325,2,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-594660,Mallapuram,Village,,Rayadurg,3720,706,252,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-594661,Chadam,Village,,Rayadurg,3417,558,6,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-594662,Bondankal,Village,,Rayadurg,2454,399,1183,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594663,Gramadatla,Village,,Rayadurg,4528,931,7,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594664,D Kondapuram,Village,,Rayadurg,2804,58,0,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594665,Vadrahonnur,Village,,Rayadurg,1442,132,0,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594666,Kontanapalli,Village,,Rayadurg,1260,345,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-594667,Udegolam,Village,,Rayadurg,4192,1641,11,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-594668,Baginayakana Halli,Village,,Rayadurg,3042,507,33,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594669,Avuladatla,Village,,Rayadurg,1776,279,631,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594670,Nagireddipalle,Village,,Rayadurg,2057,389,0,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594671,Veparalla,Village,,Rayadurg,4640,829,0,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05305-594672,Junjurampalle,Village,,Rayadurg,3664,796,2,Rayadurg,148,7,1,7,1,7,1,7,1,7,1,7,1
+11-28-553-05306-594673,Ganigera,Village,,Kanekal,5523,1121,5,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594674,Yerragunta,Village,,Kanekal,6606,748,29,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594675,Hulikera,Village,,Kanekal,5926,983,5,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594676,Bennikal,Village,,Kanekal,2075,195,4,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594677,Ratchumarri,Village,,Kanekal,1950,378,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594678,Kanekal,Village,,Kanekal,19731,1885,139,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594679,Udegolam,Village,,Kanekal,1977,277,4,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594680,Brahmasamudram,Village,,Kanekal,2593,316,7,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594681,Bidurukontham,Village,,Kanekal,982,265,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594682,Meenahalli,Village,,Kanekal,844,406,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594683,Garudachedu,Village,,Kanekal,1566,527,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594684,Thumbiganur,Village,,Kanekal,2718,421,1,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594685,N Hanumapuram,Village,,Kanekal,2005,275,2,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594686,Sollapuram,Village,,Kanekal,2029,521,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594687,Malyam,Village,,Kanekal,3212,719,9,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594688,Kalekurthi,Village,,Kanekal,1933,343,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05306-594689,Hanakanahal,Village,,Kanekal,3309,492,0,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05307-594690,Nemakallu,Village,,Bommanahal,2585,202,11,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594691,Untakal,Village,,Bommanahal,3804,793,77,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594692,Bommanahal,Village,,Bommanahal,4952,543,44,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594693,Kuruvalli,Village,,Bommanahal,3080,146,92,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594694,Siddarampuram,Village,,Bommanahal,1411,253,2,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594695,Haresamudram,Village,,Bommanahal,1321,135,8,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594696,Bollanaguddam,Village,,Bommanahal,4644,573,14,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594697,Kalludevanahalli,Village,,Bommanahal,1888,189,11,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594698,Bandur,Village,,Bommanahal,2887,406,0,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594699,Uddehal,Village,,Bommanahal,4897,576,188,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594700,Kolaganahalli,Village,,Bommanahal,4134,446,0,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594701,Elanji,Village,,Bommanahal,1489,187,0,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594702,Sreedharaghattu,Village,,Bommanahal,5023,687,27,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594703,Singanahalli,Village,,Bommanahal,3248,845,0,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594704,Govindawada,Village,,Bommanahal,4721,555,0,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05307-594705,D Honnur,Village,,Bommanahal,5905,554,3,Rayadurg,148,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594706,Donekal,Village,,Vidapanakal,2540,175,2,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594707,Kadadarabenchi,Village,,Vidapanakal,818,110,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594708,Gadekal,Village,,Vidapanakal,5470,809,33,Uravakonda,149,1,1,1,1,1,1,1,1,1,1,1,1
+11-28-553-05308-594709,Hanchanahal,Village,,Vidapanakal,2246,313,1,Uravakonda,149,1,1,1,1,1,1,1,1,1,1,1,1
+11-28-553-05308-594710,Poliki,Village,,Vidapanakal,2330,694,11,Uravakonda,149,1,1,1,1,1,1,1,1,1,1,1,1
+11-28-553-05308-594711,N Thimmapuram,Village,,Vidapanakal,771,231,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594712,Velpumadugu,Village,,Vidapanakal,5822,873,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594713,Vidapanakal,Village,,Vidapanakal,8763,1045,32,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594714,Malapuram,Village,,Vidapanakal,1094,231,14,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594715,Karakamukkala,Village,,Vidapanakal,2523,676,18,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594716,Havaligi,Village,,Vidapanakal,7408,1257,23,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594717,Palthur,Village,,Vidapanakal,9270,892,8,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594718,Cheekalaguriki,Village,,Vidapanakal,2136,395,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05308-594719,Undabanda,Village,,Vidapanakal,2285,104,12,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05309-594720,Kasapuram,Village,,Guntakal,3692,535,30,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594721,Sangala,Village,,Guntakal,386,8,0,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594722,Dosaludiki,Village,,Guntakal,1649,304,11,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594723,Gundala,Village,,Guntakal,1740,294,1257,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594724,Ameenpalle,Village,,Guntakal,697,70,0,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594725,Konganapalle,Village,,Guntakal,3886,402,242,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594726,Sankarabanda,Village,,Guntakal,715,164,0,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594727,Obulapuram,Village,,Guntakal,1449,135,145,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594728,Yerrathimmarayachervu,Village,,Guntakal,3399,639,1,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594729,Patha Kothachervu,Village,,Guntakal,3064,305,13,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594730,Nakkanadoddi,Village,,Guntakal,3098,90,518,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594731,Thimmapuram,Village,,Guntakal,1840,168,20,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594733,Donimukkala,Village,,Guntakal,1035,159,0,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594734,Nelagonda,Village,,Guntakal,5403,573,1057,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594735,Dancherla,Village,,Guntakal,2489,194,0,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594736,Nagasamudram,Village,,Guntakal,7891,642,833,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05309-594737,Ayyavaripalle,Village,,Guntakal,1080,230,37,Guntakal,150,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-553-05310-594738,Bethapalle,Village,,Gooty,3712,641,42,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594739,Utakallu,Village,,Gooty,1162,113,0,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594740,Ubicherla,Village,,Gooty,2199,462,0,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594741,Karadikonda,Village,,Gooty,2732,453,44,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594742,Dharmapuram,Village,,Gooty,721,162,22,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594743,Basinepalle,Village,,Gooty,2448,127,630,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594744,Kojjepalle,Village,,Gooty,3622,608,0,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594745,Rajapuram,Village,,Gooty,1754,754,47,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594746,Marnepalle,Village,,Gooty,387,11,0,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594747,Peddoddi,Village,,Gooty,2048,283,478,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594748,Brahmanapalle,Village,,Gooty,1171,197,0,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594749,Eswarapalle,Village,,Gooty,480,18,56,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594750,Mamadur,Village,,Gooty,1347,486,11,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594751,Erragudi,Village,,Gooty,1130,16,476,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594752,Aniganidoddi,Village,,Gooty,863,28,0,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594753,Abbedoddi,Village,,Gooty,1550,325,0,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594754,Turakapalle,Village,,Gooty,1371,474,22,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594756,Kothapeta,Village,,Gooty,3158,528,10,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594757,Engilibanda,Village,,Gooty,594,111,9,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594758,Thondapadu,Village,,Gooty,3034,357,226,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05310-594759,Jakkalacheruvu,Village,,Gooty,4566,508,164,Guntakal,150,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05311-594761,Gooty Ananta Puram,Village,,Peddavadugur,2650,403,0,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594762,Virupapuram,Village,,Peddavadugur,1263,648,1,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594763,G Venkatampalle,Village,,Peddavadugur,1206,359,0,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594764,Appecherla,Village,,Peddavadugur,4796,441,37,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594765,Kristipadu,Village,,Peddavadugur,5776,1078,22,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594766,Muppalagutti,Village,,Peddavadugur,1112,193,13,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594767,Mallenipalle,Village,,Peddavadugur,886,134,2,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594768,Avulampalle,Village,,Peddavadugur,506,39,16,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594769,Miduthuru,Village,,Peddavadugur,1419,576,10,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594770,Peddavadugur,Village,,Peddavadugur,7630,1591,71,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594771,Medimakulapalle,Village,,Peddavadugur,878,102,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594772,Ravuludiki,Village,,Peddavadugur,2671,735,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594773,Konapuram,Village,,Peddavadugur,606,95,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594774,Chintacheruvu,Village,,Peddavadugur,1227,126,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594775,Teliki,Village,,Peddavadugur,923,0,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594776,Chinnavadugur,Village,,Peddavadugur,1340,229,0,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594777,Penakalapadu,Village,,Peddavadugur,1786,360,6,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594778,Konduru,Village,,Peddavadugur,746,331,12,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594779,Nagalapuram,Village,,Peddavadugur,451,50,0,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594780,Dimmagudi,Village,,Peddavadugur,2202,152,5,Tadpatri,151,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05311-594781,Chitturu,Village,,Peddavadugur,1675,369,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594782,Kandlaguduru,Village,,Peddavadugur,1139,322,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594783,Chitrachedu,Village,,Peddavadugur,1834,365,14,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05311-594784,Molakathalla,Village,,Peddavadugur,1049,7,0,Tadpatri,151,2,1,2,1,2,1,2,1,2,1,2,1
+11-28-553-05312-594785,Chandana,Village,,Yadiki,5811,800,90,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594786,Rayalacheruvu,Village,,Yadiki,6493,474,112,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594787,Tutrallapalle,Village,,Yadiki,1518,457,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594788,Nagarur,Village,,Yadiki,2320,582,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594789,Puppala,Village,,Yadiki,2413,384,299,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594790,Thimmapuram,Village,,Yadiki,138,0,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594791,Vemulapadu,Village,,Yadiki,2312,538,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594792,Yadiki,Village,,Yadiki,24018,3317,243,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594793,Obulapuram,Village,,Yadiki,736,0,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594794,Konuppalapadu,Village,,Yadiki,2109,559,1,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594795,Kundanakota,Village,,Yadiki,261,4,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594796,Gudipadu,Village,,Yadiki,1455,49,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594797,Kamalapadu,Village,,Yadiki,3214,643,7,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05312-594798,Nittoor,Village,,Yadiki,3324,420,14,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05313-594799,Brahmanapalle,Village,,Tadpatri,2594,339,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594800,Venkatampalle,Village,,Tadpatri,981,77,18,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594801,Bhogasamudram,Village,,Tadpatri,3870,877,362,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594802,Talaricheruvu,Village,,Tadpatri,1483,301,39,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594803,Uruchinthala,Village,,Tadpatri,1132,143,26,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594804,Velamakur,Village,,Tadpatri,903,126,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594805,Alur,Village,,Tadpatri,1350,358,9,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594806,Sajjaladinne,Village,,Tadpatri,5545,820,114,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594807,Kaverisamudram,Village,,Tadpatri,1190,327,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594808,Chukkalur,Village,,Tadpatri,3394,1324,40,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594809,Puliproddatur,Village,,Tadpatri,439,8,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594810,Gangadevipalle,Village,,Tadpatri,1640,409,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594811,Igudur,Village,,Tadpatri,1816,308,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594812,Seetharampuram,Village,,Tadpatri,72,0,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594813,Komali,Village,,Tadpatri,827,0,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594814,Peddapolamada,Village,,Tadpatri,5802,518,30,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594815,Chinnapolamada,Village,,Tadpatri,4181,1026,11,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594817,Diguvapalle,Village,,Tadpatri,1921,259,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594819,Challavaripalle,Village,,Tadpatri,294,0,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594820,Jambulapadu,Village,,Tadpatri,254,7,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594821,Husenapuram,Village,,Tadpatri,518,156,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594822,Veerapuram,Village,,Tadpatri,824,278,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594823,Bodaipalle,Village,,Tadpatri,1300,266,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594824,Vanganur,Village,,Tadpatri,590,104,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05313-594825,Bondaladinne,Village,,Tadpatri,1115,238,0,Tadpatri,151,5,0,5,0,4,0,4,0,5,0,5,0
+11-28-553-05314-594826,Devanuppalapadu,Village,,Peddapappur,1220,237,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594827,Chinnayakkaluru,Village,,Peddapappur,1296,190,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594828,Peddayakkaluru,Village,,Peddapappur,2602,478,6,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594829,Garladinne,Village,,Peddapappur,1126,135,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594830,Pasalur,Village,,Peddapappur,1621,313,3,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594831,Athiralladinne,Village,,Peddapappur,419,70,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594832,Pendekallu,Village,,Peddapappur,393,117,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594833,Kummetha,Village,,Peddapappur,566,128,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594834,Narasapuram,Village,,Peddapappur,3765,539,5,Tadpatri,151,5,1,5,1,4,1,4,1,5,1,5,1
+11-28-553-05314-594835,Jodidharmapuram,Village,,Peddapappur,96,0,0,Tadpatri,151,5,1,5,1,4,1,4,1,5,1,5,1
+11-28-553-05314-594836,Jutur,Village,,Peddapappur,4529,1487,25,Tadpatri,151,5,1,5,1,4,1,4,1,5,1,5,1
+11-28-553-05314-594837,Dharmapuram,Village,,Peddapappur,1294,10,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594838,Peddapappur,Village,,Peddapappur,4391,563,77,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594839,Chagallu,Village,,Peddapappur,2283,249,13,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594840,Tabjula,Village,,Peddapappur,1809,345,0,Tadpatri,151,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-553-05314-594841,Muchukota,Village,,Peddapappur,4862,964,11,Tadpatri,151,5,1,5,1,4,1,4,1,5,1,5,1
+11-28-553-05314-594842,Amalladinne,Village,,Peddapappur,2357,548,0,Tadpatri,151,5,1,5,1,4,1,4,1,5,1,5,1
+11-28-553-05315-594843,Anumpalle,Village,,Pamidi,2761,96,5,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594844,Khadarpeta,Village,,Pamidi,1246,348,1,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594845,Devarapalle,Village,,Pamidi,2115,378,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594846,Gulimikondla G Kottala,Village,,Pamidi,1231,230,22,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594847,Akkajampalle,Village,,Pamidi,165,6,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594848,Edurur,Village,,Pamidi,1053,508,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594849,Ramarajupalle,Village,,Pamidi,1222,0,5,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594850,Gajarampalle,Village,,Pamidi,1302,417,6,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594851,Pogarur,Village,,Pamidi,343,0,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594852,Thamballapalle,Village,,Pamidi,422,79,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594853,Neelur,Village,,Pamidi,747,194,27,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594854,Kalapuram,Village,,Pamidi,768,0,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594855,Nemallapalle,Village,,Pamidi,732,0,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594856,Sorakayalapeta,Village,,Pamidi,860,23,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594857,Eddulapalle,Village,,Pamidi,2555,390,120,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594858,Ramagiri,Village,,Pamidi,2387,66,1102,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594859,Palyam,Village,,Pamidi,3000,369,1138,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594860,Katrimala,Village,,Pamidi,2438,338,457,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594861,Appajipeta,Village,,Pamidi,686,95,1,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594862,Kandlapalle,Village,,Pamidi,1265,279,11,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594863,Vankarajukalva,Village,,Pamidi,1119,256,0,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05315-594864,Pamidi,Village,,Pamidi,26886,3352,286,Guntakal,150,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05316-594865,Konakondla,Village,,Vajrakarur,11382,2055,115,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594866,Gulapalem,Village,,Vajrakarur,2475,280,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594867,Kamalapadu,Village,,Vajrakarur,1785,172,176,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594868,Vajrakarur,Village,,Vajrakarur,7925,1675,287,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594869,Ganjikunta,Village,,Vajrakarur,1695,338,35,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594870,Pottipadu,Village,,Vajrakarur,1032,374,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594871,Gade Hothur,Village,,Vajrakarur,2392,307,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594872,Chabala,Village,,Vajrakarur,3974,985,29,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594873,Chinna Hothur,Village,,Vajrakarur,1197,478,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594874,Pedda Chinnapyapili,Village,,Vajrakarur,3452,994,777,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594875,Patha Kadamalakunta,Village,,Vajrakarur,1188,224,0,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594876,Ragulapadu,Village,,Vajrakarur,2178,324,204,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594877,Thatrakal,Village,,Vajrakarur,2986,270,1248,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594878,Pandikunta,Village,,Vajrakarur,2214,387,217,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594879,Venkatampalle,Village,,Vajrakarur,3036,221,2202,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05316-594880,Jarutla Rampuram,Village,,Vajrakarur,1096,89,185,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05317-594881,Nerimetla,Village,,Uravakonda,2206,430,1,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594882,Rayampalle,Village,,Uravakonda,1339,409,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594883,Renimakulapalle,Village,,Uravakonda,1666,333,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594884,Budagavi,Village,,Uravakonda,1932,135,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594885,Veligonda,Village,,Uravakonda,1804,235,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594886,Lathavaram,Village,,Uravakonda,2269,377,264,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594887,Shaiksanipalle,Village,,Uravakonda,2899,430,382,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594888,Racharla,Village,,Uravakonda,303,37,154,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594889,Pennahobilam,Village,,Uravakonda,66,0,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594890,Kondapuram,Village,,Uravakonda,710,219,15,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594891,Chinna Musturu,Village,,Uravakonda,1942,402,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594892,Pedda Musturu,Village,,Uravakonda,1409,682,40,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594893,Mopidi,Village,,Uravakonda,2462,129,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594894,Indravathi,Village,,Uravakonda,736,125,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594895,Nimbagal,Village,,Uravakonda,2849,471,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594896,Vyasapuram,Village,,Uravakonda,1518,305,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594897,Amidala,Village,,Uravakonda,6938,1121,54,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594898,Raketla,Village,,Uravakonda,4405,720,393,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594899,Peddakowkuntla,Village,,Uravakonda,3389,663,19,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594900,Y Rampuram,Village,,Uravakonda,2546,368,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05317-594901,Mylarampalle,Village,,Uravakonda,1248,251,8,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594903,Sreerangapuram,Village,,Beluguppa,3432,684,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594904,Narinjagundlapalle,Village,,Beluguppa,1845,424,35,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594905,Beluguppa,Village,,Beluguppa,7457,960,1609,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594906,Thagguparthy,Village,,Beluguppa,2099,634,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594907,Budigumma,Village,,Beluguppa,2026,221,1,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594908,Ankampalle,Village,,Beluguppa,3095,504,6,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594909,Yerragudi,Village,,Beluguppa,1280,404,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594910,Avulenna,Village,,Beluguppa,1422,308,6,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594911,Narasapuram,Village,,Beluguppa,4789,739,932,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594912,Seerpi,Village,,Beluguppa,5023,1149,21,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594913,Duddekunta,Village,,Beluguppa,2513,645,0,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594914,Konampalle,Village,,Beluguppa,853,146,52,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594915,Gangavaram,Village,,Beluguppa,4295,664,242,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05318-594916,Kalvapalle,Village,,Beluguppa,3606,850,530,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594917,Galagala,Village,,Gummagatta,4169,577,0,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594918,Gollapalle,Village,,Gummagatta,7642,1185,28,Rayadurg,148,6,1,6,1,6,1,6,1,6,1,6,1
+11-28-553-05319-594919,Veerapuram,Village,,Gummagatta,2013,389,297,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594920,Belodu,Village,,Gummagatta,4437,531,12,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594921,S Hosahalli,Village,,Gummagatta,449,88,0,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594922,Bhupasamudram,Village,,Gummagatta,4735,712,177,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594923,Kalugodu,Village,,Gummagatta,6781,1454,27,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594924,Pulakunta,Village,,Gummagatta,3299,425,2,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594925,Rangasamudram,Village,,Gummagatta,2047,593,3,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594926,Tallakera,Village,,Gummagatta,7356,1930,23,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05319-594927,Gummagatta,Village,,Gummagatta,6279,1144,5,Rayadurg,148,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05320-594928,Gundiganihalli,Village,,Brahmasamudram,1510,299,1,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594929,Bhyravanithippa,Village,,Brahmasamudram,4243,626,11,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594930,West Kodipalle,Village,,Brahmasamudram,2536,373,1,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594931,Eradikera,Village,,Brahmasamudram,2508,766,0,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594932,Vepalaparthy,Village,,Brahmasamudram,3962,621,45,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594933,Chelimenahalli,Village,,Brahmasamudram,1179,143,0,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594934,Brahmasamudram,Village,,Brahmasamudram,3686,1066,54,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594935,Yerrakondapuram,Village,,Brahmasamudram,504,0,0,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594936,Bhairasamudram,Village,,Brahmasamudram,3528,274,5,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594937,Kannepalle,Village,,Brahmasamudram,5078,775,270,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594938,Theetakal,Village,,Brahmasamudram,2229,438,67,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594939,Pillalapalle,Village,,Brahmasamudram,6028,948,684,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05320-594940,Santhekondapuram,Village,,Brahmasamudram,6171,1186,1,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05321-594941,Hulikal,Village,,Kalyandurg,3262,583,0,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594942,Chapiri,Village,,Kalyandurg,2751,389,82,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594944,Garudapuram,Village,,Kalyandurg,6253,1201,308,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594945,Kurubarahalli,Village,,Kalyandurg,1295,238,0,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594946,Bedrahalli,Village,,Kalyandurg,2202,730,0,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594947,Duradakunta,Village,,Kalyandurg,2345,429,0,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594948,Palavoy,Village,,Kalyandurg,5517,1007,184,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594949,Mudigal,Village,,Kalyandurg,5104,737,0,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594950,Golla,Village,,Kalyandurg,3356,602,38,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594951,East Kodipalle,Village,,Kalyandurg,4259,1014,156,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594952,Varli,Village,,Kalyandurg,754,150,205,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594953,Muddinayanapalle,Village,,Kalyandurg,4387,638,1128,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594954,Manirevu,Village,,Kalyandurg,3882,554,591,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05321-594955,Thimmasamudram,Village,,Kalyandurg,4657,654,250,Kalyandurg,154,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594957,Padamatiyaleru,Village,,Atmakur,6051,945,756,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594958,Talupuru,Village,,Atmakur,4292,1378,0,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594959,Madigubba,Village,,Atmakur,2444,382,311,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594960,Atmakur,Village,,Atmakur,10633,1434,765,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594961,Goridindla,Village,,Atmakur,5918,557,1994,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594962,Sanapa,Village,,Atmakur,4087,466,30,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594963,Brahmana Yaleru,Village,,Atmakur,2555,775,34,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05322-594964,Thopudurthi,Village,,Atmakur,2990,369,27,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05323-594965,Udiripikonda,Village,,Kudair,4803,383,576,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594966,Marutla,Village,,Kudair,2942,197,33,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594967,Kalagalla,Village,,Kudair,1661,579,477,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594968,Ipperu,Village,,Kudair,5390,1535,62,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594969,Cholasamudram,Village,,Kudair,2034,447,105,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594970,Korrakodu,Village,,Kudair,3301,642,12,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594971,Jayapuram,Village,,Kudair,627,141,156,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594972,Mavinamardhanahalli,Village,,Kudair,1126,87,224,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594973,Thimmapuram,Village,,Kudair,4231,1104,73,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594974,Kudair,Village,,Kudair,6315,902,264,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594975,Kamuru,Village,,Kudair,3441,478,50,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594976,Gotukur,Village,,Kudair,1862,377,6,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05323-594977,Brahmanapalle,Village,,Kudair,579,122,23,Uravakonda,149,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-553-05324-594978,Penakacherla,Village,,Garladinne,4792,929,187,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594979,Koppalakonda,Village,,Garladinne,1886,336,18,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594980,Kesavapuram,Village,,Garladinne,1144,423,6,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594981,Muntimadugu,Village,,Garladinne,1723,437,56,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594982,Kalluru Agraharam,Village,,Garladinne,9404,1467,199,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594983,Kalluru,Village,,Garladinne,1841,933,1,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594984,Illuru,Village,,Garladinne,3388,1098,16,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594985,Kanampalle,Village,,Garladinne,1818,536,0,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594986,Ankampeta,Village,,Garladinne,211,0,0,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594987,Sirivaram,Village,,Garladinne,1080,176,11,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594988,Krishnapuram,Village,,Garladinne,2942,32,627,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594989,Yerraguntla,Village,,Garladinne,4780,831,153,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594990,Kotanka,Village,,Garladinne,2225,413,66,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594991,Marthadu,Village,,Garladinne,6140,628,79,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594992,Budedu,Village,,Garladinne,1472,727,17,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594993,Garladinne,Village,,Garladinne,7766,865,237,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594994,Obulapuram,Village,,Garladinne,104,0,0,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05324-594995,Jambuladinne,Village,,Garladinne,1064,246,43,Singanamala,152,4,0,4,0,5,0,5,0,4,0,4,0
+11-28-553-05325-594996,Kallumadi,Village,,Singanamala,3921,1015,89,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-594997,Tarimela,Village,,Singanamala,4681,1527,296,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-594998,Nidhanawada,Village,,Singanamala,1163,392,9,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-594999,Anandaraopeta,Village,,Singanamala,1058,0,0,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595000,Rachepalle,Village,,Singanamala,2403,764,11,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595001,Ullikallu,Village,,Singanamala,2005,457,9,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595002,Korivipalle,Village,,Singanamala,932,253,0,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595003,Joolakalva,Village,,Singanamala,1977,603,3,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595004,Cheelapalle,Village,,Singanamala,404,101,0,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595005,Salakamcheruvu,Village,,Singanamala,2828,416,76,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595007,Narsapuram,Village,,Singanamala,3156,781,109,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595009,Chennavaram,Village,,Singanamala,1676,171,1263,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595010,Lolur,Village,,Singanamala,980,189,141,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595011,Akuledu,Village,,Singanamala,2741,437,65,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595013,Chakrayapeta,Village,,Singanamala,3210,361,25,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595014,Singanamala,Village,,Singanamala,4986,795,39,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595015,Matlagondi,Village,,Singanamala,1391,171,0,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595016,Sodanapalle,Village,,Singanamala,2083,559,44,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05325-595017,Peravali,Village,,Singanamala,2048,442,83,Singanamala,152,4,0,4,0,8,0,8,0,4,0,4,0
+11-28-553-05326-595018,Arakativemula,Village,,Putlur,2034,744,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595019,Surepalli,Village,,Putlur,1711,443,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595020,Chintakunta,Village,,Putlur,863,114,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595021,Kandikapula,Village,,Putlur,615,51,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595022,Putlur,Village,,Putlur,5848,832,11,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595023,Gandlapadu,Village,,Putlur,572,124,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595024,Sanagalaguduru,Village,,Putlur,4285,724,8,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595025,Komatikuntla,Village,,Putlur,1829,303,1,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595026,Cherlopalli,Village,,Putlur,3334,254,1,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595027,Kadavakallu,Village,,Putlur,4040,953,8,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595028,Dosaledu,Village,,Putlur,1683,429,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595029,Madugupalle,Village,,Putlur,2296,0,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595030,Ellutla,Village,,Putlur,2372,550,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595031,Kummanamala,Village,,Putlur,2494,582,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595032,Chalavemula,Village,,Putlur,1247,177,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595033,Chinnamallepalle,Village,,Putlur,44,0,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05326-595034,Chintalapalle,Village,,Putlur,1635,506,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595035,Vemulapalle,Village,,Yellanur,957,273,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595036,Medukurthy,Village,,Yellanur,463,93,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595037,Nitturu,Village,,Yellanur,851,254,20,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595038,Peddamallepalle,Village,,Yellanur,1189,176,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595039,Thirumalapuram,Village,,Yellanur,762,222,1,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595040,Yellanur,Village,,Yellanur,6715,872,18,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595041,Kacharlakunta,Village,,Yellanur,32,0,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595042,Pathapalle,Village,,Yellanur,937,47,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595043,Vennapurapalle,Village,,Yellanur,1791,264,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595044,Kodumurthy,Village,,Yellanur,629,159,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595045,Chilamakuru,Village,,Yellanur,1584,131,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595046,Boppepalle,Village,,Yellanur,2867,516,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595047,Bukkapuram,Village,,Yellanur,2003,683,1,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595048,Aravedu,Village,,Yellanur,296,0,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595049,Mallagundla,Village,,Yellanur,1369,129,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595050,Y Chintakayamanda,Village,,Yellanur,4369,787,7,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595051,Goddumarri,Village,,Yellanur,2998,560,16,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595052,Singavaram,Village,,Yellanur,2898,513,4,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05327-595053,Kalluru,Village,,Yellanur,3022,275,47,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595054,Chamaluru,Village,,Narpala,5937,1304,23,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595055,Nadimidoddi,Village,,Narpala,3783,1009,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595056,Venkatampalle,Village,,Narpala,3638,663,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595057,Narpala,Village,,Narpala,18982,1900,402,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595058,Duggumarri,Village,,Narpala,3009,565,181,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595059,Bondalawada,Village,,Narpala,2180,585,73,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595060,Siddaracherla,Village,,Narpala,1609,803,10,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595061,Durgam,Village,,Narpala,739,418,7,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595062,Bandlapalle,Village,,Narpala,2560,326,0,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595063,B Pappuru,Village,,Narpala,3507,885,254,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595064,Gugudu,Village,,Narpala,6821,1210,60,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05328-595065,Haveli Sodanapalle,Village,,Narpala,2208,608,2,Singanamala,152,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-553-05329-595066,Podaralla,Village,,Bukkaraya Samudram,7635,699,127,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595067,Janthulur,Village,,Bukkaraya Samudram,2584,473,94,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595068,Chedulla,Village,,Bukkaraya Samudram,1621,227,136,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595069,Korrapadu,Village,,Bukkaraya Samudram,3712,734,38,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595070,Chennampalle,Village,,Bukkaraya Samudram,5474,719,178,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595071,Bodiganidoddi,Village,,Bukkaraya Samudram,2082,393,88,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595072,Chennarayunipalle,Village,,Bukkaraya Samudram,50,1,0,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595073,Siddampeta,Village,,Bukkaraya Samudram,430,70,4,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595074,Govindapalle,Village,,Bukkaraya Samudram,2130,247,35,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595075,Bukkarayasamudram,Village,,Bukkaraya Samudram,22000,2372,554,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595076,Reddipalle,Village,,Bukkaraya Samudram,4935,1335,638,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595077,Siddarampuram,Village,,Bukkaraya Samudram,4350,1270,530,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595078,Danduvaripalle,Village,,Bukkaraya Samudram,2014,618,149,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05329-595079,Kondakinda Agraharam,Village,,Bukkaraya Samudram,8367,1771,37,Singanamala,152,8,0,8,0,5,0,5,0,8,0,8,0
+11-28-553-05331-595100,Bommaparthy,Village,,Raptadu,1492,247,14,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595102,Gangulakunta,Village,,Raptadu,796,0,0,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595103,Hampapuram,Village,,Raptadu,2187,370,1,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595104,Gondireddipalle,Village,,Raptadu,3013,529,11,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595105,Bukkacherla,Village,,Raptadu,1416,254,0,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595106,Gandlaparthi,Village,,Raptadu,2221,446,2,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595107,Palacherla,Village,,Raptadu,2279,431,46,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595108,Bandameedapalle,Village,,Raptadu,3640,471,3,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595109,Yerragunta,Village,,Raptadu,1113,196,0,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05331-595110,Maroor,Village,,Raptadu,6290,776,279,Raptadu,155,10,0,10,0,10,0,10,0,10,0,11,0
+11-28-553-05332-595111,Settur,Village,,Settur,4751,1268,26,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595112,Adivigollapalle,Village,,Settur,808,67,0,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595113,Yatakal,Village,,Settur,6597,1132,16,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595114,Bachchupalle,Village,,Settur,2454,576,130,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595116,Ayyagarlapalle,Village,,Settur,1875,590,0,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595117,Mulakaledu,Village,,Settur,13518,1867,2,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595118,Chintarlapalle,Village,,Settur,2688,719,173,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595119,Khairevu,Village,,Settur,6596,1356,383,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05332-595120,Lakshmanpalle,Village,,Settur,3885,892,0,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595121,Basapuram,Village,,Kundurpi,5555,1258,2,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595122,Appilepalle,Village,,Kundurpi,3559,754,3,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595123,Kariganipalle,Village,,Kundurpi,4749,1011,43,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595124,Yenumaladoddi,Village,,Kundurpi,6190,980,30,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595125,S Mallapuram,Village,,Kundurpi,644,97,297,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595126,Bestharapalle,Village,,Kundurpi,6681,781,28,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595127,Kundurpi,Village,,Kundurpi,11516,1568,15,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595128,Malayanur,Village,,Kundurpi,6822,893,12,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595129,Nijavalli,Village,,Kundurpi,2526,663,0,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05333-595130,Jambugumpala,Village,,Kundurpi,4938,1237,3,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595131,Mulakanur,Village,,Kambadur,5622,1475,110,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595132,Thimmapuram,Village,,Kambadur,5833,1858,332,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595133,Kambadur,Village,,Kambadur,15441,4227,919,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595134,Pallur,Village,,Kambadur,5877,1441,847,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595135,Ramapuram,Village,,Kambadur,1972,320,15,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595136,Nuthimadugu,Village,,Kambadur,3897,560,625,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595137,Karthanaparthi,Village,,Kambadur,2459,474,124,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595138,Gulyam,Village,,Kambadur,909,269,16,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595139,Ralla Anantapuram,Village,,Kambadur,2147,312,2,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595140,Rallapalle,Village,,Kambadur,1283,368,209,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595141,Chennampalle,Village,,Kambadur,2521,523,28,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05334-595142,Kurakulapalle,Village,,Kambadur,2838,459,5,Kalyandurg,154,12,0,12,0,12,0,12,0,12,0,12,0
+11-28-553-05305-803006#p1,Rayadurg,Town,"city part 1 of 3 (equal population, no ward map)",Rayadurg,20583,1376,406,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-803006#p2,Rayadurg,Town,"city part 2 of 3 (equal population, no ward map)",Rayadurg,20583,1376,406,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05305-803006#p3,Rayadurg,Town,"city part 3 of 3 (equal population, no ward map)",Rayadurg,20583,1376,406,Rayadurg,148,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-553-05317-594902,Uravakonda,Town,,Uravakonda,35565,4805,809,Uravakonda,149,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-553-05330-803009#p1,Anantapur,Town,"city part 1 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-803009#p2,Anantapur,Town,"city part 2 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-803009#p3,Anantapur,Town,"city part 3 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-803009#p4,Anantapur,Town,"city part 4 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-803009#p5,Anantapur,Town,"city part 5 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-803009#p6,Anantapur,Town,"city part 6 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,9,0,9,0,9,0,9,0,10,0,10,0
+11-28-553-05330-803009#p7,Anantapur,Town,"city part 7 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-803009#p8,Anantapur,Town,"city part 8 of 8 (equal population, no ward map)",Anantapur,22873,1716,679,Anantapur Urban,153,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-803009/2#p1,Anantapur,Town,"city part 1 of 5 (equal population, no ward map)",Anantapur,21375,1604,635,Raptadu,155,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-803009/2#p2,Anantapur,Town,"city part 2 of 5 (equal population, no ward map)",Anantapur,21375,1604,635,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-803009/2#p3,Anantapur,Town,"city part 3 of 5 (equal population, no ward map)",Anantapur,21375,1604,635,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-803009/2#p4,Anantapur,Town,"city part 4 of 5 (equal population, no ward map)",Anantapur,21375,1604,635,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-803009/2#p5,Anantapur,Town,"city part 5 of 5 (equal population, no ward map)",Anantapur,21375,1604,635,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595080,Kodimi,Village,,Anantapur,2844,449,507,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-595081,Thaticherla,Village,,Anantapur,2268,363,10,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-595082,Somanadoddi,Village,,Anantapur,3424,595,80,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-595083,Rachanapalle,Village,,Anantapur,6797,363,206,Anantapur Urban,153,11,0,11,0,11,0,11,0,11,0,9,0
+11-28-553-05330-595083/2,Rachanapalle,Village,,Anantapur,1438,77,44,Raptadu,155,11,0,11,0,11,0,11,0,11,0,9,0
+11-28-553-05330-595084,Sajjalakalva,Village,,Anantapur,532,17,32,Raptadu,155,11,0,11,0,11,0,11,0,11,0,9,0
+11-28-553-05330-595085,Kurugunta,Village,,Anantapur,4586,1500,204,Raptadu,155,11,0,11,0,11,0,11,0,11,0,9,0
+11-28-553-05330-595086,Gollapalle,Village,,Anantapur,130,0,0,Raptadu,155,11,0,11,0,11,0,11,0,11,0,9,0
+11-28-553-05330-595087,Kamarupalle,Village,,Anantapur,1389,86,10,Raptadu,155,11,0,11,0,11,0,11,0,11,0,9,0
+11-28-553-05330-595088,Alamuru,Village,,Anantapur,3326,797,7,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05330-595089,Katiganikalva,Village,,Anantapur,1440,315,12,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05330-595090,Upparapalle,Village,,Anantapur,226,27,2,Anantapur Urban,153,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595090/2,Upparapalle,Village,,Anantapur,2927,356,25,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595091,Itikalapalle,Village,,Anantapur,9167,1188,343,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595092,Jangalapalle,Village,,Anantapur,566,3,0,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595093,Kandakur,Village,,Anantapur,5425,779,2,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595094,Chiyyedu,Village,,Anantapur,5015,1153,57,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595095,Mannila,Village,,Anantapur,2067,403,0,Raptadu,155,10,0,10,0,10,0,10,0,10,0,10,0
+11-28-553-05330-595097,Papampeta,Town,,Anantapur,13850,902,525,Anantapur Urban,153,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-553-05330-595099,Kakkalapalle,Town,,Anantapur,19175,2976,1079,Anantapur Urban,153,9,0,10,0,9,0,10,0,9,0,10,0
+11-28-553-05330-595099/2,Kakkalapalle,Town,,Anantapur,10953,1700,617,Raptadu,155,11,0,11,0,11,0,11,0,11,0,11,0
+11-28-553-05330-595096,Narayanapuram,Town,,Anantapur,14227,548,302,Anantapur Urban,153,11,0,11,0,11,0,11,0,11,0,9,0

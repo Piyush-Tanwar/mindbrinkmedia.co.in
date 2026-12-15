@@ -1,0 +1,670 @@
+district,mandal,pop,sc,st,villages,hq,old_ac
+Alluri Sitharama Raju,Ananthagiri,49019,821,44190,278,Ananthagiri,Araku Valley
+Alluri Sitharama Raju,Araku Valley,56615,497,51817,163,Kantabamsuguda,Araku Valley
+Alluri Sitharama Raju,Chintapalle,71640,600,64703,245,Chintapalle,Paderu
+Alluri Sitharama Raju,Dumbriguda,49029,102,46479,87,Dumbriguda,Araku Valley
+Alluri Sitharama Raju,G Madugula,53884,93,49970,292,G M Kothuru,Paderu
+Alluri Sitharama Raju,Gudem Kotha Veedhi,63174,784,56757,171,Upper Sileru Project Site Camp,Paderu
+Alluri Sitharama Raju,Hukumpeta,51697,57,49594,168,Hukumpeta,Araku Valley
+Alluri Sitharama Raju,Koyyuru,50639,546,41213,136,Koyyuru,Paderu
+Alluri Sitharama Raju,Munchingi Puttu,47418,65,44538,303,Munchingiputtu,Araku Valley
+Alluri Sitharama Raju,Paderu,58983,563,48694,200,Gudivada,Paderu
+Alluri Sitharama Raju,Peda Bayalu,51890,26,49937,268,Peda Koravangi,Araku Valley
+Anakapalli,Anakapalle,186937,11696,1759,36,Bowluvada,Anakapalle
+Anakapalli,Atchutapuram,66577,4037,148,33,Pudimadaka,Yelamanchili
+Anakapalli,Butchayyapeta,66214,5904,277,38,Butchayyapeta,Chodavaram
+Anakapalli,Cheedikada,46643,3160,2982,30,Cheedikada,Madugula
+Anakapalli,Chodavaram,88493,7432,520,31,Chodavaram,Chodavaram
+Anakapalli,Devarapalle,58312,3923,4882,40,Devarapalle,Madugula
+Anakapalli,Golugonda,52852,7481,5791,34,Golugonda,Narsipatnam
+Anakapalli,K Kotapadu,60498,2755,668,32,Chowduvada,Madugula
+Anakapalli,Kasimkota,67262,5125,434,26,Kasimkota,Anakapalle
+Anakapalli,Kotauratla,54510,6454,1271,20,Kotauratla,Payakaraopet
+Anakapalli,Madugula,72006,6411,10576,49,Madugula,Madugula
+Anakapalli,Makavarapalem,57568,5436,143,25,Makavarapalem,Narsipatnam
+Anakapalli,Munagapaka,55520,4513,431,26,Munagapaka,Yelamanchili
+Anakapalli,Nakkapalle,81079,8439,726,31,Nakkapalle,Payakaraopet
+Anakapalli,Narsipatnam,91612,9388,2382,13,Narsipatnam,Narsipatnam
+Anakapalli,Nathavaram,64607,11227,5922,35,Nathavaram,Narsipatnam
+Anakapalli,Paravada,78165,4315,604,15,Greater Visakhapatnam Municipal Corporation Part,Pendurthi
+Anakapalli,Payakaraopeta,93093,17038,350,19,Payakaraopeta,Payakaraopet
+Anakapalli,Rambilli,53913,3661,62,30,Rambilli,Yelamanchili
+Anakapalli,Ravikamatham,70761,5720,4361,33,Ravikamatham,Chodavaram
+Anakapalli,Rolugunta,48388,4542,2423,28,Rolugunta,Chodavaram
+Anakapalli,S Rayavaram,74101,8557,107,22,S Rayavaram,Payakaraopet
+Anakapalli,Sabbavaram,67334,4348,778,28,Greater Visakhapatnam Municipal Corporation Part,Pendurthi
+Anakapalli,Yelamanchili,70553,6498,378,14,Yelamanchili,Yelamanchili
+Ananthapuramu,Anantapur,401633,36344,12672,35,Kakkalapalle,"Raptadu, Anantapur Urban"
+Ananthapuramu,Atmakur,38970,6306,3917,8,Atmakur,Raptadu
+Ananthapuramu,Beluguppa,43735,8332,3434,14,Beluguppa,Uravakonda
+Ananthapuramu,Bommanahal,55989,7090,477,16,Bommanahal,Rayadurg
+Ananthapuramu,Brahmasamudram,43162,7515,1139,13,Brahmasamudram,Kalyandurg
+Ananthapuramu,Bukkaraya Samudram,67384,10929,2608,14,Bukkarayasamudram,Singanamala
+Ananthapuramu,D Hirehal,46613,6882,891,17,D Hirehal,Rayadurg
+Ananthapuramu,Garladinne,53780,10077,1716,18,Garladinne,Singanamala
+Ananthapuramu,Gooty,88887,15879,3357,22,Gooty,Guntakal
+Ananthapuramu,Gummagatta,49207,9028,574,11,Gummagatta,Rayadurg
+Ananthapuramu,Guntakal,171655,23824,7012,23,Guntakal,Guntakal
+Ananthapuramu,Kalyandurg,89879,13322,3844,15,Kalyandurg,Kalyandurg
+Ananthapuramu,Kambadur,50799,12286,3232,12,Kambadur,Kalyandurg
+Ananthapuramu,Kanekal,64979,9872,205,17,Kanekal,Rayadurg
+Ananthapuramu,Kudair,38312,6994,2061,13,Kudair,Uravakonda
+Ananthapuramu,Kundurpi,53180,9242,433,10,Kundurpi,Kalyandurg
+Ananthapuramu,Narpala,54973,10276,1012,12,Narpala,Singanamala
+Ananthapuramu,Pamidi,55303,7424,3181,22,Pamidi,Guntakal
+Ananthapuramu,Peddapappur,34629,6373,140,17,Peddapappur,Tadpatri
+Ananthapuramu,Peddavadugur,45771,8705,209,24,Peddavadugur,Tadpatri
+Ananthapuramu,Putlur,36902,6786,29,17,Putlur,Singanamala
+Ananthapuramu,Raptadu,24447,3720,356,10,Maroor,Raptadu
+Ananthapuramu,Rayadurg,102691,12022,3346,17,Rayadurg,Rayadurg
+Ananthapuramu,Settur,43172,8467,730,9,Settur,Kalyandurg
+Ananthapuramu,Singanamala,43643,9434,2262,19,Singanamala,Singanamala
+Ananthapuramu,Tadpatri,165872,22861,2653,30,Tadpatri,Tadpatri
+Ananthapuramu,Uravakonda,80201,12647,2139,22,Uravakonda,Uravakonda
+Ananthapuramu,Vajrakarur,50007,9173,5475,16,Vajrakarur,Uravakonda
+Ananthapuramu,Vidapanakal,53476,7805,154,14,Vidapanakal,Uravakonda
+Ananthapuramu,Yadiki,56122,8227,766,14,Yadiki,Tadpatri
+Ananthapuramu,Yellanur,35732,5954,114,19,Yellanur,Singanamala
+Annamayya,B Kothakota,59465,6882,1664,9,B Kothakota,Thamballapalle
+Annamayya,Chinnamandem,34515,3711,370,9,Chinnamandem,Rayachoti
+Annamayya,Chowdepalle,42103,7677,1148,15,Chowdepalle,Punganur
+Annamayya,Galiveedu,50833,4297,2533,14,Galiveedu,Rayachoti
+Annamayya,Gurramkonda,42772,4012,574,17,Gurramkonda,Pileru
+Annamayya,Kalakada,34326,3806,1356,16,Kalakada,Pileru
+Annamayya,Kalikiri,48729,6361,684,14,Kalikiri,Pileru
+Annamayya,Kambhamvaripalle,42351,5673,2536,20,Kambhamvaripalle,Pileru
+Annamayya,Kurabalakota,41235,3351,730,7,Kurabalakota,Thamballapalle
+Annamayya,Lakkireddipalle,35246,4218,343,11,Lakkireddipalle,Rayachoti
+Annamayya,Madanapalle,233182,21217,7651,18,Madanapalle,Madanapalle
+Annamayya,Mulakalacheruvu,45556,6412,1075,15,Mulakalacheruvu,Thamballapalle
+Annamayya,Nimmanapalle,32890,5814,392,10,Nimmanapalle,Madanapalle
+Annamayya,Pedda Thippasamudram,53079,8724,657,19,Peddathippasamudram,Thamballapalle
+Annamayya,Peddamandyam,34502,2424,3291,9,Peddamandyam,Thamballapalle
+Annamayya,Pileru,73016,7886,3139,15,Pileru,Pileru
+Annamayya,Punganur,109702,14900,3699,19,Punganur,Punganur
+Annamayya,Ramapuram,35220,5880,1110,12,Hasanapuram,Rayachoti
+Annamayya,Ramasamudram,49202,8477,360,15,Ramasamudram,Madanapalle
+Annamayya,Rayachoti,124565,8335,2044,18,Chennamukkapalle,Rayachoti
+Annamayya,Sambepalle,37006,5690,1991,11,Sambepalle,Rayachoti
+Annamayya,Sodam,34394,4702,898,13,Sodam,Punganur
+Annamayya,Somala,43528,5587,1462,13,Somala,Punganur
+Annamayya,Thamballapalle,39914,2908,2823,16,Thamballapalle,Thamballapalle
+Annamayya,Valmikipuram,45274,7720,651,17,Valmikipuram,Pileru
+Bapatla,Amruthalur,44713,20576,1948,13,Amruthalur,Vemuru
+Bapatla,Bapatla,143825,28807,8492,19,Bapatla,Bapatla
+Bapatla,Bhattiprolu,50252,14461,2299,12,Bhattiprolu,Vemuru
+Bapatla,Cherukupalle H O Arumbaka,60385,6632,2772,10,Arumbaka,Repalle
+Bapatla,Chinaganjam,42468,6857,2397,7,Chinaganjam,Parchur
+Bapatla,Chirala,193321,28572,10511,9,Chirala,Chirala
+Bapatla,Inkollu,49546,13507,1866,9,Inkollu,Parchur
+Bapatla,Karamchedu,38916,9458,1558,7,Karamchedu,Parchur
+Bapatla,Karlapalem,50320,8499,3309,5,Karlapalem,Bapatla
+Bapatla,Kollur,55323,19968,2297,11,Kollur,Vemuru
+Bapatla,Martur,73862,18278,4123,13,Martur,Parchur
+Bapatla,Nagaram,50262,11339,1422,12,Nagaram,Repalle
+Bapatla,Nizampatnam,59973,5910,2072,8,Nizampatnam,Repalle
+Bapatla,Parchur,54668,14000,3691,14,Parchur,Parchur
+Bapatla,Pittalavanipalem,38609,6450,1900,6,Pittalavanipalem,Bapatla
+Bapatla,Repalle,111989,22243,5419,16,Repalle,Repalle
+Bapatla,Tsundur,45778,15379,2190,12,Tsundur,Vemuru
+Bapatla,Vemuru,43586,15664,2008,12,Vemuru,Vemuru
+Bapatla,Vetapalem,54724,5332,4209,4,Vetapalem,Chirala
+Bapatla,Yeddana Pudi,28373,9280,617,8,Yeddanapudi,Parchur
+Chittoor,Baireddipalle,56538,11665,1528,25,Baireddipalle,Palamaner
+Chittoor,Bangarupalem,73199,21116,3231,27,Gollapalle,Puthalapattu
+Chittoor,Chittoor,212816,39551,2618,38,Mangasamudram,Chittoor
+Chittoor,Gangadhara Nellore,69543,24928,768,34,Gangadharanellore,Gangadhara Nellore
+Chittoor,Gangavaram,46415,9134,908,15,Gandrajupalle,Palamaner
+Chittoor,Gudipala,43306,16759,996,30,Gudipala,Chittoor
+Chittoor,Gudupalle,45004,5448,341,47,Gudupalle,Kuppam
+Chittoor,Irala,50631,13528,1271,18,Irala,Puthalapattu
+Chittoor,Karvetinagar,47764,15615,2058,25,Karvetinagar,Gangadhara Nellore
+Chittoor,Kuppam,120479,16850,1673,63,Kuppam,Kuppam
+Chittoor,Nagari,96152,16222,3147,21,Nagari,Nagari
+Chittoor,Nindra,28993,9777,2164,15,Nindra,Nagari
+Chittoor,Palamaner,91238,12210,3072,16,Palamaner,Palamaner
+Chittoor,Palasamudram,23657,9255,317,19,Palasamudram,Gangadhara Nellore
+Chittoor,Peddapanjani,58423,9410,948,22,Peddapanjani,Palamaner
+Chittoor,Penumuru,41539,10050,983,17,Penumuru,Gangadhara Nellore
+Chittoor,Pulicherla,37108,5386,789,15,Kallur,Punganur
+Chittoor,Puthalapattu,46412,11371,1466,20,Puthalapattu,Puthalapattu
+Chittoor,Ramakuppam,57851,12237,5588,37,Ramakuppam,Kuppam
+Chittoor,Rompicherla,26335,3365,424,7,Rompicherla,Punganur
+Chittoor,Santhipuram,61789,7291,662,60,Santhampalle,Kuppam
+Chittoor,Srirangarajapuram,38926,15154,1131,37,Srirangarajapuram,Gangadhara Nellore
+Chittoor,Thavanampalle,53708,17482,1420,24,Thavanampalle,Puthalapattu
+Chittoor,Vedurukuppam,46853,13162,1280,30,Vedurukuppam,Gangadhara Nellore
+Chittoor,Venkatagirikota,88321,11849,2885,32,Venkatagirikota,Palamaner
+Chittoor,Vijayapuram,30048,9799,1731,17,Vijaya Puram,Nagari
+Chittoor,Yadamarri,50176,12847,968,24,Yadamarri,Puthalapattu
+Dr. B.R. Ambedkar Konaseema,Ainavilli,65161,21949,456,16,Ainavilli,Gannavaram
+Dr. B.R. Ambedkar Konaseema,Alamuru,74025,11090,811,15,Alamuru,Kothapeta
+Dr. B.R. Ambedkar Konaseema,Allavaram,68242,22224,487,14,Allavaram,Amalapuram
+Dr. B.R. Ambedkar Konaseema,Amalapuram,141693,32623,1499,19,Bandarulanka,Amalapuram
+Dr. B.R. Ambedkar Konaseema,Ambajipeta,63134,19844,513,13,Machavaram,Gannavaram
+Dr. B.R. Ambedkar Konaseema,Atreyapuram,65580,15056,348,15,Atreyapuram,Kothapeta
+Dr. B.R. Ambedkar Konaseema,I Polavaram,67434,18081,292,11,I Polavaram,Mummidivaram
+Dr. B.R. Ambedkar Konaseema,Katrenikona,74819,24479,445,14,Katrenikona,Mummidivaram
+Dr. B.R. Ambedkar Konaseema,Kothapeta,77859,20517,642,10,Kothapeta,Kothapeta
+Dr. B.R. Ambedkar Konaseema,Malikipuram,75847,21763,374,11,Malikipuram,Razole
+Dr. B.R. Ambedkar Konaseema,Mamidikuduru,70639,18943,809,23,Mamidikuduru,"Razole, Gannavaram"
+Dr. B.R. Ambedkar Konaseema,Mummidivaram,68586,19319,576,11,Mummidivaram,Mummidivaram
+Dr. B.R. Ambedkar Konaseema,P Gannavaram,75306,25833,622,18,Manepalle,Gannavaram
+Dr. B.R. Ambedkar Konaseema,Pamarru,63013,13290,312,24,Pamarru,Ramachandrapuram
+Dr. B.R. Ambedkar Konaseema,Ramachandrapuram,114527,20284,1020,21,Ramachandrapuram,Ramachandrapuram
+Dr. B.R. Ambedkar Konaseema,Ravulapalem,83360,12914,915,10,Ravulapalem,Kothapeta
+Dr. B.R. Ambedkar Konaseema,Razole,71433,21672,572,13,Razole,Razole
+Dr. B.R. Ambedkar Konaseema,Sakhinetipalle,72560,21849,411,8,Sakhinetipalle,Razole
+Dr. B.R. Ambedkar Konaseema,Uppalaguptam,59931,23541,402,14,Uppalaguptam,Amalapuram
+East Godavari,Anaparthy,70859,8207,477,9,Anaparthy,Anaparthy
+East Godavari,Biccavolu,70277,11426,682,13,Biccavolu,Anaparthy
+East Godavari,Chagallu,64774,15660,597,11,Chagallu,Kovvur
+East Godavari,Devarapalle,77971,26920,701,13,Devarapalle,Gopalapuram
+East Godavari,Gokavaram,69596,12268,3012,14,Gokavaram,Jaggampeta
+East Godavari,Gopalapuram,62597,22488,1276,18,Gopalapuram,Gopalapuram
+East Godavari,Kadiam,90499,14135,749,7,Kadiam,Rajahmundry Rural
+East Godavari,Kapileswarapuram,66809,13915,347,15,Kapileswarapuram,Mandapeta
+East Godavari,Korukonda,79553,17891,1068,18,Korukonda,Rajanagaram
+East Godavari,Kovvur,108445,27179,1083,16,Kovvur,Kovvur
+East Godavari,Mandapeta,130833,16160,887,14,Yeditha,Mandapeta
+East Godavari,Nallajerla,80388,21879,606,12,Nallajerla,Gopalapuram
+East Godavari,Nidadavole,114245,26919,1531,22,Nidadavole,Nidadavole
+East Godavari,Peravali,70194,13661,502,14,Peravali,Nidadavole
+East Godavari,Rajahmundry,416890,55426,2586,17,Rajahmundry,Rajahmundry City
+East Godavari,Rajahmundry Rural,91914,16425,1033,5,Dowleswaram,Rajahmundry Rural
+East Godavari,Rajanagaram,106085,16882,550,17,Rajanagaram,Rajanagaram
+East Godavari,Rangampeta,57106,11868,295,15,Rangampeta,Anaparthy
+East Godavari,Rayavaram,66456,10262,505,10,Vedurupaka,Mandapeta
+East Godavari,Seethanagaram,71665,14907,1579,17,Seethanagaram,Rajanagaram
+East Godavari,Tallapudi,52785,16951,742,16,Annadevarapeta,Kovvur
+East Godavari,Undrajavaram,76489,14880,633,15,Undrajavaram,Nidadavole
+Eluru,Agiripalle,62098,15757,971,21,Agiripalle,Nuzvid
+Eluru,Bhimadole,65216,15614,456,11,Bhimadole,Ungutur
+Eluru,Buttayagudem,53031,4516,34247,50,Buttayagudem,Polavaram
+Eluru,Chatrai,53493,15481,1823,16,Chatrai,Nuzvid
+Eluru,Chintalapudi,91372,28952,9121,35,Chintalapudi,Chintalapudi
+Eluru,Denduluru,66695,19156,478,26,Denduluru,Denduluru
+Eluru,Dwarakatirumala,68989,24820,950,31,Dwarakatirumala,Gopalapuram
+Eluru,Eluru,313012,43174,2677,31,Sanivarapupeta,"Eluru, Denduluru"
+Eluru,Jangareddigudem,109814,25259,2741,20,Jangareddigudem,Chintalapudi
+Eluru,Jeelugu Milli,30077,5924,8779,26,Jeelugu Milli,Polavaram
+Eluru,Kaikalur,77654,8973,468,23,Kaikalur,Kaikalur
+Eluru,Kalidindi,70729,6136,521,14,Kalidindi,Kaikalur
+Eluru,Kamavarapukota,57636,18767,1552,15,Kamavarapukota,Chintalapudi
+Eluru,Koyyalagudem,75694,18629,2816,18,Parimpudi,Polavaram
+Eluru,Kukunoor,28392,6920,9171,18,Kukunoor,Polavaram
+Eluru,Lingapalem,58360,23897,329,24,Lingapalem,Chintalapudi
+Eluru,Mandavalli,48627,8997,314,31,Mandavalli,Kaikalur
+Eluru,Mudinepalle,64377,12796,1528,32,Mudinepalle,Kaikalur
+Eluru,Musunuru,57197,18839,627,16,Musunuru,Nuzvid
+Eluru,Nidamarru,47623,6941,134,21,Nidamarru,Ungutur
+Eluru,Nuzvid,129553,30745,6395,26,Nuzvid,Nuzvid
+Eluru,Pedapadu,69141,17571,1103,23,Pedapadu-1,Denduluru
+Eluru,Pedavegi,88834,26922,803,28,Pedavegi,Denduluru
+Eluru,Polavaram,45392,5695,12112,21,Polavaram,Polavaram
+Eluru,T Narasapuram,56179,17204,5079,22,T Narasapuram,Polavaram
+Eluru,Unguturu,80722,18305,1058,17,Unguturu,Ungutur
+Eluru,Velerupadu,22882,2297,14240,20,Thatukur,Polavaram
+Guntur,Chebrolu,72141,14535,2155,10,Chebrolu,Ponnur
+Guntur,Duggirala,62655,19981,1847,14,Duggirala,Mangalagiri
+Guntur,Guntur,779289,95848,17787,39,Guntur,"Guntur West, Guntur East"
+Guntur,Kakumanu,40681,10501,1968,11,Kakumanu,Prathipadu
+Guntur,Kollipara,56662,16554,1598,14,Kollipara,Tenali
+Guntur,Mangalagiri,160303,29022,4563,14,Mangalagiri,Mangalagiri
+Guntur,Medikonduru,60144,14973,3338,12,Medikonduru,Tadikonda
+Guntur,Pedakakani,73689,16748,2747,10,Pedakakani,Ponnur
+Guntur,Pedanandipadu,41980,12338,1404,12,Pedanandipadu,Prathipadu
+Guntur,Phirangipuram,63449,15723,2418,14,Phirangipuram,Tadikonda
+Guntur,Ponnur,123417,29425,6542,19,Ponnur,Ponnur
+Guntur,Prathipadu,49390,12759,1711,10,Prathipadu,Prathipadu
+Guntur,Tadepalle,99428,24809,4136,10,Vaddeswaram,Mangalagiri
+Guntur,Tadikonda,67962,17270,3310,12,Tadikonda,Tadikonda
+Guntur,Tenali,240031,43577,9310,16,Tenali,Tenali
+Guntur,Thullur,54081,19767,2705,20,Thullur,Tadikonda
+Guntur,Vatticherukuru,45773,12095,1478,13,Vatticherukuru,Prathipadu
+Kakinada,Gandepalle,54278,10168,470,13,Gandepalle,Jaggampeta
+Kakinada,Gollaprolu,78926,12752,179,10,Gollaprolu,Pithapuram
+Kakinada,Jaggampeta,79640,11324,1383,19,Jaggampeta,Jaggampeta
+Kakinada,Kajuluru,70903,15812,590,20,Kajuluru,Ramachandrapuram
+Kakinada,Kakinada,392393,35377,2218,17,Kakinada,"Kakinada Rural, Kakinada City"
+Kakinada,Kakinada Rural,96120,12549,881,10,Ramanayyapeta,Kakinada Rural
+Kakinada,Karapa,76398,11755,374,19,Karapa,Kakinada Rural
+Kakinada,Kirlampudi,74379,10380,223,17,Kirlampudi,Jaggampeta
+Kakinada,Kotananduru,48512,10967,699,14,Kotananduru,Tuni
+Kakinada,Kothapalle,82788,13544,189,16,Kothapalle,Pithapuram
+Kakinada,Pedapudi,71459,11459,351,17,Pedapudi,Anaparthy
+Kakinada,Peddapuram,123399,18022,788,21,Peddapuram,Peddapuram
+Kakinada,Pithapuram,129282,25408,683,22,Pithapuram,Pithapuram
+Kakinada,Prathipadu,79076,15491,4406,36,Prathipadu,Prathipadu
+Kakinada,Rowthulapudi,55236,9255,4616,38,Rowthulapudi,Prathipadu
+Kakinada,Samalkota,137979,26657,1184,17,Samalkot,Peddapuram
+Kakinada,Sankhavaram,57017,9418,5474,30,Arempudi,Prathipadu
+Kakinada,Thallarevu,82799,17303,487,13,Polekurru,Mummidivaram
+Kakinada,Thondangi,87592,15743,147,15,Thondangi,Tuni
+Kakinada,Tuni,138079,22177,1495,22,Tuni,Tuni
+Kakinada,Yeleswaram,77965,17064,4202,12,Yeleswaram,Prathipadu
+Krishna,Avanigadda,40986,6588,1193,7,Avanigadda,Avanigadda
+Krishna,Bantumilli,46370,6638,898,18,Bantumilli,Pedana
+Krishna,Bapulapadu,84922,21375,2036,28,Bapulapadu,Gannavaram
+Krishna,Challapalle,53540,11963,1448,11,Challapalle,Avanigadda
+Krishna,Gannavaram,87027,22562,1960,23,Gannavaram,Gannavaram
+Krishna,Ghantasala,40098,14693,1155,20,Ghantasala,Avanigadda
+Krishna,Gudivada,161453,31644,1895,28,Gudivada,Gudivada
+Krishna,Gudlavalleru,51753,14944,1208,22,Gudlavalleru,Gudivada
+Krishna,Guduru,49228,6946,698,25,Guduru,Pedana
+Krishna,Kankipadu,69562,19841,1491,19,Kankipadu,Penamaluru
+Krishna,Koduru,45281,5858,722,9,Koduru,Avanigadda
+Krishna,Kruthivennu,48892,2303,1034,15,Kruthivennu,Pedana
+Krishna,Machilipatnam,238962,21052,4429,32,Machilipatnam,Machilipatnam
+Krishna,Mopidevi,35967,9050,969,17,Mopidevi,Avanigadda
+Krishna,Movva,52974,15523,1504,17,Movva,Pamarru
+Krishna,Nagayalanka,47899,6160,1310,11,Nagayalanka,Avanigadda
+Krishna,Nandivada,36924,12408,694,22,Nandivada,Gudivada
+Krishna,Pamarru,54634,17243,1809,25,Pamarru,Pamarru
+Krishna,Pamidimukkala,53913,13722,1018,27,Pamidimukkala,Pamarru
+Krishna,Pedana,65657,7436,848,30,Pedana,Pedana
+Krishna,Pedaparupudi,31348,10745,747,18,Pedaparupudi,Pamarru
+Krishna,Penamaluru,110918,14495,1663,7,Kanuru,Penamaluru
+Krishna,Thotlavalluru,38641,11830,799,16,South Valluru,Pamarru
+Krishna,Unguturu,54323,16428,1271,27,Unguturu,Gannavaram
+Krishna,Vuyyuru,76703,17980,2019,12,Vuyyuru,Penamaluru
+Kurnool,Adoni,269286,45319,2577,43,Adoni,Adoni
+Kurnool,Alur,55834,11502,1130,18,Alur,Alur
+Kurnool,Aspari,65088,13223,213,20,Aspari,Alur
+Kurnool,C Belagal,57167,15087,154,9,C Belagal,Kodumur
+Kurnool,Chippagiri,33400,4554,120,14,Chippagiri,Alur
+Kurnool,Devanakonda,71237,12584,684,14,Devanakonda,Alur
+Kurnool,Gonegandla,73873,16370,266,16,Gonegandla,Yemmiganur
+Kurnool,Gudur,46266,11644,151,11,Gudur,Kodumur
+Kurnool,Halaharvi,41123,5313,180,24,Halaharvi,Alur
+Kurnool,Holagunda,50592,7779,1951,20,Holagunda,Alur
+Kurnool,Kallur,46120,8796,714,17,Ulindakonda,Panyam
+Kurnool,Kodumur,74594,11655,622,10,Kodumur,Kodumur
+Kurnool,Kosigi,69275,8906,235,24,Kosigi,Mantralayam
+Kurnool,Kowthalam,78149,14376,669,33,Kowthalam,Mantralayam
+Kurnool,Krishnagiri,47103,8333,720,15,Krishnagiri,Pattikonda
+Kurnool,Kurnool,556945,99778,5667,39,Mamidalapadu,"Kurnool, Kodumur"
+Kurnool,Maddikera East,36834,4402,674,6,Maddikera East,Pattikonda
+Kurnool,Mantralayam,61294,9730,1406,20,Manchala,Mantralayam
+Kurnool,Nandavaram,61215,12928,114,19,Nandavaram,Yemmiganur
+Kurnool,Orvakal,58437,12028,1261,20,Orvakal,Panyam
+Kurnool,Pattikonda,68962,8815,2968,11,Pattikonda,Pattikonda
+Kurnool,Pedda Kadubur,56966,8814,90,18,Pedda Kadubur,Mantralayam
+Kurnool,Tuggali,59462,9188,5468,12,Tuggali,Pattikonda
+Kurnool,Veldurthi,63120,13304,599,16,Veldurthi,Pattikonda
+Kurnool,Yemmiganur,169344,23726,1414,22,Yemmiganur,Yemmiganur
+Markapuram,Ardhaveedu,36169,6302,2524,12,Ardhaveedu,Giddalur
+Markapuram,Bestawaripeta,51062,9423,323,19,Bestawaripeta,Giddalur
+Markapuram,Chandra Sekhara Puram,44953,7750,1257,36,Chandra Sekhara Puram,Kanigiri
+Markapuram,Cumbum,48698,5902,628,14,Cumbum,Giddalur
+Markapuram,Dornala,44187,9533,7396,19,Dornala,Yerragondapalem
+Markapuram,Giddalur,86133,12172,4215,18,Giddaluru,Giddalur
+Markapuram,Hanumanthuni Padu,30964,10947,51,25,Hanumanthunipadu,Kanigiri
+Markapuram,Kanigiri,92466,18935,2697,34,Kanigiri,Kanigiri
+Markapuram,Komarolu,40517,6732,154,20,Komarolu,Giddalur
+Markapuram,Konakanamitla,49259,14845,381,33,Konakanamitla,Markapuram
+Markapuram,Markapur,122984,21723,2668,23,Markapur,Markapuram
+Markapuram,Pamur,63017,11778,1992,29,Pamur,Kanigiri
+Markapuram,Peda Araveedu,42262,12073,1215,16,Peda Araveedu,Yerragondapalem
+Markapuram,Pedacherlo Palle,36985,8435,633,19,Pedacherlo Palle,Kanigiri
+Markapuram,Podili,67017,16767,2026,30,Podili,Markapuram
+Markapuram,Pullalacheruvu,53279,13181,8694,16,Pullalacheruvu,Yerragondapalem
+Markapuram,Racherla,35080,5710,378,11,Racherla,Giddalur
+Markapuram,Tarlupadu,34640,8692,255,25,Tarlupadu,Markapuram
+Markapuram,Tripuranthakam,62627,16029,2535,15,Tripuranthakam,Yerragondapalem
+Markapuram,Veligandla,35951,11063,292,21,Veligandla,Kanigiri
+Markapuram,Yerragondapalem,64063,15361,6910,22,Yerragonda Palem,Yerragondapalem
+NTR,A Konduru,48463,12039,12604,13,A Konduru,Tiruvuru
+NTR,Chandarlapadu,59943,16892,1816,20,Chandarlapadu,Nandigama
+NTR,G Konduru,57693,18620,2845,25,Konduru,Mylavaram
+NTR,Gampalagudem,71544,22337,1233,21,Gampalagudem,Tiruvuru
+NTR,Ibrahimpatnam,103559,24579,5205,16,Kondapalle,Mylavaram
+NTR,Jaggayyapeta,126275,22802,10593,25,Jaggaiahpet,Jaggayyapeta
+NTR,Kanchikacherla,71075,17763,2039,15,Kanchikacherla,Nandigama
+NTR,Mylavaram,66947,14510,5007,17,Mylavaram,Mylavaram
+NTR,Nandigama,92291,25659,4303,25,Nandigama,Nandigama
+NTR,Penuganchiprolu,51811,16097,2060,13,Penuganchiprolu,Jaggayyapeta
+NTR,Reddigudem,46226,13280,2298,11,Reddigudem,Mylavaram
+NTR,Tiruvuru,76731,23572,2181,19,Nadim Tiruvuru,Tiruvuru
+NTR,Vatsavai,61749,19050,3731,23,Vatsavai,Jaggayyapeta
+NTR,Veerullapadu,49089,18328,1700,24,Veerullapadu,Nandigama
+NTR,Vijayawada,1213572,126367,21966,50,Vijayawada Part,"Vijayawada Central, Vijayawada West"
+NTR,Vijayawada Rural,18929,5285,1028,9,Gudavalli,"Gannavaram, Mylavaram"
+NTR,Vissannapet,59798,16732,4390,10,Vissannapet,Tiruvuru
+Nandyal,Allagadda,79126,15351,2928,20,Allagadda,Allagadda
+Nandyal,Atmakur,76028,13422,4815,12,Atmakur,Srisailam
+Nandyal,Banaganapalle,100954,16736,3886,38,Banaganapalle,Banaganapalle
+Nandyal,Bandi Atmakur,48592,9943,2269,15,Bandi Atmakur,Srisailam
+Nandyal,Bethamcherla,88726,17114,1532,11,Bethamcherla,Dhone
+Nandyal,Chagalamarri,51132,9883,2221,19,Chagalamarri,Allagadda
+Nandyal,Dhone,120232,16613,3064,18,Dhone,Dhone
+Nandyal,Dornipadu,26079,5940,222,9,Dornipadu,Allagadda
+Nandyal,Gadivemula,42810,7954,1554,14,Gadivemula,Panyam
+Nandyal,Gospadu,41066,11842,406,15,Gospadu,Nandyal
+Nandyal,Jupadu Bungalow,37666,11415,375,10,Bannur,Nandikotkur
+Nandyal,Koilkuntla,48559,9819,872,17,Koilkuntla,Banaganapalle
+Nandyal,Kolimigundla,53601,9228,1165,21,Thummalamenta,Banaganapalle
+Nandyal,Kothapalle,30362,7932,1515,13,Kothapalle,Nandikotkur
+Nandyal,Mahanandi,38487,7805,1938,9,Gajulapalle,Srisailam
+Nandyal,Midthur,41652,9723,35,17,Midthur,Nandikotkur
+Nandyal,Nandikotkur,83748,16966,1061,11,Nandi Kotkur,Nandikotkur
+Nandyal,Nandyal,269368,37862,4216,24,Nandyal,Nandyal
+Nandyal,Owk,50452,9787,2883,19,Ramapuram,Banaganapalle
+Nandyal,Pagidyala,35267,10432,220,6,Pagidyala,Nandikotkur
+Nandyal,Pamulapadu,40358,10586,1785,11,Pamulapadu,Nandikotkur
+Nandyal,Panyam,51426,8489,3313,18,Panyam,Panyam
+Nandyal,Peapally,73692,9854,3102,18,Peapally,Dhone
+Nandyal,Rudravaram,49003,12539,1064,19,Rudravaram,Allagadda
+Nandyal,Sanjamala,37537,8215,477,20,Sanjamala,Banaganapalle
+Nandyal,Sirvel,58014,11253,1068,12,Sirvel,Allagadda
+Nandyal,Srisailam,31834,8094,3042,4,Srisailam Project Township,Srisailam
+Nandyal,Uyyalawada,28156,6544,50,19,Uyyalawada,Allagadda
+Nandyal,Velgode,47850,8450,1706,7,Velgode,Srisailam
+Palnadu,Amaravathi,66277,18630,3439,16,Amaravathi,Pedakurapadu
+Palnadu,Atchampet,58447,13955,5904,18,Chamarru,Pedakurapadu
+Palnadu,Bellamkonda,38455,6403,5990,13,Bellamkonda,Pedakurapadu
+Palnadu,Bollapalle,58086,10260,15731,14,Bollapalle,Vinukonda
+Palnadu,Chilakaluripet H O Purushotha Patnam,153629,23940,8327,17,Chilakaluripet,Chilakaluripet
+Palnadu,Dachepalle,75233,11316,4404,12,Dachepalle,Gurajala
+Palnadu,Durgi,49059,7601,4830,10,Durgi,Macherla
+Palnadu,Edlapadu,56321,14791,2620,12,Edlapadu,Chilakaluripet
+Palnadu,Gurazala,66070,11109,3220,10,Gurazala,Gurajala
+Palnadu,Ipur,46714,9689,3378,13,Ipur,Vinukonda
+Palnadu,Karempudi,52367,7574,3930,11,Karempudi,Macherla
+Palnadu,Krosuru,56308,12574,3433,15,Krosuru,Pedakurapadu
+Palnadu,Machavaram,52469,9992,4141,9,Machavaram,Gurajala
+Palnadu,Macherla,113048,16559,13375,11,Macherla,Macherla
+Palnadu,Muppalla,42509,8221,1788,9,Muppalla,Sattenapalle
+Palnadu,Nadendla,68978,16684,2191,10,Nadendla,Chilakaluripet
+Palnadu,Narasaraopet,211948,32310,7313,19,Narasaraopet,Narasaraopet
+Palnadu,Nekarikallu,63349,9631,5059,10,Nekarikallu,Sattenapalle
+Palnadu,Nuzendla,52853,10469,1826,20,Nuzendla,Vinukonda
+Palnadu,Pedakurapadu,50030,11784,1900,14,Pedakurapadu,Pedakurapadu
+Palnadu,Piduguralla,122319,19396,6860,12,Piduguralla,Gurajala
+Palnadu,Rajupalem,45213,7524,3077,8,Rajupalem,Sattenapalle
+Palnadu,Rentachintala,49827,7518,4339,9,Rentachintala,Macherla
+Palnadu,Rompicherla,62060,13782,3593,14,Rompicherla,Narasaraopet
+Palnadu,Sattenapalle,130608,31275,4127,18,Sattenapalle,Sattenapalle
+Palnadu,Savalyapuram H O Kanamarlapudi,37994,8830,1269,7,Sanampudi,Vinukonda
+Palnadu,Veldurthi,49054,6705,10716,9,Veldurthi,Macherla
+Palnadu,Vinukonda,112498,17032,5164,23,Vinukonda,Vinukonda
+Parvathipuram Manyam,Balijipeta,59764,7651,1330,31,Palagara,Parvathipuram
+Parvathipuram Manyam,Bhamini,44157,9995,9102,22,Bhamini,Palakonda
+Parvathipuram Manyam,Garugubilli,46773,6416,1078,32,Garugubilli,Kurupam
+Parvathipuram Manyam,Gummalakshmipuram,49507,3106,42919,118,Gummalakshmipuram,Kurupam
+Parvathipuram Manyam,Jiyyammavalasa,52360,4827,10719,55,Jiyyammavalasa,Kurupam
+Parvathipuram Manyam,Komarada,51993,7209,18852,92,Komarada,Kurupam
+Parvathipuram Manyam,Kurupam,48402,2792,34838,92,Kurupam,Kurupam
+Parvathipuram Manyam,Makkuva,50506,5496,11264,49,Makkuva,Salur
+Parvathipuram Manyam,Pachipenta,48233,3833,23227,51,Pachipenta,Salur
+Parvathipuram Manyam,Palakonda,74972,11413,3616,45,Palakonda,Palakonda
+Parvathipuram Manyam,Parvathipuram,113638,14022,12400,47,Parvathipuram,Parvathipuram
+Parvathipuram Manyam,Salur,105389,11232,33610,84,Salur,Salur
+Parvathipuram Manyam,Seethampeta,55848,2059,50747,113,Seethampeta,Palakonda
+Parvathipuram Manyam,Seethanagaram,58182,7658,1552,43,Seetharampuram Near Subhadra,Parvathipuram
+Parvathipuram Manyam,Veeraghattam,65616,12460,5165,39,Veeraghattam,Palakonda
+Polavaram,Addateegala,37241,2030,24663,90,Addateegala,Rampachodavaram
+Polavaram,Chintur,40725,1326,31239,80,Chintur,Rampachodavaram
+Polavaram,Devipatnam,28178,1683,16394,44,Devipatnam,Rampachodavaram
+Polavaram,Gangavaram,25912,1682,17422,54,Gangavaram,Rampachodavaram
+Polavaram,Kunavaram,26245,3187,15886,50,Kunavaram,Rampachodavaram
+Polavaram,Maredumilli,19507,89,18199,69,Maredumilli,Rampachodavaram
+Polavaram,Rajavommangi,39582,821,22786,61,Rajavommangi,Rampachodavaram
+Polavaram,Rampachodavaram,39351,1090,31206,74,Rampachodavaram,Rampachodavaram
+Polavaram,Vararamachandrapuram,25597,687,16112,55,Waddegudem,Rampachodavaram
+Polavaram,Y Ramavaram,28614,206,26210,125,Y Ramavaram,Rampachodavaram
+Polavaram,Yetapaka,38961,6833,20612,65,Yetapaka,Rampachodavaram
+Prakasam,Addanki,89769,22312,4127,17,Addanki North U,Addanki
+Prakasam,Ballikurava,53269,14258,3331,14,Ballikurava,Addanki
+Prakasam,Chimakurthi,79343,21721,2791,24,Chimakurthi,Santhanuthalapadu
+Prakasam,Darsi,86702,18949,3102,32,Darsi,Darsi
+Prakasam,Donakonda,48148,14701,382,27,Bada Puram,Darsi
+Prakasam,Gudluru,46883,13675,5096,18,Gudluru,Kandukur
+Prakasam,Janakavarampanguluru,45186,12504,1839,15,Janakavaram Panguluru,Addanki
+Prakasam,Kandukur,98769,20842,4470,19,Kandukur,Kandukur
+Prakasam,Kondapi,43004,13416,969,17,Kondapi,Kondapi
+Prakasam,Korisapadu,48273,16379,1466,10,Korisapadu,Addanki
+Prakasam,Kotha Patnam,50006,8815,5216,7,Alluru Kotha Patnam,Ongole
+Prakasam,Kurichedu,40801,8445,1445,17,Kurichedu,Darsi
+Prakasam,Lingasamudram,38094,9008,1649,18,Lingasamudram,Kandukur
+Prakasam,Maddipadu,52353,19553,1509,18,Maddipadu,Santhanuthalapadu
+Prakasam,Marripudi,38848,10694,508,24,Marripudi,Kondapi
+Prakasam,Mundlamuru,56783,14757,2042,28,Mundlamuru,Darsi
+Prakasam,Naguluppala Padu,67733,23565,2925,18,Naguluppala Padu,Santhanuthalapadu
+Prakasam,Ongole,273761,49750,7000,22,Ongole,Ongole
+Prakasam,Ponnaluru,43016,12044,1000,21,Ponnaluru,Kondapi
+Prakasam,Santhamaguluru,59528,11990,2975,10,Santhamaguluru,Addanki
+Prakasam,Santhanuthala Padu,45547,13885,1157,15,Gangavaram,Santhanuthalapadu
+Prakasam,Singarayakonda,65784,12099,6481,7,Singarayakonda,Kondapi
+Prakasam,Tangutur,62618,23667,1735,14,Tangutur,Kondapi
+Prakasam,Thallur,48400,12833,1024,13,Nagambhotla Palem,Darsi
+Prakasam,Ulavapadu,53918,11747,8099,11,K Rajupalem,Kandukur
+Prakasam,Voletivaripalem,39855,12703,912,20,Voletivaripalem,Kandukur
+Prakasam,Zarugumilli,42866,14912,1699,20,Zarugumilli,Kondapi
+Sri Potti Sriramulu Nellore,Allur,52602,11518,9553,13,Allur,Kavali
+Sri Potti Sriramulu Nellore,Ananthasagaram,42950,9958,2740,18,Ananthasagaram,Atmakur
+Sri Potti Sriramulu Nellore,Anumasamudrampeta,33620,4667,1408,23,Anumasamudrampeta,Atmakur
+Sri Potti Sriramulu Nellore,Atmakur,61217,12896,4712,21,Atmakur,Atmakur
+Sri Potti Sriramulu Nellore,Bogole,49088,11755,6062,12,Bogole,Kavali
+Sri Potti Sriramulu Nellore,Buchireddipalem,78470,14854,8843,14,Vavveru,Kovur
+Sri Potti Sriramulu Nellore,Chejerla,34630,7520,2288,18,Chejerla,Atmakur
+Sri Potti Sriramulu Nellore,Chillakur,43650,13567,6883,26,Momidi,Gudur
+Sri Potti Sriramulu Nellore,Dagadarthi,37438,10612,3668,22,Dagadarthi,Kavali
+Sri Potti Sriramulu Nellore,Duttalur,27291,5310,654,15,Duttalur,Udayagiri
+Sri Potti Sriramulu Nellore,Gudur,125818,30171,13810,23,Gudur,Gudur
+Sri Potti Sriramulu Nellore,Indukurpet,58543,11892,7034,16,Indukurpet Bit-2,Kovur
+Sri Potti Sriramulu Nellore,Jaladanki,45853,12274,4978,12,Jaladanki,Udayagiri
+Sri Potti Sriramulu Nellore,Kaligiri,43954,9284,2090,20,Kaligiri,Udayagiri
+Sri Potti Sriramulu Nellore,Kaluvoya,43242,11418,3865,20,Kaluvoya,Venkatagiri
+Sri Potti Sriramulu Nellore,Kavali,150333,25302,11589,16,Kavali,Kavali
+Sri Potti Sriramulu Nellore,Kodavalur,48820,13351,8811,15,Kodavalur,Kovur
+Sri Potti Sriramulu Nellore,Kondapuram,39007,9618,1475,23,Saipeta,Udayagiri
+Sri Potti Sriramulu Nellore,Kota,55226,16505,8963,19,Kota,Gudur
+Sri Potti Sriramulu Nellore,Kovur,76598,15915,12287,10,Kovur,Kovur
+Sri Potti Sriramulu Nellore,Manubolu,39074,12475,5199,18,Manubolu,Sarvepalli
+Sri Potti Sriramulu Nellore,Marripadu,44698,9779,1434,21,Allampadu,Atmakur
+Sri Potti Sriramulu Nellore,Muthukur,58003,13341,6225,15,Muthukur,Sarvepalli
+Sri Potti Sriramulu Nellore,Nellore,631791,88611,33676,52,Buja Buja Nellore,"Nellore Rural, Nellore City"
+Sri Potti Sriramulu Nellore,Podalakur,68148,13651,7679,36,Podalakur,Sarvepalli
+Sri Potti Sriramulu Nellore,Rapur,45747,14159,7033,34,Rapur,Venkatagiri
+Sri Potti Sriramulu Nellore,Sangam,44735,9289,5231,16,Sangam,Atmakur
+Sri Potti Sriramulu Nellore,Seetharamapuram,22785,4294,887,21,Seetharamapuram,Udayagiri
+Sri Potti Sriramulu Nellore,Sydapuram,43704,13198,7626,33,Molakalapundla,Venkatagiri
+Sri Potti Sriramulu Nellore,Thotapalligudur,50490,13819,6744,20,Thotapalle,Sarvepalli
+Sri Potti Sriramulu Nellore,Udayagiri,36378,5979,1292,16,Udayagiri Kondayapalem,Udayagiri
+Sri Potti Sriramulu Nellore,Varikuntapadu,32828,6978,1500,27,Varikuntapadu,Udayagiri
+Sri Potti Sriramulu Nellore,Venkatachalam,61275,16739,9052,20,Kasumuru,Sarvepalli
+Sri Potti Sriramulu Nellore,Vidavalur,47489,10817,7503,10,Vidavalur,Kovur
+Sri Potti Sriramulu Nellore,Vinjamur,41392,5693,2088,15,Vinjamur,Udayagiri
+Sri Sathya Sai,Agali,36253,7586,278,8,Agali,Madakasira
+Sri Sathya Sai,Amadagur,29520,3934,1161,13,Amadagur,Puttaparthi
+Sri Sathya Sai,Amarapuram,55771,12860,533,8,Amarapuram,Madakasira
+Sri Sathya Sai,Bathalapalle,39373,6050,2197,11,Bathalapalle,Dharmavaram
+Sri Sathya Sai,Bukkapatnam,40149,3982,3198,8,Bukkapatnam,Puttaparthi
+Sri Sathya Sai,Chennekothapalle,44351,5914,1636,11,Chennekothapalle,Raptadu
+Sri Sathya Sai,Chilamathur,51456,6786,1373,15,Chilamathur,Hindupur
+Sri Sathya Sai,Dharmavaram,172479,11761,6009,17,Dharmavaram,Dharmavaram
+Sri Sathya Sai,Gandlapenta,26183,2629,2465,12,Gandlapenta,Kadiri
+Sri Sathya Sai,Gorantla,77271,8017,6820,18,Gorantla,Penukonda
+Sri Sathya Sai,Gudibanda,52610,12449,950,13,Gudibanda,Madakasira
+Sri Sathya Sai,Hindupur,203538,23304,2343,20,Hindupur,Hindupur
+Sri Sathya Sai,Kadiri,125373,7732,9492,19,Kadiri,Kadiri
+Sri Sathya Sai,Kanaganapalle,39673,6916,1688,10,Kanaganapalle,Raptadu
+Sri Sathya Sai,Kothacheruvu,39046,3528,1603,21,Kothacheruvu,Puttaparthi
+Sri Sathya Sai,Lepakshi,45122,7697,563,10,Lepakshi,Hindupur
+Sri Sathya Sai,Madakasira,81227,18029,2852,19,Madakasira,Madakasira
+Sri Sathya Sai,Mudigubba,60469,5903,7620,26,Gunjepalle,Dharmavaram
+Sri Sathya Sai,Nallacheruvu,31036,3140,1527,11,Nallacheruvu,Kadiri
+Sri Sathya Sai,Nallamada,41376,4948,5060,10,Nallamada,Puttaparthi
+Sri Sathya Sai,Nambulipulikunta,31404,2805,1956,12,Nambulipulikunta,Kadiri
+Sri Sathya Sai,Obuladevaracheruvu,48308,5766,2388,14,Obuladevaracheruvu,Puttaparthi
+Sri Sathya Sai,Parigi,58225,11970,308,16,Parigi,Penukonda
+Sri Sathya Sai,Penukonda,55383,7478,3672,16,Penukonda,Penukonda
+Sri Sathya Sai,Puttaparthi,59000,7439,4533,12,Yenumalapalle,Puttaparthi
+Sri Sathya Sai,Ramagiri,34001,6945,1048,10,Ramagiri,Raptadu
+Sri Sathya Sai,Roddam,51168,9923,542,20,Roddam,Penukonda
+Sri Sathya Sai,Rolla,39964,8123,626,7,Rolla,Madakasira
+Sri Sathya Sai,Somandepalle,47591,7875,1318,20,Somandepalle,Penukonda
+Sri Sathya Sai,Tadimarri,32385,5789,626,11,Tadimarri,Dharmavaram
+Sri Sathya Sai,Talupula,42392,4029,2798,11,Talupula,Kadiri
+Sri Sathya Sai,Tanakal,47946,7686,4783,18,Tanakal,Kadiri
+Srikakulam,Amadalavalasa,84093,6789,317,37,Amadalavalasa,Amadalavalasa
+Srikakulam,Burja,42308,6243,1254,58,Burja,Amadalavalasa
+Srikakulam,Etcherla,79686,6676,414,25,Etcherla,Etcherla
+Srikakulam,Ganguvarisigadam,57543,7139,292,42,Ganguvarisigadam,Etcherla
+Srikakulam,Gara,79617,4688,282,24,Gara,Srikakulam
+Srikakulam,Hiramandalam,50018,7049,5386,36,Hiramandalam,Pathapatnam
+Srikakulam,Ichchapuram,88965,3084,1566,25,Ichchapuram,Ichchapuram
+Srikakulam,Jalumuru,59599,4589,391,53,Jalumuru,Narasannapeta
+Srikakulam,Kanchili,66657,3072,8089,51,Kanchili,Ichchapuram
+Srikakulam,Kaviti,75974,1413,5629,21,Kaviti,Ichchapuram
+Srikakulam,Kotabommali,74718,6984,1086,43,Kotabommali,Tekkali
+Srikakulam,Kothuru,67093,10801,8911,34,Kothuru,Pathapatnam
+Srikakulam,Lakshminarsupeta,29107,2853,1052,40,Laxminarsupeta Pedakota,Pathapatnam
+Srikakulam,Laveru,68621,9475,515,41,Laveru,Etcherla
+Srikakulam,Mandasa,82699,5695,11901,75,Mandasa,Palasa
+Srikakulam,Meliaputti,52737,3866,14908,65,Meliaputti,Pathapatnam
+Srikakulam,Nandigam,56443,6873,3223,101,Nandigam,Tekkali
+Srikakulam,Narasannapeta,77321,5312,419,44,Narasannapeta,Narasannapeta
+Srikakulam,Palasa,97551,8205,3831,52,Palasa Kasibugga,Palasa
+Srikakulam,Pathapatnam,64639,8133,9376,41,Pathapatnam,Pathapatnam
+Srikakulam,Polaki,65622,3057,177,42,Polaki,Narasannapeta
+Srikakulam,Ponduru,73890,6515,323,38,Ponduru,Amadalavalasa
+Srikakulam,Ranastalam,85872,10392,211,54,Ranastalam,Etcherla
+Srikakulam,Santhabommali,70561,3851,545,39,Santhabommali,Tekkali
+Srikakulam,Saravakota,52243,5872,6757,41,Saravakota,Narasannapeta
+Srikakulam,Sarubujjili,33254,3789,591,40,Sarubujjili,Amadalavalasa
+Srikakulam,Sompeta,78908,4068,1214,35,Sompeta,Ichchapuram
+Srikakulam,Srikakulam,228493,18831,1539,25,Srikakulam,Srikakulam
+Srikakulam,Tekkali,73993,9227,4002,49,Tekkali,Tekkali
+Srikakulam,Vajrapukothuru,73212,1349,170,59,Vajrapukothuru,Palasa
+Tirupati,Balayapalle,33864,10991,4440,46,Balayapalle,Venkatagiri
+Tirupati,Buchinaidu Kandriga,34261,11452,5152,24,Neerpakota,Satyavedu
+Tirupati,Chandragiri,57286,12534,3489,23,Chandragiri,Chandragiri
+Tirupati,Chinnagottigallu,26150,4702,905,10,Chinnagotti Gallu,Chandragiri
+Tirupati,Chittamur,40241,16035,5905,34,Chittamur,Gudur
+Tirupati,Chitvel,42104,8419,3156,18,Chitvel,Kodur
+Tirupati,Dakkili,40452,11656,4976,43,Dakkili,Venkatagiri
+Tirupati,Doravarisatram,35971,14520,4191,41,Yekollu,Sullurpeta
+Tirupati,K V B Puram,42111,12171,4304,38,Kalathuru,Satyavedu
+Tirupati,Kodur,90814,17699,8562,14,Kodur East,Kodur
+Tirupati,Nagalapuram,34026,12651,2144,12,Nagalapuram,Satyavedu
+Tirupati,Naidupet,79648,22087,8939,32,Vinnamala,Sullurpeta
+Tirupati,Narayanavanam,37041,10763,2006,15,Palamangalam Dakshini,Satyavedu
+Tirupati,Obulavaripalle,53275,11810,2171,14,Mangampeta,Kodur
+Tirupati,Ojili,34528,10759,5759,43,Ojili,Sullurpeta
+Tirupati,Pakala,56667,13122,1474,15,Pakala,Chandragiri
+Tirupati,Pellakur,34455,12740,4334,28,Pellakur,Sullurpeta
+Tirupati,Penagalur,42360,10302,1856,24,Penagalur,Kodur
+Tirupati,Pichatur,31524,10298,1608,17,Pichatur,Satyavedu
+Tirupati,Pullampeta,39434,8944,808,24,Pullampeta,Kodur
+Tirupati,Puttur,79166,15583,4514,12,Puttur,Nagari
+Tirupati,Ramachandrapuram,31373,7231,1371,17,Kuppambadur,Chandragiri
+Tirupati,Renigunta,75789,16496,5317,31,Renigunta,Srikalahasti
+Tirupati,Satyavedu,52979,18252,3480,30,Satyavedu,Satyavedu
+Tirupati,Srikalahasti,137637,26721,10008,64,Srikalahasti,Srikalahasti
+Tirupati,Sullurpeta,83760,23985,8290,40,Sulluru,Sullurpeta
+Tirupati,Tada,46468,14275,2653,22,Tada Khandrika,Sullurpeta
+Tirupati,Thottambedu,43044,14037,5102,40,Thottambedu,Srikalahasti
+Tirupati,Tirupati,436405,50182,10612,20,Akkarampalle,"Tirupati, Chandragiri"
+Tirupati,Tirupati Rural,88272,13088,2786,27,Tiruchanur,Chandragiri
+Tirupati,Vadamalapeta,32407,8077,2669,19,Vadamala,Nagari
+Tirupati,Vakadu,37695,14760,5414,32,Vakadu,Gudur
+Tirupati,Varadaiahpalem,45068,16622,5425,29,Varadaiahpalem,Satyavedu
+Tirupati,Venkatagiri,79588,17571,6214,54,Venkatagiri,Venkatagiri
+Tirupati,Yerpedu,56403,12247,6236,32,Yerpedu,Srikalahasti
+Tirupati,Yerravaripalem,28011,3883,1429,10,Yerravaripalem,Chandragiri
+Visakhapatnam,Anandapuram,60789,5273,1119,32,Anandapuram,Bhimili
+Visakhapatnam,Bheemunipatnam,116349,9775,412,20,Mulakuddu,Bhimili
+Visakhapatnam,Gajuwaka,250423,16325,4098,11,Greater Visakhapatnam Municipal Corporation Part,Gajuwaka
+Visakhapatnam,Padmanabham,52079,5227,253,24,Padmanabham,Bhimili
+Visakhapatnam,Pedagantyada,95291,3865,1126,4,Greater Visakhapatnam Municipal Corporation Part,Pendurthi
+Visakhapatnam,Pendurthi,146650,9381,1684,18,Greater Visakhapatnam Municipal Corporation Part,Pendurthi
+Visakhapatnam,Visakhapatnam,1237963,117426,13882,50,Greater Visakhapatnam Municipal Corporation Part,"Bhimili, Visakhapatnam West"
+Vizianagaram,Badangi,49384,6577,1760,27,Badangi,Bobbili
+Vizianagaram,Bhogapuram,54891,3657,106,19,Bhogapuram,Nellimarla
+Vizianagaram,Bobbili,122964,14502,3914,38,Bobbili,Bobbili
+Vizianagaram,Bondapalle,51146,6123,1563,31,Bondapalle,Gajapathinagaram
+Vizianagaram,Cheepurupalle,63408,6500,571,30,Cheepurupalle,Cheepurupalle
+Vizianagaram,Dattirajeru,54499,6358,778,44,Datti,Gajapathinagaram
+Vizianagaram,Denkada,54382,5317,428,28,Chintalavalasa,Nellimarla
+Vizianagaram,Gajapathinagaram,57529,5477,781,33,Gajapathinagaram,Gajapathinagaram
+Vizianagaram,Gantyada,65579,7581,2238,44,Gantyada,Gajapathinagaram
+Vizianagaram,Garividi,68289,6523,1005,35,Sriramnagar,Cheepurupalle
+Vizianagaram,Gurla,64695,5869,758,39,Gurla,Cheepurupalle
+Vizianagaram,Jami,58066,7091,522,38,Jami,"Srungavarapukota, Gajapathinagaram"
+Vizianagaram,Kothavalasa,68579,6609,1732,28,Kothavalasa,Srungavarapukota
+Vizianagaram,Lakkavarapukota,53039,4635,114,32,Lakkavarapukota,Srungavarapukota
+Vizianagaram,Mentada,46855,5365,5465,37,Mentada,Salur
+Vizianagaram,Merakamudidam,57237,5967,1335,39,Merakamudidam,Cheepurupalle
+Vizianagaram,Nellimarla,77031,7371,962,33,Nellimarla,Nellimarla
+Vizianagaram,Pusapatirega,71955,6292,451,36,Pusapatirega,Nellimarla
+Vizianagaram,Rajam,94039,10972,1091,27,Rajam,Rajam
+Vizianagaram,Ramabhadrapuram,50464,4961,4225,31,Ramabhadrapuram,Bobbili
+Vizianagaram,Regidi Amadalavalasa,70493,8310,655,51,Regidi,Rajam
+Vizianagaram,Santhakaviti,65419,7509,190,50,Santhakaviti,Rajam
+Vizianagaram,Srungavarapukota,75917,6659,7078,39,Srungavarapukota,Srungavarapukota
+Vizianagaram,Therlam,59688,8557,1420,47,Therlam,Bobbili
+Vizianagaram,Vangara,41133,7056,1181,32,Vangara,Rajam
+Vizianagaram,Vepada,50580,4871,3062,37,Vepada,Srungavarapukota
+Vizianagaram,Vizianagaram,283550,30624,3499,24,Kanapaka,Vizianagaram
+West Godavari,Achanta,60711,16159,374,10,Achanta,Achanta
+West Godavari,Akividu,73889,5379,902,15,Akividu,Undi
+West Godavari,Attili,68881,11190,707,14,Attili,Tanuku
+West Godavari,Bhimavaram,232890,24376,2062,19,Bhimavaram,Bhimavaram
+West Godavari,Ganapavaram,64963,13641,662,25,Ganapavaram,Ungutur
+West Godavari,Iragavaram,65831,11586,485,21,Iragavaram,Tanuku
+West Godavari,Kalla,68118,4233,594,13,Kalla,Undi
+West Godavari,Mogalthur,72255,8025,319,6,Mogalthur,Narasapuram
+West Godavari,Narasapuram,138741,23507,1480,16,Narasapur,Narasapuram
+West Godavari,Palacoderu,66119,11208,606,14,Srungavruksham,Undi
+West Godavari,Palacole,129717,27110,1218,20,Palacole,Palacole
+West Godavari,Pentapadu,70458,14665,381,21,Pentapadu,Tadepalligudem
+West Godavari,Penugonda,69317,14423,570,14,Penugonda,Achanta
+West Godavari,Penumantra,60153,12780,307,16,Penumantra,Achanta
+West Godavari,Poduru,65706,17675,485,16,Poduru,"Achanta, Palacole"
+West Godavari,Tadepalligudem,192162,31394,2305,21,Tadepalligudem,Tadepalligudem
+West Godavari,Tanuku,148529,18122,1259,11,Tanuku,Tanuku
+West Godavari,Undi,66049,8644,1181,20,Undi,Undi
+West Godavari,Veeravasaram,64912,12958,740,14,Veeravasaram,Bhimavaram
+West Godavari,Yelamanchili,71890,16740,329,15,Yelamanchili,Palacole
+Y.S.R. Kadapa,Atlur,24339,8092,637,16,Atlur,Badvel
+Y.S.R. Kadapa,B Kodur,20471,4203,283,15,Munnelli,Badvel
+Y.S.R. Kadapa,Badvel,50136,11363,1281,18,Anantharajupuram,Badvel
+Y.S.R. Kadapa,Brahmamgarimattam,37278,9078,950,18,Somireddipalle,Mydukur
+Y.S.R. Kadapa,Chakrayapet,31258,4223,1404,16,Chakrayapet,Pulivendla
+Y.S.R. Kadapa,Chapad,41379,8912,609,17,Chapad,Mydukur
+Y.S.R. Kadapa,Chennur,36987,7834,996,13,Chennur,Kamalapuram
+Y.S.R. Kadapa,Chinthakommadinne,54788,8500,2770,15,Kadapa Part,Kamalapuram
+Y.S.R. Kadapa,Duvvur,51872,8398,369,19,Duvvur,Mydukur
+Y.S.R. Kadapa,Gopavaram,59468,11992,1315,8,Badvel Part,Badvel
+Y.S.R. Kadapa,Jammalamadugu,78326,10908,2368,18,Jammalamadugu,Jammalamadugu
+Y.S.R. Kadapa,Kadapa,318916,36222,6320,13,Kadapa Part,Kadapa
+Y.S.R. Kadapa,Kalasapadu,31296,6103,273,23,Kalasapadu,Badvel
+Y.S.R. Kadapa,Kamalapuram,52168,12053,466,23,Kamalapuram,Kamalapuram
+Y.S.R. Kadapa,Khajipet,50320,10774,1038,15,Khajipet Sunkesula,Mydukur
+Y.S.R. Kadapa,Kondapuram,42093,8037,654,33,Kondapuram,Jammalamadugu
+Y.S.R. Kadapa,Lingala,29945,3723,205,18,Lingala,Pulivendla
+Y.S.R. Kadapa,Muddanur,34366,5930,543,22,Muddanur,Jammalamadugu
+Y.S.R. Kadapa,Mylavaram,41925,3474,1556,26,Dommara Nandyala,Jammalamadugu
+Y.S.R. Kadapa,Nandalur,39902,7955,1288,19,Nagireddipalle,Rajampet
+Y.S.R. Kadapa,Peddamudium,32541,5627,106,25,Peddapasupula,Jammalamadugu
+Y.S.R. Kadapa,Pendlimarri,44008,7154,506,22,Pendlimarri,Kamalapuram
+Y.S.R. Kadapa,Porumamilla,57937,12290,812,26,Porumamilla,Badvel
+Y.S.R. Kadapa,Proddatur,258879,29827,2736,22,Gopavaram,Proddatur
+Y.S.R. Kadapa,Pulivendla,78884,10347,2947,9,Pulivendla,Pulivendla
+Y.S.R. Kadapa,Rajampet,103871,16894,3133,22,Rajampet,Rajampet
+Y.S.R. Kadapa,Rajupalem,32829,8294,346,17,Rajupalem,Proddatur
+Y.S.R. Kadapa,S Mydukur,81019,15232,2846,15,S Mydukur,Mydukur
+Y.S.R. Kadapa,Sidhout,37452,9671,952,18,Sidhout,Rajampet
+Y.S.R. Kadapa,Simhadripuram,32819,5240,289,20,Simhadripuram,Pulivendla
+Y.S.R. Kadapa,Sri Avadhutha Kasinayana,30532,6000,418,16,Katheragandla,Badvel
+Y.S.R. Kadapa,T Sundupalle,57140,6890,4586,12,T Sundupalle,Rajampet
+Y.S.R. Kadapa,Thondur,23964,3583,292,16,Thondur,Pulivendla
+Y.S.R. Kadapa,Vallur,28873,6903,228,16,Vallur,Kamalapuram
+Y.S.R. Kadapa,Veeraballe,35530,6890,941,8,Veeraballe,Rajampet
+Y.S.R. Kadapa,Veerapunayunipalle,32910,5786,231,18,Animela,Kamalapuram
+Y.S.R. Kadapa,Vempalle,61344,7871,2177,11,Vempalle,Pulivendla
+Y.S.R. Kadapa,Vemula,29160,4529,185,12,Vemula,Pulivendla
+Y.S.R. Kadapa,Vontimitta,33100,8105,914,12,Vontimitta,Rajampet
+Y.S.R. Kadapa,Yerraguntla,77072,12039,1067,16,Yerraguntla,Jammalamadugu

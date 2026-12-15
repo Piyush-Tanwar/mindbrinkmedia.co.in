@@ -1,0 +1,736 @@
+vid,village,type,part,mandal,pop,sc,st,old_ac,P0,R1,moved_R1,R2,moved_R2,R3,moved_R3,R4,moved_R4,R5,moved_R5,R6,moved_R6
+11-28-554-05406-803016#p1,Nagari,Town,"city part 1 of 3 (equal population, no ward map)",Nagari,21480,2761,449,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-803016#p2,Nagari,Town,"city part 2 of 3 (equal population, no ward map)",Nagari,21480,2761,449,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-803016#p3,Nagari,Town,"city part 3 of 3 (equal population, no ward map)",Nagari,21480,2761,449,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05421-803019#p1,Chittoor,Town,"city part 1 of 7 (equal population, no ward map)",Chittoor,23700,3774,203,Chittoor,172,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05421-803019#p2,Chittoor,Town,"city part 2 of 7 (equal population, no ward map)",Chittoor,23700,3774,203,Chittoor,172,4,0,7,0,4,0,7,0,4,0,7,0
+11-28-554-05421-803019#p3,Chittoor,Town,"city part 3 of 7 (equal population, no ward map)",Chittoor,23700,3774,203,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-803019#p4,Chittoor,Town,"city part 4 of 7 (equal population, no ward map)",Chittoor,23700,3774,203,Chittoor,172,7,0,4,0,7,0,4,0,7,0,4,0
+11-28-554-05421-803019#p5,Chittoor,Town,"city part 5 of 7 (equal population, no ward map)",Chittoor,23700,3774,203,Chittoor,172,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05421-803019#p6,Chittoor,Town,"city part 6 of 7 (equal population, no ward map)",Chittoor,23700,3774,203,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-803019#p7,Chittoor,Town,"city part 7 of 7 (equal population, no ward map)",Chittoor,23700,3774,203,Chittoor,172,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05422-803020#p1,Palamaner,Town,"city part 1 of 3 (equal population, no ward map)",Palamaner,21496,2185,440,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-803020#p2,Palamaner,Town,"city part 2 of 3 (equal population, no ward map)",Palamaner,21496,2185,440,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-803020#p3,Palamaner,Town,"city part 3 of 3 (equal population, no ward map)",Palamaner,21496,2185,440,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05373-595696,Ganugachintha,Village,,Rompicherla,2908,538,104,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05373-595697,Motumallela,Village,,Rompicherla,2975,351,55,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05373-595698,Peddamallela,Village,,Rompicherla,4478,797,53,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05373-595699,Rompicherla,Village,,Rompicherla,8679,401,62,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05373-595700,Bandakindapalle,Village,,Rompicherla,1242,203,12,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05373-595701,Peddagottigallu,Village,,Rompicherla,1253,250,106,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05373-595702,Bommaiahgari Palle,Village,,Rompicherla,4800,825,32,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596173,E Ramireddigari Palle,Village,,Pulicherla,1989,374,20,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596174,Ayyavandlapalle,Village,,Pulicherla,1949,127,23,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596175,Venkatadasari Palle,Village,,Pulicherla,1827,183,18,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596176,Bodireddigaripalle,Village,,Pulicherla,2881,430,219,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596177,Kallur,Village,,Pulicherla,8204,727,63,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596178,Devalampet,Village,,Pulicherla,1766,267,71,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596179,Bandaruvaripalle,Village,,Pulicherla,2101,177,2,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596180,Reddivaripalle,Village,,Pulicherla,2324,504,47,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596181,Ramireddigaripalle,Village,,Pulicherla,1395,515,3,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596182,Gaddamvaripalle,Village,,Pulicherla,1830,150,110,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596183,Mangalampeta,Village,,Pulicherla,3139,291,35,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596184,Vallivetivaripalle,Village,,Pulicherla,872,571,2,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596185,Yellankivaripallle,Village,,Pulicherla,2484,423,67,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596186,Rayavaripalle,Village,,Pulicherla,1274,176,28,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05395-596187,Kavetigaripalle,Village,,Pulicherla,3073,471,81,Punganur,165,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05397-596203,Kaverimaharajulungariagraharam,Village,,Vedurukuppam,638,269,8,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596204,Kurivikuppam,Village,,Vedurukuppam,1079,403,70,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596205,Brahmanapalle,Village,,Vedurukuppam,1185,85,28,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596206,Mondivenganapalle,Village,,Vedurukuppam,1371,246,1,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596207,Vedurukuppam,Village,,Vedurukuppam,3572,859,171,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596208,Inamkothuru,Village,,Vedurukuppam,319,73,15,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596209,Komaragunta,Village,,Vedurukuppam,2547,413,52,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596210,Pachikapalem,Village,,Vedurukuppam,4267,1377,70,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596211,Tirumalakondamambapuram,Village,,Vedurukuppam,1000,23,13,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596212,Mambedu,Village,,Vedurukuppam,4080,1140,51,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596213,Marepalle,Village,,Vedurukuppam,883,333,24,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596214,Perumallapalle,Village,,Vedurukuppam,813,115,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596215,Chenchugudi,Village,,Vedurukuppam,1390,501,9,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596216,Veperi,Village,,Vedurukuppam,1449,323,12,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596217,Pathagunta,Village,,Vedurukuppam,3294,717,40,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596218,Jakkidona,Village,,Vedurukuppam,3749,535,268,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596219,Venugopalapuram,Village,,Vedurukuppam,1881,831,42,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596220,Aggichenupalle,Village,,Vedurukuppam,1083,645,12,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596221,Kondakindapalle,Village,,Vedurukuppam,1063,173,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596222,Devaragudipalle,Village,,Vedurukuppam,1358,730,117,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596224,Thettuguntapalle,Village,,Vedurukuppam,219,0,4,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596225,Devalampeta,Village,,Vedurukuppam,1224,425,20,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596226,Marripalleuttarapu Khandriga,Village,,Vedurukuppam,640,166,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596227,Thippinaidupalle,Village,,Vedurukuppam,1046,585,2,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596228,Bommaiahpalle,Village,,Vedurukuppam,1419,916,36,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596230,Garampalle,Village,,Vedurukuppam,268,0,20,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596231,Allamadugu,Village,,Vedurukuppam,3815,1261,163,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596232,Goduguchintha,Village,,Vedurukuppam,628,11,32,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596233,Makamabapuram,Village,,Vedurukuppam,145,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05397-596234,Tarlabylu,Village,,Vedurukuppam,428,7,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05404-596350,Kavanur,Village,,Nindra,1919,835,31,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596351,Sri Ramapuram,Village,,Nindra,1575,603,212,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596352,Koppedu Acharyula Khandriga,Village,,Nindra,2363,1246,219,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596353,Samayapuram,Village,,Nindra,219,10,0,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596354,Elakatur,Village,,Nindra,2705,594,54,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596355,Chavarambakam,Village,,Nindra,1006,442,76,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596356,Arur,Village,,Nindra,2363,491,337,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596357,Iruguvai,Village,,Nindra,3682,1230,264,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596358,Padiri,Village,,Nindra,1463,505,0,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596359,Kunama Raju Palem,Village,,Nindra,1366,438,62,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596360,Netteri,Village,,Nindra,873,135,153,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596361,Kacharavedu,Village,,Nindra,1357,264,278,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596362,Nindra,Village,,Nindra,3899,1602,279,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596363,Agaram,Village,,Nindra,1382,499,12,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05404-596364,Athur,Village,,Nindra,2821,883,187,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596365,Gangamamba Puram,Village,,Vijayapuram,1017,203,91,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596366,Kalikapuram,Village,,Vijayapuram,1072,96,0,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596367,Ella Samudram,Village,,Vijayapuram,657,112,51,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596368,Buchivanatham,Village,,Vijayapuram,1363,659,0,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596369,Alapakam,Village,,Vijayapuram,2546,657,1,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596370,Kaliambakam,Village,,Vijayapuram,2101,1206,1,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596371,Sami Reddi Khandriga,Village,,Vijayapuram,525,69,1,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596372,Pannur,Village,,Vijayapuram,3254,1549,206,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596374,Kothuru Venkatapuram,Village,,Vijayapuram,2309,1156,106,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596375,Mangalam,Village,,Vijayapuram,1457,224,32,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596376,Jagannadhapuram,Village,,Vijayapuram,1126,12,269,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596377,Vijaya Puram,Village,,Vijayapuram,3750,1242,206,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596378,Illathuru,Village,,Vijayapuram,1932,747,201,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596379,Patha Arcot,Village,,Vijayapuram,2082,486,51,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596380,Kosala Nagaram,Village,,Vijayapuram,1177,182,197,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596381,Maharaja Puram,Village,,Vijayapuram,1098,442,45,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05405-596382,Sriharipuram,Village,,Vijayapuram,2582,757,273,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596383,Adavikothuru,Village,,Nagari,2000,298,19,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596384,Gundrajukuppam R,Village,,Nagari,3132,1509,34,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596385,Mangadu,Village,,Nagari,2906,707,6,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596386,Velavadi,Village,,Nagari,1342,385,210,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596387,Agaram,Village,,Nagari,2830,716,123,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596388,Tiruvengamambapuram,Village,,Nagari,679,147,2,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596389,Damarapakam,Village,,Nagari,2096,628,168,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596390,Mittapalem,Village,,Nagari,1643,106,6,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596392,Melapattu,Village,,Nagari,833,488,3,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596393,Mudipalle,Village,,Nagari,2951,971,286,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596394,Venkatanarasimha Rajuvaripet,Village,,Nagari,1843,300,344,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596395,Saraswathivilasapuram,Village,,Nagari,334,0,0,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596396,Taduku,Village,,Nagari,1102,436,53,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596398,Veerakaverirajupuram,Village,,Nagari,2659,273,156,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596399,Nagarajukuppam,Village,,Nagari,1844,436,18,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596400,Kavetipuram,Village,,Nagari,577,94,12,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596401,Kannikapuram,Village,,Nagari,244,37,36,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05406-596402,Oranthangal Gollakuppam,Village,,Nagari,2697,408,324,Nagari,170,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596415,Erramrajupalle,Village,,Karvetinagar,1104,276,0,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596416,Gazanki,Village,,Karvetinagar,971,411,9,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596417,Kasavarajapura Agraharam,Village,,Karvetinagar,1151,103,69,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596418,Ponnagallu,Village,,Karvetinagar,1657,175,107,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596419,Katherapalle,Village,,Karvetinagar,1815,623,48,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596420,Kesavakuppam,Village,,Karvetinagar,946,77,77,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596421,Viratapuram,Village,,Karvetinagar,256,100,12,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596422,Tirumalakondamambagaripeta,Village,,Karvetinagar,2351,771,44,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596423,Karvetinagar,Village,,Karvetinagar,12031,2763,1097,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596424,Nissankadurgam,Village,,Karvetinagar,1057,81,278,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596425,Damodara Maharajapuram,Village,,Karvetinagar,2667,457,0,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596426,Rajakumaravenkata Bahadurpet,Village,,Karvetinagar,3236,1746,1,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596427,Makamambavilasam,Village,,Karvetinagar,1126,498,32,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596429,Annur,Village,,Karvetinagar,2853,2132,183,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596430,Alathur,Village,,Karvetinagar,1415,353,9,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596431,Mukkaravaripalle,Village,,Karvetinagar,1237,366,0,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596432,Battuvaripalle,Village,,Karvetinagar,405,239,0,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596433,Kollagunta,Village,,Karvetinagar,3394,944,10,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596434,Eduvaripalle,Village,,Karvetinagar,392,1,57,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596435,Gopichettipalle,Village,,Karvetinagar,1706,1358,1,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596436,Krishnasamudram,Village,,Karvetinagar,473,344,0,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596437,Kotarvedu,Village,,Karvetinagar,1913,918,0,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596438,Kethumatmaharajapuram,Village,,Karvetinagar,1685,622,11,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596439,Surendranagaram,Village,,Karvetinagar,1331,257,13,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05408-596440,Lakshmirajupet,Village,,Karvetinagar,592,0,0,Gangadhara Nellore,171,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-554-05409-596441,Chinthapenta,Village,,Penumuru,2265,494,59,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596442,Ammagaripalle,Village,,Penumuru,451,235,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596443,Thathireddipalle,Village,,Penumuru,22,0,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596444,Charvaganipalle,Village,,Penumuru,725,158,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596445,Penumuru,Village,,Penumuru,7544,1270,326,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596446,Kamachinnaiahpalle,Village,,Penumuru,6345,2325,52,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596447,Chennasamudra Agraharam,Village,,Penumuru,319,0,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596448,Guntipalle,Village,,Penumuru,3363,735,56,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596449,Mopireddipalle,Village,,Penumuru,665,91,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596450,Kondama Agraharam,Village,,Penumuru,90,0,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596451,Samireddipalle,Village,,Penumuru,2978,954,180,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596452,Chinnamareddi Khandriga,Village,,Penumuru,1992,542,65,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596453,Kaligiri,Village,,Penumuru,2404,281,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596454,Nanjarapalle,Village,,Penumuru,790,261,0,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596455,Kalvagunta,Village,,Penumuru,6110,1244,149,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596456,Sathambakam,Village,,Penumuru,2109,479,5,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05409-596457,Pulikallu,Village,,Penumuru,3367,981,91,Gangadhara Nellore,171,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596458,Paturu,Village,,Puthalapattu,1464,275,29,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596459,Erracheruvupalle,Village,,Puthalapattu,2155,794,36,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596460,Thalupulapalle,Village,,Puthalapattu,1762,161,122,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596461,Potukanuma,Village,,Puthalapattu,3321,833,169,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596462,Kothakota,Village,,Puthalapattu,4567,951,57,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596463,Chitipiralla,Village,,Puthalapattu,1143,353,13,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596465,Thippanapalle,Village,,Puthalapattu,585,243,0,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596466,Goduguchinta,Village,,Puthalapattu,1590,591,1,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596467,Venuthanapalle,Village,,Puthalapattu,1285,557,12,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596468,Polavaram,Village,,Puthalapattu,2417,318,231,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596469,Akanambattu,Village,,Puthalapattu,1199,582,3,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596470,Vepanapalle,Village,,Puthalapattu,754,0,0,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596471,Thenepalle,Village,,Puthalapattu,2784,723,410,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596472,Baitapalle,Village,,Puthalapattu,2011,908,10,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596473,Peta Agraharam,Village,,Puthalapattu,1110,154,95,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596474,Puthalapattu,Village,,Puthalapattu,5583,1614,72,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596475,Oddepalle,Village,,Puthalapattu,1502,389,56,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596476,Palakuru,Village,,Puthalapattu,2298,564,19,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05410-596477,Vavilthota,Village,,Puthalapattu,4879,953,115,Puthalapattu,173,4,1,4,1,4,1,4,1,4,1,4,1
+11-28-554-05410-596478,Muthirevula,Village,,Puthalapattu,4003,408,16,Puthalapattu,173,4,1,4,1,4,1,4,1,4,1,4,1
+11-28-554-05411-596479,Ayyala Krishna Reddipalle,Village,,Irala,432,0,0,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596480,Nampalle,Village,,Irala,4716,1864,114,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596481,Polakala,Village,,Irala,6497,1715,227,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596482,Gundlapalle,Village,,Irala,3068,620,309,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596483,Peddasamireddipalle,Village,,Irala,272,14,7,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596484,Morampalle,Village,,Irala,2713,502,90,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596485,Irala,Village,,Irala,4783,508,221,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596486,Venkata Samudra Agraharam,Village,,Irala,1247,61,67,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596487,Erlampalle,Village,,Irala,2364,622,59,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596488,Sanganapalle,Village,,Irala,820,216,3,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596489,Kollapalle,Village,,Irala,574,111,0,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596490,Pulluru,Village,,Irala,3168,1245,16,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596491,Kaminayanipalle,Village,,Irala,2072,608,48,Puthalapattu,173,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-554-05411-596492,Puthramaddi,Village,,Irala,2728,623,42,Puthalapattu,173,4,1,4,1,4,1,4,1,4,1,4,1
+11-28-554-05411-596493,Mudigolam,Village,,Irala,6205,1820,13,Puthalapattu,173,4,1,4,1,4,1,4,1,4,1,4,1
+11-28-554-05411-596494,Kothapalle,Village,,Irala,2912,882,34,Puthalapattu,173,4,1,4,1,4,1,4,1,4,1,4,1
+11-28-554-05411-596495,Chigarapalle,Village,,Irala,1100,586,0,Puthalapattu,173,4,1,4,1,4,1,4,1,4,1,4,1
+11-28-554-05411-596496,Kanipakam,Village,,Irala,4960,1531,21,Puthalapattu,173,4,1,4,1,4,1,4,1,4,1,4,1
+11-28-554-05416-596558,Battamdoddi,Village,,Peddapanjani,5357,513,96,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596559,Karasanapalle,Village,,Peddapanjani,4292,968,181,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596560,Peddavelagatur,Village,,Peddapanjani,2616,339,59,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596561,Appinapalle,Village,,Peddapanjani,2353,241,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596562,Sankarayalapeta,Village,,Peddapanjani,1236,3,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596563,Sivadi,Village,,Peddapanjani,1461,308,2,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596564,Nidigunta,Village,,Peddapanjani,1249,341,62,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596565,Mudarampalle,Village,,Peddapanjani,708,105,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596566,Chamaneru,Village,,Peddapanjani,1133,335,27,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596567,Bommarajupalle,Village,,Peddapanjani,3102,585,10,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596568,Muthukur,Village,,Peddapanjani,5088,1047,53,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596569,Chalamangalam,Village,,Peddapanjani,3254,406,10,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596570,Peddapanjani,Village,,Peddapanjani,3915,328,8,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596571,Thurlapalle,Village,,Peddapanjani,1403,202,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596572,Veerapalle,Village,,Peddapanjani,1391,326,19,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596573,Suddagundlapalle,Village,,Peddapanjani,1301,281,9,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596574,Kolathur,Village,,Peddapanjani,4069,611,2,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596575,Gamkonda,Village,,Peddapanjani,1813,699,24,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596576,Rayalapeta,Village,,Peddapanjani,4204,672,29,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596577,Nagireddipalle,Village,,Peddapanjani,2681,451,76,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596578,Peddakappalle,Village,,Peddapanjani,3466,437,237,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05416-596579,Kogileru,Village,,Peddapanjani,2331,212,44,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596580,Gundugallu,Village,,Gangavaram,3112,811,96,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596581,Pasupathur,Village,,Gangavaram,2516,355,7,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596582,Gandrajupalle,Village,,Gangavaram,6949,1207,32,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596583,Keelapalle,Village,,Gangavaram,2262,723,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596584,Pathikonda,Village,,Gangavaram,2656,193,61,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596585,Mamadugu,Village,,Gangavaram,3318,549,177,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596586,Jeedimakulapalle,Village,,Gangavaram,1923,111,7,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596587,Maredupalle,Village,,Gangavaram,1182,180,2,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596588,Dandapalle,Village,,Gangavaram,4987,1229,6,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596589,Kalagatoor,Village,,Gangavaram,2223,890,10,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596590,Kallupalle,Village,,Gangavaram,2995,636,9,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05417-596591,Melumoy,Village,,Gangavaram,4280,660,10,Palamaner,174,6,0,6,0,5,1,5,1,6,0,6,0
+11-28-554-05417-596592,Kothapalle,Village,,Gangavaram,3331,715,308,Palamaner,174,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-554-05417-596594,Keelapatla,Village,,Gangavaram,3804,863,183,Palamaner,174,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-554-05417-596595,Mogilpalle,Village,,Gangavaram,877,12,0,Palamaner,174,5,1,5,1,5,1,5,1,5,1,5,1
+11-28-554-05418-596596,Sarakallu,Village,,Thavanampalle,1618,502,93,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596597,Mallakunta,Village,,Thavanampalle,1872,706,131,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596598,Madhavaram,Village,,Thavanampalle,1716,287,350,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596599,Kattakindapalle,Village,,Thavanampalle,852,99,100,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596600,Gandupalle,Village,,Thavanampalle,2300,760,17,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596601,Govindareddipalle,Village,,Thavanampalle,527,167,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596602,Gurukavaripalle,Village,,Thavanampalle,2226,817,43,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596603,Cherlopalle,Village,,Thavanampalle,2941,1346,86,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596604,Eachaneri,Village,,Thavanampalle,1313,668,68,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596605,Aragonda,Village,,Thavanampalle,5392,1649,185,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596606,Paimagham,Village,,Thavanampalle,2776,1116,9,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596607,Muthukur,Village,,Thavanampalle,1152,223,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596608,Mathyam,Village,,Thavanampalle,3043,1606,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596609,Diguva Magham,Village,,Thavanampalle,1524,761,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596610,Eguva Thadakara,Village,,Thavanampalle,1274,14,52,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596611,Pallecheruvu,Village,,Thavanampalle,1067,259,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596612,Karakampalle,Village,,Thavanampalle,978,419,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596613,Diguva Thadakara,Village,,Thavanampalle,1346,883,40,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596614,Thavanampalle,Village,,Thavanampalle,4387,815,80,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596615,Thavanampalle Puttur,Village,,Thavanampalle,3973,826,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596616,Uthara Brahmanapalle,Village,,Thavanampalle,2457,985,1,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596617,Punya Samudram,Village,,Thavanampalle,1900,982,57,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596618,Patnam,Village,,Thavanampalle,5226,1505,108,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05418-596619,Nalisettipalle,Village,,Thavanampalle,1848,87,0,Puthalapattu,173,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05419-596620,D B R Bylu,Village,,Srirangarajapuram,87,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596622,Pillarikuppam,Village,,Srirangarajapuram,1924,662,172,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596623,Venkatapuram,Village,,Srirangarajapuram,2821,2035,3,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596624,Chillamakulapalle,Village,,Srirangarajapuram,643,23,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596625,Chekkamadugu,Village,,Srirangarajapuram,629,312,1,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596626,Muddikuppam,Village,,Srirangarajapuram,1672,900,20,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596627,Nelavoy,Village,,Srirangarajapuram,1532,241,6,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596628,Giddamakarajapuram,Village,,Srirangarajapuram,2438,569,236,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596629,Pathapalem,Village,,Srirangarajapuram,1049,836,37,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596630,Ripunjayarajapuram,Village,,Srirangarajapuram,675,259,32,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596631,Srirangarajapuram,Village,,Srirangarajapuram,2335,878,23,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596632,Kannikapuram,Village,,Srirangarajapuram,172,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596633,Mangunta,Village,,Srirangarajapuram,1391,550,3,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596634,Oddupalle,Village,,Srirangarajapuram,648,395,1,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596635,Kannikapuram,Village,,Srirangarajapuram,162,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596636,Basivireddipalle,Village,,Srirangarajapuram,476,138,22,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596637,Pedakondepalle,Village,,Srirangarajapuram,317,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596638,Marripalle Dakshinapu Khandriga,Village,,Srirangarajapuram,720,567,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596639,Katikapalle,Village,,Srirangarajapuram,1324,674,90,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596640,Basivireddipalle,Village,,Srirangarajapuram,813,213,21,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596641,Kothapalle,Village,,Srirangarajapuram,2455,1040,1,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596642,Vilasavarahapuram,Village,,Srirangarajapuram,418,94,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596643,Kotarlapalle,Village,,Srirangarajapuram,233,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596644,Srungara Sekhara Rajupuram,Village,,Srirangarajapuram,566,300,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596645,Arimakulapalle,Village,,Srirangarajapuram,855,173,4,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596646,Nallepalle,Village,,Srirangarajapuram,483,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596647,China Thayyur,Village,,Srirangarajapuram,2752,1665,82,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596648,Jangalapalle,Village,,Srirangarajapuram,213,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596649,Thatimakulapalle,Village,,Srirangarajapuram,926,59,1,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596650,Venugopalapuram,Village,,Srirangarajapuram,1242,198,75,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596651,Suparvarajapuram,Village,,Srirangarajapuram,100,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596652,Pullur,Village,,Srirangarajapuram,2923,658,247,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596653,Durgarajapuram,Village,,Srirangarajapuram,430,126,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596654,Narasimharajapuram,Village,,Srirangarajapuram,1223,499,30,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596655,Kondrajupuram,Village,,Srirangarajapuram,708,591,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596656,Kannikapuram,Village,,Srirangarajapuram,717,246,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05419-596657,Padmapuram,Village,,Srirangarajapuram,854,253,24,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596658,Vezzupalle,Village,,Gangadhara Nellore,2598,880,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596659,Nellipalle,Village,,Gangadhara Nellore,3342,1278,23,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596660,Kondepalle,Village,,Gangadhara Nellore,1363,490,6,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596661,Vinjam,Village,,Gangadhara Nellore,7620,2021,106,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596662,Veerakanellore,Village,,Gangadhara Nellore,1493,774,4,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596663,Kotagaram,Village,,Gangadhara Nellore,2108,1010,11,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596664,Nandanoor,Village,,Gangadhara Nellore,2961,633,30,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596665,Kotrakona,Village,,Gangadhara Nellore,2281,566,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596666,Peddakalva,Village,,Gangadhara Nellore,2673,582,23,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596667,Kalijavedu,Village,,Gangadhara Nellore,1834,590,104,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596668,Gangadharanellore,Village,,Gangadhara Nellore,4444,1905,32,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596669,Gollapalle,Village,,Gangadhara Nellore,439,176,3,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596670,Agaramangalam,Village,,Gangadhara Nellore,1772,672,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596671,Vepanjeri,Village,,Gangadhara Nellore,2710,637,34,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596672,Varathuru,Village,,Gangadhara Nellore,4059,1258,52,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596673,Pachigunta,Village,,Gangadhara Nellore,1617,755,20,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596674,Bukkapatnam,Village,,Gangadhara Nellore,2320,627,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596675,Chinnavepanjeri,Village,,Gangadhara Nellore,1597,374,8,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596676,Nallarallapalle,Village,,Gangadhara Nellore,64,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596677,Velkur,Village,,Gangadhara Nellore,3169,1605,9,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596678,Mukkelathuru,Village,,Gangadhara Nellore,2352,1310,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596679,Mahadevamangalam,Village,,Gangadhara Nellore,1816,460,33,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596680,Tungundram,Village,,Gangadhara Nellore,5155,1500,94,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596681,Kadapagunta,Village,,Gangadhara Nellore,1287,979,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596682,Atmakur,Village,,Gangadhara Nellore,567,353,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596683,Errabodireddipalle,Village,,Gangadhara Nellore,284,22,4,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596684,Murthinayanipalle,Village,,Gangadhara Nellore,1215,1015,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596685,Ambodharapalle,Village,,Gangadhara Nellore,1310,683,9,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596686,Pathapalem,Village,,Gangadhara Nellore,1203,428,65,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596687,Pathavenkatapuram,Village,,Gangadhara Nellore,761,427,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596688,Ellapalle,Village,,Gangadhara Nellore,706,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596689,Bojjinayanipalle,Village,,Gangadhara Nellore,595,321,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596691,Garigalapalle,Village,,Gangadhara Nellore,382,24,98,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05420-596692,Kothavenkatapuram,Village,,Gangadhara Nellore,1446,573,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05421-596694,Diguvamasapalle,Village,,Chittoor,3855,1472,236,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596695,Ayanavedu,Village,,Chittoor,210,163,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596696,Muthukuru,Village,,Chittoor,1567,1239,1,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596697,Anagallu,Village,,Chittoor,752,487,2,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596698,Paluru,Village,,Chittoor,132,11,39,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596699,Bakara Narasinga Rayani Peta,Village,,Chittoor,1147,73,2,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596700,Arathala,Village,,Chittoor,827,19,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596701,Bandapalle,Village,,Chittoor,653,4,5,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596702,Krishnapuram,Village,,Chittoor,121,22,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596703,Gollapalle,Village,,Chittoor,178,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596704,Guvvakallu,Village,,Chittoor,666,556,1,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596707,Mapakshi,Village,,Chittoor,3031,1405,120,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596708,Mapakshi,Village,,Chittoor,325,14,22,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596709,Peddisettipalle,Village,,Chittoor,2327,13,85,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596710,Thumminda,Village,,Chittoor,4187,969,77,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596711,Siddampalle,Village,,Chittoor,784,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596712,Narigapalle,Village,,Chittoor,1137,159,70,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596713,Lakshmambapuram,Village,,Chittoor,1303,527,37,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596714,Varadarajulapalle,Village,,Chittoor,130,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596715,Perumalla Khandriga,Village,,Chittoor,732,396,2,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596716,Chinthalagunta,Village,,Chittoor,746,385,5,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596717,Thalambedu,Village,,Chittoor,2772,921,103,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596718,Ananthapuram,Village,,Chittoor,1205,812,1,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596719,Pachanapalle,Village,,Chittoor,1241,1051,1,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596720,Settiappam Thangal,Village,,Chittoor,215,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596721,S Venkatapuram,Village,,Chittoor,930,414,1,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596722,Kurchivedu,Village,,Chittoor,373,169,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596723,Alukurupalle,Village,,Chittoor,316,198,1,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05421-596724,Venkatapuram,Village,,Chittoor,126,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05422-596728,Ranganayanipalle,Village,,Palamaner,198,0,3,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596729,Jagamarla,Village,,Palamaner,659,0,375,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596730,Pengara Kunta,Village,,Palamaner,5455,753,61,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596731,Samudrapalle,Village,,Palamaner,1378,311,180,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596732,Kurmoi,Village,,Palamaner,3545,1004,250,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596733,Jallipeta,Village,,Palamaner,1152,259,75,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596735,Sree Ranga Rajpuram,Village,,Palamaner,414,18,0,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596736,Ayyamreddi Palle,Village,,Palamaner,229,0,0,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596738,Gundlapalle,Village,,Palamaner,189,0,0,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596739,Kolamasana Palle,Village,,Palamaner,6341,1526,224,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596740,Karidimadugu,Village,,Palamaner,1967,443,104,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596741,Baippagari Palle,Village,,Palamaner,4468,1285,413,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05422-596742,Chethapenta,Village,,Palamaner,755,56,68,Palamaner,174,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05423-596743,Alapalle,Village,,Baireddipalle,1900,722,13,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596744,Gollachemana Palle,Village,,Baireddipalle,2349,579,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596745,Peddachellaragunta,Village,,Baireddipalle,2297,388,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596746,Belupalle,Village,,Baireddipalle,4095,1021,26,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596747,Settipalle,Village,,Baireddipalle,1180,346,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596748,Lakkanapalle,Village,,Baireddipalle,3220,498,14,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596749,Kambhampalle,Village,,Baireddipalle,1904,387,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596750,Theertham,Village,,Baireddipalle,5208,880,5,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596751,Kaigallu,Village,,Baireddipalle,824,107,140,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596752,Devadoddi,Village,,Baireddipalle,2744,124,118,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596753,Pathurnatham,Village,,Baireddipalle,4015,409,86,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596754,Kadapanatham,Village,,Baireddipalle,830,97,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596755,Gounithimmepalle,Village,,Baireddipalle,4736,1333,264,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596756,Baireddipalle,Village,,Baireddipalle,7225,1049,86,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596757,Ganginayanipalle,Village,,Baireddipalle,2108,415,62,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596758,Kammanapalle,Village,,Baireddipalle,2319,594,18,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596759,Dharmapuri,Village,,Baireddipalle,1082,327,22,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596760,Mulathimmepalle,Village,,Baireddipalle,387,0,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596761,Meakalanagireddi Palle,Village,,Baireddipalle,893,167,130,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596762,Donthirallapalle,Village,,Baireddipalle,1,0,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596763,Chappidipalle,Village,,Baireddipalle,2804,1322,77,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596764,Veerlabanda,Village,,Baireddipalle,11,11,0,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596765,Nellipatla,Village,,Baireddipalle,3927,844,246,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596766,Raghunayakula Dinne,Village,,Baireddipalle,304,17,125,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05423-596767,Thimmaiahgaripalle,Village,,Baireddipalle,175,28,96,Palamaner,174,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-554-05424-596768,Jounipalle,Village,,Venkatagirikota,4738,967,177,Palamaner,174,6,1,6,1,6,1,6,1,6,1,6,1
+11-28-554-05424-596769,Thota Kanuma,Village,,Venkatagirikota,3596,264,113,Palamaner,174,6,1,6,1,6,1,6,1,6,1,6,1
+11-28-554-05424-596770,Krishnapuram,Village,,Venkatagirikota,4947,750,98,Palamaner,174,6,1,6,1,6,1,6,1,6,1,6,1
+11-28-554-05424-596771,Nernipalle,Village,,Venkatagirikota,2708,252,428,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596773,Paipalle,Village,,Venkatagirikota,287,1,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596774,Patrapalle,Village,,Venkatagirikota,7762,836,601,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596775,Hanumapalle,Village,,Venkatagirikota,1949,10,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596776,Tirumala Pichigundlapalle,Village,,Venkatagirikota,194,0,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596777,Bodiguttapalle,Village,,Venkatagirikota,2500,326,11,Palamaner,174,6,1,6,1,6,1,6,1,8,0,8,0
+11-28-554-05424-596778,Gonumakulapalle,Village,,Venkatagirikota,3673,655,208,Palamaner,174,6,1,6,1,6,1,6,1,6,1,6,1
+11-28-554-05424-596779,Kumbarlapalle,Village,,Venkatagirikota,2774,358,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596780,Yalakallu,Village,,Venkatagirikota,3965,768,196,Palamaner,174,6,1,6,1,6,1,6,1,8,0,8,0
+11-28-554-05424-596781,Mudaramdoddi,Village,,Venkatagirikota,8866,1798,445,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596782,Mattiguttapalle,Village,,Venkatagirikota,128,0,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596783,Vogu,Village,,Venkatagirikota,1241,228,8,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596784,Bairupalle,Village,,Venkatagirikota,2204,187,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596785,Gudipalle,Village,,Venkatagirikota,376,0,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596786,Papepalle,Village,,Venkatagirikota,498,7,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596787,Venkatagirikota,Village,,Venkatagirikota,12803,946,114,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596788,Pedda Bharanipalle,Village,,Venkatagirikota,2387,535,8,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596789,Vibhuthiyela Nagaram,Village,,Venkatagirikota,292,49,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596790,Padigalakuppam,Village,,Venkatagirikota,4312,293,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596791,Kongatam,Village,,Venkatagirikota,2976,349,5,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596792,Sivunikuppam,Village,,Venkatagirikota,2210,480,41,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596793,Nadeetheeram Dasarlapalle,Village,,Venkatagirikota,14,0,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596794,Chinna Kongatam,Village,,Venkatagirikota,11,0,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596795,Panuganipalle,Village,,Venkatagirikota,2552,428,27,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596797,Kothakota,Village,,Venkatagirikota,2088,314,161,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596798,S Bandapalle Bandapalle,Village,,Venkatagirikota,1025,377,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596799,Konerugollapalle,Village,,Venkatagirikota,198,7,0,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596800,Chintamakulapalle,Village,,Venkatagirikota,2132,327,115,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05424-596801,Boya Chinnaganna Palle,Village,,Venkatagirikota,2915,337,129,Palamaner,174,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596802,Bellakogila,Village,,Santhipuram,791,246,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596803,Vadagandlapalle,Village,,Santhipuram,980,288,21,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596804,Anikera,Village,,Santhipuram,537,86,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596805,Nallappareddiyuru,Village,,Santhipuram,682,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596806,Regadadinnepalle,Village,,Santhipuram,469,98,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596807,Bendanakuppam,Village,,Santhipuram,315,30,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596808,Pedduru,Village,,Santhipuram,719,73,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596809,Konerukuppam,Village,,Santhipuram,931,78,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596810,Sathu,Village,,Santhipuram,551,44,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596811,Chinthakampalle,Village,,Santhipuram,264,38,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596812,Settiballa,Village,,Santhipuram,1487,43,10,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596813,Motakothuru,Village,,Santhipuram,2293,574,1,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596814,Chinagandlapalle,Village,,Santhipuram,570,34,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596815,Krishnapuram,Village,,Santhipuram,1928,146,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596816,Boyanapalle,Village,,Santhipuram,1145,134,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596817,Gundusettipalle,Village,,Santhipuram,2364,767,41,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596818,Matam Santhampalle,Village,,Santhipuram,293,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596819,Kenamakulapalle,Village,,Santhipuram,1779,146,76,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596820,Joniganuru,Village,,Santhipuram,403,124,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596821,Gunjarlapalle,Village,,Santhipuram,1105,37,113,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596822,Chinnaradoddi,Village,,Santhipuram,1751,134,1,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596823,Rallabaduguru,Village,,Santhipuram,4397,177,15,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596824,Gesikapalle,Village,,Santhipuram,1807,199,13,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596825,Karumatla,Village,,Santhipuram,148,72,0,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596826,Dommarathippana Palle,Village,,Santhipuram,157,0,0,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596827,Muddanapalle,Village,,Santhipuram,2929,186,0,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596828,Cheemanapalle,Village,,Santhipuram,1093,67,0,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596829,Karlagatta,Village,,Santhipuram,1723,223,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596830,Jalliganipalle,Village,,Santhipuram,671,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596831,Morasanapalle,Village,,Santhipuram,2597,223,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596832,Thumsi,Village,,Santhipuram,954,25,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596833,Donkumanipalle,Village,,Santhipuram,3102,661,4,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596834,Arimuthanapalle,Village,,Santhipuram,1425,96,17,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596835,Nallarallapalle,Village,,Santhipuram,483,153,1,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596836,Chowdampalle,Village,,Santhipuram,444,103,138,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596837,Dandikuppam,Village,,Santhipuram,1301,299,2,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596838,Sonnegownipalle,Village,,Santhipuram,3621,568,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596839,Ammavaripeta,Village,,Santhipuram,641,128,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596840,Vetagirikothur,Village,,Santhipuram,358,132,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596841,Kadirimuthanapalle,Village,,Santhipuram,278,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596842,Redlapalle,Village,,Santhipuram,1799,98,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596843,Veduruguttapalle,Village,,Santhipuram,492,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596844,Kadiriobanapalle,Village,,Santhipuram,423,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596845,Kalamaladoddi,Village,,Santhipuram,418,16,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596846,Sonnegownnipalle,Village,,Santhipuram,72,1,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596847,Thammiganipalle,Village,,Santhipuram,168,47,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596848,Preethichamanur,Village,,Santhipuram,470,0,0,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596849,Bennayanuru,Village,,Santhipuram,14,0,0,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596850,Poduru,Village,,Santhipuram,1105,0,31,Kuppam,175,9,1,9,1,9,1,9,1,9,1,9,1
+11-28-554-05425-596851,Madanapalle,Village,,Santhipuram,516,58,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596852,Kadapalle,Village,,Santhipuram,1174,39,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596853,Banthimadugu Gollapalle,Village,,Santhipuram,1259,16,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596854,Chillamanipalle,Village,,Santhipuram,199,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596855,Jeedimanipalle,Village,,Santhipuram,171,98,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596856,Gellapalledinne,Village,,Santhipuram,57,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596857,Kolamadugu,Village,,Santhipuram,684,35,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596858,Santhampalle,Village,,Santhipuram,230,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596859,Anchinayanikuppam,Village,,Santhipuram,246,19,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596860,Sivaramapuram,Village,,Santhipuram,1183,392,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05425-596861,Nanjampeta,Village,,Santhipuram,1623,40,178,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05426-596862,Bisanatham,Village,,Gudupalle,729,61,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596863,Athinatham,Village,,Gudupalle,569,51,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596864,Avulathimmanapalle,Village,,Gudupalle,1652,256,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596865,Pogurupalle,Village,,Gudupalle,1370,443,26,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596866,Lingapuram Dinne,Village,,Gudupalle,388,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596867,Dasimanipalle,Village,,Gudupalle,494,56,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596868,Anganamalakothuru,Village,,Gudupalle,213,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596869,Kuppiganipalle,Village,,Gudupalle,1249,120,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596870,Kotachembagiri,Village,,Gudupalle,711,280,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596871,Ontipalle,Village,,Gudupalle,692,36,2,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596872,Peddagollapalle,Village,,Gudupalle,444,1,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596873,Chinnagollapalle,Village,,Gudupalle,805,137,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596874,Sirigiripalle,Village,,Gudupalle,1108,8,29,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596875,Gudupalle,Village,,Gudupalle,1976,194,3,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596876,Agaram,Village,,Gudupalle,1712,34,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596877,Yamaganipalle,Village,,Gudupalle,5286,276,112,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596878,Nalagampalle,Village,,Gudupalle,3417,264,4,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596879,Beggilipalle,Village,,Gudupalle,1324,254,48,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596880,Gokarlapalle,Village,,Gudupalle,360,17,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596881,Settipalle,Village,,Gudupalle,1756,476,77,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596882,Settipalle K Bandarlapalle,Village,,Gudupalle,2314,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596883,Kanamanapalle,Village,,Gudupalle,1962,175,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596884,Gundlasagaram,Village,,Gudupalle,1140,11,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596885,Nakkanapalle,Village,,Gudupalle,674,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596886,Kotapalle,Village,,Gudupalle,508,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596887,Kakinayanichigurla Palle,Village,,Gudupalle,897,87,2,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596888,Anagarlapalle,Village,,Gudupalle,208,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596889,Cheekatipalle,Village,,Gudupalle,592,435,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596890,Bijiganipalle,Village,,Gudupalle,358,38,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596891,Vengepalle,Village,,Gudupalle,93,90,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596892,Irisiganipalle,Village,,Gudupalle,289,117,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596893,Malavanikothur,Village,,Gudupalle,253,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596894,Kodiganipalle,Village,,Gudupalle,420,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596895,Burugulapalle,Village,,Gudupalle,260,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596896,Sanganapalle,Village,,Gudupalle,1031,363,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596897,Boyanapalle,Village,,Gudupalle,568,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596898,Chinnaparthikunta,Village,,Gudupalle,599,1,17,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596899,Peddaparthikunta,Village,,Gudupalle,710,0,19,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596900,Thalai Agraharam,Village,,Gudupalle,392,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596901,Kotamakanepalle,Village,,Gudupalle,823,227,2,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596902,Onnapanayani Kothur,Village,,Gudupalle,1018,467,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596904,Alugumanipalle,Village,,Gudupalle,717,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596905,Sonnarasanapalle,Village,,Gudupalle,725,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596906,Sodiganipalle,Village,,Gudupalle,973,449,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596907,Thimmanayanipalle,Village,,Gudupalle,343,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596908,Dinnepalle,Village,,Gudupalle,224,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05426-596909,Maldepalle,Village,,Gudupalle,658,24,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596910,Bairaganipalle Rural,Village,,Kuppam,3230,809,2,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596911,Bandasettipalle Rural,Village,,Kuppam,1012,75,176,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596912,Chammaguttapalle,Village,,Kuppam,1136,487,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596913,Guttapalle,Village,,Kuppam,542,135,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596914,Seegalapalle,Village,,Kuppam,1241,177,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596915,Kangundi,Village,,Kuppam,3960,811,275,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596916,Kangundi,Village,,Kuppam,5369,961,311,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596917,Venkatesapuram,Village,,Kuppam,216,0,29,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596918,Dasegowniyur,Village,,Kuppam,2075,318,20,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596919,Boggupalle,Village,,Kuppam,674,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596920,Ellajjanuru,Village,,Kuppam,616,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596921,Chinnakurbalapalle Rural,Village,,Kuppam,7748,1050,80,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596922,Kamathamur,Village,,Kuppam,579,141,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596923,Kathimanipalle,Village,,Kuppam,706,107,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596924,Ekarlapalle,Village,,Kuppam,4626,757,13,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596925,Noolakunta,Village,,Kuppam,1474,4,5,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596926,Kuttiganipalle,Village,,Kuppam,848,59,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596927,Sajjalapalle,Village,,Kuppam,455,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596928,Nimmakampalle,Village,,Kuppam,113,0,4,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596929,Mittapalle,Village,,Kuppam,2878,118,61,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596930,Kothapalle,Village,,Kuppam,2822,471,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596931,Kakimadugu,Village,,Kuppam,848,37,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596932,Kungegowniyur,Village,,Kuppam,2065,22,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596933,Chinna Bangarunatham,Village,,Kuppam,409,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596934,Pedda Bangarunatham,Village,,Kuppam,1271,91,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596935,Bevanapalle,Village,,Kuppam,4515,1443,2,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596936,Vendugampalle,Village,,Kuppam,2215,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596937,Gudlakadirepalle,Village,,Kuppam,969,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596938,Gonugur,Village,,Kuppam,1037,338,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596939,Palarlapalle,Village,,Kuppam,1353,1092,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596940,Yanadipalle,Village,,Kuppam,1409,20,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596941,Chalarlapalle,Village,,Kuppam,575,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596942,Porakuntlapalle,Village,,Kuppam,804,35,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596943,Jarugu,Village,,Kuppam,377,70,36,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596945,Urinayanipalle,Village,,Kuppam,427,73,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596946,Urinayanikothur,Village,,Kuppam,297,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596947,Gudlanayanipalle,Village,,Kuppam,902,145,1,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596948,Krishnadasanapalle,Village,,Kuppam,767,191,65,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596949,Rajanam,Village,,Kuppam,534,65,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596950,Varamanur,Village,,Kuppam,389,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596951,Gattappanayanipalle,Village,,Kuppam,484,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596952,Urlaobanapalle,Village,,Kuppam,880,109,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596953,Marapalle,Village,,Kuppam,397,10,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596954,Koormanipalle,Village,,Kuppam,855,255,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596955,Nadimur,Village,,Kuppam,1570,38,8,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596956,Bodaguttapalle,Village,,Kuppam,237,226,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596957,Vasanadugolla Palle,Village,,Kuppam,250,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596958,Mulakalapalle,Village,,Kuppam,859,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596959,Vasanadu,Village,,Kuppam,2707,161,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596960,Paipalyam,Village,,Kuppam,2139,101,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596961,Pedda Boggupallle,Village,,Kuppam,341,270,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596962,Chinna Boggupalle,Village,,Kuppam,839,9,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596963,Adavimulakapalle,Village,,Kuppam,888,5,118,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596964,Kanamapacharla Palle,Village,,Kuppam,632,12,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596965,Chekkunatham,Village,,Kuppam,2627,113,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596966,Peddagopanapalle,Village,,Kuppam,799,0,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596967,Avulanatham,Village,,Kuppam,1108,311,4,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596968,Mottakadirinur,Village,,Kuppam,2025,15,121,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596969,Chinnaobba,Village,,Kuppam,1933,51,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596970,T Sadumur,Village,,Kuppam,2150,7,0,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596971,Ponnangur,Village,,Kuppam,3364,358,1,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05427-596972,Adavi Budugur,Village,,Kuppam,7949,1420,115,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0
+11-28-554-05428-596974,Konganapalle,Village,,Ramakuppam,1200,439,21,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596975,Kollupalle,Village,,Ramakuppam,1037,162,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596976,Cheldiganipalle,Village,,Ramakuppam,1169,244,6,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596977,Rajupeta,Village,,Ramakuppam,789,198,186,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596978,Baipparedlapalle,Village,,Ramakuppam,1001,119,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596979,Kempasamudram,Village,,Ramakuppam,1376,266,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596980,Thimmasamudram,Village,,Ramakuppam,823,548,54,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596981,Bandarlapalle,Village,,Ramakuppam,6034,1813,346,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596982,Gorivimakulapalle,Village,,Ramakuppam,3216,621,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596983,Pandyalamadugu,Village,,Ramakuppam,3206,478,1044,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596984,Pamana Boyanapalle,Village,,Ramakuppam,167,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596985,Giddapalle,Village,,Ramakuppam,361,103,4,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596986,Ramakuppam,Village,,Ramakuppam,6291,1116,59,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596987,Attikuppam,Village,,Ramakuppam,871,239,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596988,Killakupodu,Village,,Ramakuppam,233,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596989,Manendram,Village,,Ramakuppam,1824,233,60,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596990,Chennareddipalle,Village,,Ramakuppam,22,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596991,Muddanapalle,Village,,Ramakuppam,2461,118,513,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596992,Bondalagunta,Village,,Ramakuppam,1240,707,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596993,Kadasinakuppam,Village,,Ramakuppam,141,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596994,Vijalapuram,Village,,Ramakuppam,1303,212,65,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596995,Ankireddipalle,Village,,Ramakuppam,397,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596996,Balaobanapalle,Village,,Ramakuppam,458,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596997,Singasamudram,Village,,Ramakuppam,2378,1495,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596998,Peddur,Village,,Ramakuppam,4357,976,816,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-596999,Pacharumakula Palle,Village,,Ramakuppam,1142,147,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597000,Kenchanaballa,Village,,Ramakuppam,1410,106,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597001,Battuvaripalle,Village,,Ramakuppam,88,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597002,Unisigani Palle,Village,,Ramakuppam,1233,25,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597003,Peddaganur,Village,,Ramakuppam,947,0,4,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597004,Jowkupalle,Village,,Ramakuppam,488,33,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597005,Govindapalle,Village,,Ramakuppam,933,267,6,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597007,Reddivanipodu,Village,,Ramakuppam,298,10,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597008,Krishnapuram Dinne,Village,,Ramakuppam,19,0,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597009,Peddakurabala Palle,Village,,Ramakuppam,1149,223,104,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597010,Balla,Village,,Ramakuppam,2608,1326,0,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05428-597011,Veeranamala,Village,,Ramakuppam,5181,13,2300,Kuppam,175,8,0,8,0,8,0,8,0,8,0,8,0
+11-28-554-05429-597012,Thumba,Village,,Bangarupalem,2278,241,136,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597013,Thumba Kuppam,Village,,Bangarupalem,4329,1073,150,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597014,Setteri,Village,,Bangarupalem,1275,416,16,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597015,Thoompayanapalle,Village,,Bangarupalem,835,26,54,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597016,Sadakuppam,Village,,Bangarupalem,1009,401,0,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597017,Nallangadu,Village,,Bangarupalem,2186,865,43,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597018,Mothagunta,Village,,Bangarupalem,97,30,0,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597019,Venkatagiri,Village,,Bangarupalem,6963,2229,161,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597020,Nalagampalle,Village,,Bangarupalem,5893,3013,8,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597021,Thambuganipalle,Village,,Bangarupalem,3440,918,112,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597022,Noonegundlapalle,Village,,Bangarupalem,808,160,68,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597023,Mahasamudram,Village,,Bangarupalem,1256,500,0,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597024,Kurmaipalle,Village,,Bangarupalem,2059,374,0,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597025,Beripalle,Village,,Bangarupalem,230,9,12,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597026,Gundla Kattamanchi,Village,,Bangarupalem,3231,895,37,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597027,Kallurupalle,Village,,Bangarupalem,2746,1260,23,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597028,Bodabandla,Village,,Bangarupalem,2008,13,18,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597029,Jambuvaripalle,Village,,Bangarupalem,3364,1972,52,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597030,Gollapalle,Village,,Bangarupalem,9452,2446,192,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597031,Palamakulapalle,Village,,Bangarupalem,1121,183,301,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597032,Paleru,Village,,Bangarupalem,2389,638,230,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597033,Mogili,Village,,Bangarupalem,4177,944,857,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597034,Tekumanda,Village,,Bangarupalem,2704,158,23,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597035,Keeramanda,Village,,Bangarupalem,2952,1005,292,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597036,Vepanapalle,Village,,Bangarupalem,1024,331,133,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597037,Ragimanipenta,Village,,Bangarupalem,4662,957,313,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05429-597038,Kalvamogilappa Kandriga,Village,,Bangarupalem,711,59,0,Puthalapattu,173,5,0,5,0,5,0,5,0,5,0,5,0
+11-28-554-05430-597039,Madireddipalle,Village,,Yadamarri,3814,441,276,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597040,Budithireddipalle,Village,,Yadamarri,835,184,1,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597041,Majara Kothapalle,Village,,Yadamarri,1680,129,26,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597042,Kukkalapalle,Village,,Yadamarri,3213,494,12,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597043,Konapalle,Village,,Yadamarri,2073,1334,40,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597044,Jangalapalle,Village,,Yadamarri,1587,632,37,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597045,Madhavaram,Village,,Yadamarri,2443,1395,2,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597046,Periyambadi,Village,,Yadamarri,1503,612,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597047,Yadamarri,Village,,Yadamarri,7584,2054,302,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597048,Gollapalle,Village,,Yadamarri,6735,964,40,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597049,Dasarapalle,Village,,Yadamarri,1669,618,51,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597050,Kasiralla,Village,,Yadamarri,1915,303,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597051,Bhoomireddipalle,Village,,Yadamarri,1892,590,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597052,Kanathalacheruvu,Village,,Yadamarri,569,0,40,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597053,Bodaguttapalle,Village,,Yadamarri,4265,1087,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597054,Kammapalle,Village,,Yadamarri,300,3,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597055,Patrapalle,Village,,Yadamarri,1929,505,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597056,Modipalle,Village,,Yadamarri,32,0,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597057,Siddareddipalle,Village,,Yadamarri,442,53,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597058,Mudduramapuram,Village,,Yadamarri,498,207,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597059,Otiripalle,Village,,Yadamarri,332,74,76,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597060,Nadimpalle,Village,,Yadamarri,2279,574,38,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597061,Otivaripalle,Village,,Yadamarri,586,0,27,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05430-597062,Kotalam,Village,,Yadamarri,2001,594,0,Puthalapattu,173,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597063,Ramapuram,Village,,Gudipala,2761,1077,42,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597064,Mogaralapalle,Village,,Gudipala,2466,1054,89,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597065,Cheelapalle,Village,,Gudipala,2118,1013,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597066,Gollapalle,Village,,Gudipala,403,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597067,Naragallu,Village,,Gudipala,1941,830,38,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597068,Adilakshmamba Puram,Village,,Gudipala,592,27,20,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597069,Cheruvu Mundara Khandriga,Village,,Gudipala,395,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597070,Kaidugani Khandriga,Village,,Gudipala,1000,630,15,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597071,Ramapuram,Village,,Gudipala,2481,987,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597072,Krishna Jammapuram,Village,,Gudipala,168,6,16,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597073,Srirangampalle,Village,,Gudipala,968,669,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597074,Muthukurpalle,Village,,Gudipala,210,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597075,Kothapalle,Village,,Gudipala,2722,1778,14,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597077,Papasamudram,Village,,Gudipala,1618,300,1,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597078,Bandapalle,Village,,Gudipala,993,105,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597079,Chittapara,Village,,Gudipala,2314,717,8,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597080,Gudipala,Village,,Gudipala,2790,612,110,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597081,Vasanthapuram,Village,,Gudipala,1246,335,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597082,Basavapalle,Village,,Gudipala,1928,1098,10,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597083,Pasumanda,Village,,Gudipala,565,314,58,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597084,Thimmaiahpalle,Village,,Gudipala,834,92,3,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597085,Ragimanupatteda,Village,,Gudipala,79,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597086,Venkata Lakshmamba Puram,Village,,Gudipala,118,0,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597087,Bandarlapalle,Village,,Gudipala,101,0,16,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597089,Kuppiganipalle,Village,,Gudipala,982,388,3,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597090,Dakshina Brahmana Palle,Village,,Gudipala,1379,599,0,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597091,Marakalakuppam,Village,,Gudipala,1370,738,74,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597092,Bomma Samudram,Village,,Gudipala,4559,1869,131,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597093,Nangamangalam,Village,,Gudipala,2430,800,241,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05431-597094,Mandi Krishnapuram,Village,,Gudipala,1775,721,107,Chittoor,172,7,0,7,0,7,0,7,0,7,0,7,0
+11-28-554-05432-597095,Vanadurgapuram,Village,,Palasamudram,1168,148,19,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597096,Siddiraju Rangaraju Khandriga,Village,,Palasamudram,821,240,129,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597097,Krishnajammapuram,Village,,Palasamudram,2053,683,20,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597098,Srikaverirajupuram,Village,,Palasamudram,2022,559,20,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597099,Simharajupuram,Village,,Palasamudram,982,365,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597100,Palasamudram,Village,,Palasamudram,4451,2647,65,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597101,Matavalam,Village,,Palasamudram,298,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597102,Vengalarajukuppam,Village,,Palasamudram,2334,1502,21,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597103,Lakshminarasimha Puram,Village,,Palasamudram,440,10,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597104,Amudala,Village,,Palasamudram,1994,986,11,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597105,Kaverirajupuram,Village,,Palasamudram,290,125,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597106,Amudalaputhur,Village,,Palasamudram,422,0,11,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597107,Balakrishnapuram,Village,,Palasamudram,405,395,1,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597108,Ramakrishnapuram,Village,,Palasamudram,1066,304,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597109,Mamidimanumoola,Village,,Palasamudram,32,0,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597110,Tirumalarajupuram,Village,,Palasamudram,1279,673,0,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597111,Narasimhapuram A Khandriga,Village,,Palasamudram,2209,155,9,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597112,Allipoolagunta,Village,,Palasamudram,79,4,10,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05432-597113,Gangamambapuram,Village,,Palasamudram,1312,459,1,Gangadhara Nellore,171,3,0,3,0,3,0,3,0,3,0,3,0
+11-28-554-05421-596725,Mangasamudram,Town,,Chittoor,8113,1029,332,Chittoor,172,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05421-596726,Murakambattu,Town,,Chittoor,6812,624,52,Chittoor,172,4,0,4,0,4,0,4,0,4,0,4,0
+11-28-554-05427-596973,Kuppam,Town,,Kuppam,21963,3277,226,Kuppam,175,9,0,9,0,9,0,9,0,9,0,9,0

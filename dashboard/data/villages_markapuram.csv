@@ -1,0 +1,458 @@
+vid,village,type,part,mandal,pop,sc,st,old_ac,P0,R1,moved_R1,R2,moved_R2,R3,moved_R3,R4,moved_R4,R5,moved_R5,R6,moved_R6
+11-28-549-05115-802986#p1,Markapur,Town,"city part 1 of 3 (equal population, no ward map)",Markapur,24191,3146,643,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-802986#p2,Markapur,Town,"city part 2 of 3 (equal population, no ward map)",Markapur,24191,3146,643,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-802986#p3,Markapur,Town,"city part 3 of 3 (equal population, no ward map)",Markapur,24191,3146,643,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05097-590514,Palutla,Village,,Yerragondapalem,1187,0,1154,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590515,Nekkanti,Village,,Yerragondapalem,139,0,138,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590516,Guttalacheruvu,Village,,Yerragondapalem,181,0,181,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590517,Allatam,Village,,Yerragondapalem,142,0,89,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590518,Ponnala Bayalu,Village,,Yerragondapalem,99,0,99,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590520,Suddakunta Penta,Village,,Yerragondapalem,17,0,17,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590521,Buru Gundala,Village,,Yerragondapalem,52,0,52,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590523,Billagondi Penta,Village,,Yerragondapalem,107,0,107,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590524,Garini Penta,Village,,Yerragondapalem,35,0,35,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590528,Venkatadri Palem,Village,,Yerragondapalem,7674,2183,586,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590530,Millampalle,Village,,Yerragondapalem,5331,1337,1813,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590531,Yerragonda Palem,Village,,Yerragondapalem,19398,3254,1389,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590532,Alli Palem,Village,,Yerragondapalem,736,0,735,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590534,Daddanala,Village,,Yerragondapalem,191,0,191,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590536,Ammani Gudi Padu,Village,,Yerragondapalem,6524,2069,54,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590537,Gurrapusala,Village,,Yerragondapalem,5120,1534,92,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590539,Kolukula,Village,,Yerragondapalem,4233,1092,21,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590540,Gollavidipi,Village,,Yerragondapalem,4616,1499,103,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590541,Ramachandra Puram,Village,,Yerragondapalem,109,2,1,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590543,Ganga Palem,Village,,Yerragondapalem,1577,219,0,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590544,Boyala Palle,Village,,Yerragondapalem,3298,978,25,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05097-590546,Gurije Palle,Village,,Yerragondapalem,3297,1194,28,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590547,Murikimallapenta,Village,,Pullalacheruvu,576,0,566,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590548,Yendra Palle,Village,,Pullalacheruvu,6101,1564,2987,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590549,Komarolu,Village,,Pullalacheruvu,2654,615,503,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590550,Chapala Madugu,Village,,Pullalacheruvu,6796,2031,39,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590551,Kavala Kuntla,Village,,Pullalacheruvu,1613,371,0,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590552,Racha Konda,Village,,Pullalacheruvu,4510,905,950,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590553,Pullalacheruvu,Village,,Pullalacheruvu,8861,2178,916,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590554,Garapenta,Village,,Pullalacheruvu,789,0,781,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590556,Chennapalem,Village,,Pullalacheruvu,141,0,141,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590557,Marrivemula,Village,,Pullalacheruvu,3086,655,3,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590558,Satha Kodu,Village,,Pullalacheruvu,3432,987,308,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590560,Mutukula,Village,,Pullalacheruvu,5260,1655,223,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590562,Mane Palle,Village,,Pullalacheruvu,2139,346,81,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590563,Ayyagari Palle,Village,,Pullalacheruvu,727,0,154,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590564,Isukatripuravaram,Village,,Pullalacheruvu,5820,1719,778,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05098-590565,Chowtapa Charla,Village,,Pullalacheruvu,774,155,264,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590567,Duvvali,Village,,Tripuranthakam,959,229,25,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590568,Ramasamudram,Village,,Tripuranthakam,2725,897,11,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590569,Mittapalem,Village,,Tripuranthakam,1747,502,0,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590570,Ganapavaram,Village,,Tripuranthakam,7022,1297,806,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590571,Medapi,Village,,Tripuranthakam,6589,1525,428,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590572,Annasamudram,Village,,Tripuranthakam,3799,800,3,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590573,Kankanala Palle,Village,,Tripuranthakam,7279,2035,327,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590574,Tripuranthakam,Village,,Tripuranthakam,10392,2409,514,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590575,Raju Palem,Village,,Tripuranthakam,3225,1094,0,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590576,Lella Palle,Village,,Tripuranthakam,1623,498,86,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590577,Viswanadhapuram,Village,,Tripuranthakam,2972,427,55,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590580,Dupadu,Village,,Tripuranthakam,8271,2235,235,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590581,Golla Palle,Village,,Tripuranthakam,2619,742,18,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590582,Narasingapuram,Village,,Tripuranthakam,2134,869,24,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05099-590583,Miriam Palle,Village,,Tripuranthakam,1271,470,3,Yerragondapalem,102,1,0,1,0,1,0,1,0,1,0,1,0
+11-28-549-05100-590584,China Arutla,Village,,Dornala,185,0,185,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590585,Peda Arutla,Village,,Dornala,27,0,27,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590586,Thummala Bayalu,Village,,Dornala,510,0,510,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590587,Chinthala,Village,,Dornala,693,4,686,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590588,Marripalem,Village,,Dornala,418,0,415,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590589,Peda Bommala Puram,Village,,Dornala,4293,972,595,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590590,Dornala,Village,,Dornala,11993,2207,647,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590591,Yadavalli,Village,,Dornala,3533,775,509,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590592,Pedachama,Village,,Dornala,19,0,19,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590593,Rolla Penta,Village,,Dornala,36,0,36,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590594,Pedamanthanala,Village,,Dornala,430,8,421,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590595,China Manthanala,Village,,Dornala,222,0,222,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590596,Nallaguntla,Village,,Dornala,1967,549,229,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590597,Nalla Guntla Gudem,Village,,Dornala,585,2,554,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590598,Yeguva Cherlo Palle,Village,,Dornala,2811,834,387,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590599,Chilaka Cherla Gudem,Village,,Dornala,1459,199,1029,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590600,Ayinamukkala,Village,,Dornala,6907,2022,575,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590601,China Dornala,Village,,Dornala,3865,777,334,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05100-590602,Kata Kani Palle,Village,,Dornala,4234,1184,16,Yerragondapalem,102,3,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05101-590603,Sanikavaram,Village,,Peda Araveedu,5996,2060,48,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590604,Kalanuthala,Village,,Peda Araveedu,4046,812,533,Yerragondapalem,102,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05101-590605,Sunkesula,Village,,Peda Araveedu,4322,1592,45,Yerragondapalem,102,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05101-590606,Peda Araveedu,Village,,Peda Araveedu,5547,1507,201,Yerragondapalem,102,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05101-590607,S Kotha Palle,Village,,Peda Araveedu,942,159,7,Yerragondapalem,102,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05101-590608,Pragallapadu,Village,,Peda Araveedu,654,107,20,Yerragondapalem,102,2,0,1,1,2,0,1,1,2,0,1,1
+11-28-549-05101-590609,Badveedu,Village,,Peda Araveedu,3462,669,104,Yerragondapalem,102,2,0,2,0,1,1,2,0,1,1,2,0
+11-28-549-05101-590610,Boyada Gumpula,Village,,Peda Araveedu,2597,1104,52,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590611,Thoka Palle,Village,,Peda Araveedu,2044,662,0,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590612,Chatla Mitta,Village,,Peda Araveedu,3120,805,87,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590613,Obulakkapalle,Village,,Peda Araveedu,474,0,3,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590614,Ambapuram,Village,,Peda Araveedu,412,404,0,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590615,Cumbampadu,Village,,Peda Araveedu,2049,744,23,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590616,Thangirala Palle,Village,,Peda Araveedu,2416,743,8,Yerragondapalem,102,2,0,1,1,1,1,1,1,1,1,1,1
+11-28-549-05101-590617,Gobburu,Village,,Peda Araveedu,2648,469,74,Yerragondapalem,102,2,0,1,1,2,0,1,1,2,0,1,1
+11-28-549-05101-590618,Devarajugattu,Village,,Peda Araveedu,1533,236,10,Yerragondapalem,102,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590845,Jammana Palle,Village,,Markapur,1131,363,71,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590846,Nikaram Palle,Village,,Markapur,1840,190,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590847,Peda Nagulavaram,Village,,Markapur,2161,145,134,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590848,Idupur,Village,,Markapur,4364,1354,23,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590849,Gajjala Konda,Village,,Markapur,4567,1341,16,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590850,Peda Yachavaram,Village,,Markapur,4610,1638,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590852,Vemula Kota,Village,,Markapur,5540,798,69,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590853,Kolabhimunipadu,Village,,Markapur,1540,404,6,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590854,Akkacheruvu,Village,,Markapur,262,0,248,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590855,Gottipadia,Village,,Markapur,2012,557,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590856,Thippaya Palem,Village,,Markapur,2874,518,12,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590857,Bhupathi Palle,Village,,Markapur,3944,1173,107,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590858,Bondala Padu,Village,,Markapur,796,177,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590859,Malyavanthuni Padu,Village,,Markapur,1633,224,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590860,Badekhanpeta,Village,,Markapur,183,0,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590861,Chintakunta,Village,,Markapur,4450,1141,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590862,Sivaram Puram,Village,,Markapur,139,0,1,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590865,Narasimha Puram,Village,,Markapur,165,4,8,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590866,Goguladinne,Village,,Markapur,1778,735,0,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05115-590867,Rayavaram,Village,,Markapur,6422,1522,45,Markapuram,111,2,0,2,0,2,0,2,0,2,0,2,0
+11-28-549-05116-590868,Velagalapaya,Village,,Ardhaveedu,1809,352,390,Giddalur,112,3,0,2,1,2,1,2,1,2,1,2,1
+11-28-549-05116-590869,Gannepalle,Village,,Ardhaveedu,4831,953,416,Giddalur,112,3,0,2,1,2,1,2,1,2,1,2,1
+11-28-549-05116-590870,Magutur,Village,,Ardhaveedu,2422,238,764,Giddalur,112,3,0,2,1,2,1,2,1,2,1,2,1
+11-28-549-05116-590871,Potti Basavai Palle,Village,,Ardhaveedu,317,5,7,Giddalur,112,3,0,2,1,2,1,2,1,2,1,2,1
+11-28-549-05116-590872,Kakarla,Village,,Ardhaveedu,4625,804,8,Giddalur,112,3,0,2,1,2,1,2,1,2,1,2,1
+11-28-549-05116-590873,Peda Kandukur,Village,,Ardhaveedu,2868,691,467,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05116-590874,Ayyavari Palle,Village,,Ardhaveedu,434,0,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05116-590875,Donakonda,Village,,Ardhaveedu,2028,652,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05116-590876,Ardhaveedu,Village,,Ardhaveedu,6572,1067,157,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05116-590877,Bollu Palle,Village,,Ardhaveedu,2368,706,61,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05116-590878,Papineni Palle,Village,,Ardhaveedu,4713,465,254,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05116-590880,Bogolu,Village,,Ardhaveedu,3182,369,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590882,Linga Puram,Village,,Cumbum,2166,464,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590883,Yerrabalem,Village,,Cumbum,2464,418,30,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590885,Thurimella,Village,,Cumbum,5402,324,49,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590886,China Cumbum,Village,,Cumbum,2620,639,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590887,Porumamilla Palle,Village,,Cumbum,325,0,5,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590888,Kagitalagudem,Village,,Cumbum,410,0,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590889,Hazarat Gudem,Village,,Cumbum,550,0,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590890,Kandula Puram,Village,,Cumbum,10766,2100,228,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590891,Jangamguntla,Village,,Cumbum,2322,501,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590892,Lanja Kota,Village,,Cumbum,2277,266,8,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590893,Nadim Palle,Village,,Cumbum,382,0,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590894,Auranga Bad,Village,,Cumbum,367,20,5,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05117-590895,Ravipadu,Village,,Cumbum,3478,321,71,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05118-590897,Gorugunthala Padu,Village,,Tarlupadu,366,123,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590898,Seetanagulavaram,Village,,Tarlupadu,1496,247,5,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590899,Surepalle,Village,,Tarlupadu,625,126,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590900,Kethagudipi,Village,,Tarlupadu,2795,599,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590901,Ganugapenta,Village,,Tarlupadu,1875,336,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590902,Pothalapadu,Village,,Tarlupadu,1643,588,28,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590903,Kandalla Palle,Village,,Tarlupadu,322,0,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590904,Ragasamudram,Village,,Tarlupadu,897,442,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590905,Kaluzuwwalapadu,Village,,Tarlupadu,2195,453,6,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590906,Jangamreddi Palle,Village,,Tarlupadu,452,448,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590907,Jagannadha Puram,Village,,Tarlupadu,825,497,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590908,Thummala Cheruvu,Village,,Tarlupadu,1930,208,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590910,Tarlupadu,Village,,Tarlupadu,5628,1083,68,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590911,Karumani Palle,Village,,Tarlupadu,685,137,0,Markapuram,111,3,1,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590912,Meerja Peta,Village,,Tarlupadu,1648,264,36,Markapuram,111,3,1,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590913,Golla Palle,Village,,Tarlupadu,782,269,0,Markapuram,111,3,1,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590914,Rolagam Padu,Village,,Tarlupadu,692,70,82,Markapuram,111,3,1,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590915,Pathe Puram,Village,,Tarlupadu,294,71,0,Markapuram,111,3,1,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590916,Nagendla Mudupu,Village,,Tarlupadu,2033,268,0,Markapuram,111,3,1,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590917,Chenna Reddi Palle,Village,,Tarlupadu,3018,989,0,Markapuram,111,3,1,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590918,Tadivari Palle,Village,,Tarlupadu,1858,678,18,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590919,Mangala Kunta,Village,,Tarlupadu,1160,556,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590920,Obaya Palle,Village,,Tarlupadu,519,0,12,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590921,Konda Reddi Palle,Village,,Tarlupadu,325,3,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05118-590922,Lakshmakka Palle,Village,,Tarlupadu,577,237,0,Markapuram,111,2,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590923,Ganivani Padu,Village,,Konakanamitla,866,215,1,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590924,Vagemadugu,Village,,Konakanamitla,2023,153,12,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590925,Mummayapalem,Village,,Konakanamitla,215,210,5,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590926,Basava Puram,Village,,Konakanamitla,425,47,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590927,Munagapadu,Village,,Konakanamitla,2338,564,68,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590928,Veligandla,Village,,Konakanamitla,1627,608,44,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590929,Nagaraju Gunta,Village,,Konakanamitla,1519,9,27,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590930,Chinta Gunta,Village,,Konakanamitla,1347,657,16,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590931,Boda Padu,Village,,Konakanamitla,295,295,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590932,Burada Palem,Village,,Konakanamitla,256,0,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590933,Ambapuram,Village,,Konakanamitla,884,256,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590934,Regumani Palle,Village,,Konakanamitla,336,0,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590935,Gurrala Madugu,Village,,Konakanamitla,819,458,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590936,Garladinne,Village,,Konakanamitla,2157,938,24,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590937,Marri Palem,Village,,Konakanamitla,852,3,8,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590938,Vaddi Madugu,Village,,Konakanamitla,1288,270,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590940,Vedurralla Padu,Village,,Konakanamitla,1280,361,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590941,Konakanamitla,Village,,Konakanamitla,3014,792,51,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590942,Veerabhadra Puram,Village,,Konakanamitla,48,0,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590943,Siddavaram,Village,,Konakanamitla,2992,1265,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590944,Katragunta,Village,,Konakanamitla,2944,1129,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590945,Thuvva Padu,Village,,Konakanamitla,1906,881,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590946,Vinjavarthi Padu,Village,,Konakanamitla,492,37,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590947,Salanuthala,Village,,Konakanamitla,1215,285,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590948,Chinamanagundam,Village,,Konakanamitla,1780,600,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590949,Nagampalle,Village,,Konakanamitla,1291,587,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590950,Budamkayala Padu,Village,,Konakanamitla,258,75,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590951,Gotlagattu,Village,,Konakanamitla,3696,1238,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590952,Garimana Penta,Village,,Konakanamitla,1729,590,76,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590953,Batchalakurapadu,Village,,Konakanamitla,1086,277,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590954,Chinarikatla,Village,,Konakanamitla,2893,632,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590955,Irasalagundam,Village,,Konakanamitla,1094,485,23,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05119-590956,Pedarikatla,Village,,Konakanamitla,4294,928,26,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590957,Egalapadu,Village,,Podili,1315,488,40,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590958,Kesavabhotla Palem,Village,,Podili,170,170,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590959,Pamulapadu,Village,,Podili,1250,342,14,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590960,Kunchepalle,Village,,Podili,2275,846,6,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590961,Dasalla Palle,Village,,Podili,294,106,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590962,Ramulaveedu,Village,,Podili,508,186,5,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590963,Mallavaram,Village,,Podili,1306,398,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590964,Zuvvaleru,Village,,Podili,1115,326,1,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590965,Sudanagunta,Village,,Podili,1819,198,34,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590966,Thummagunta,Village,,Podili,1193,791,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590967,Kondaya Palem,Village,,Podili,736,283,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590969,Muga Chinthala,Village,,Podili,1372,760,18,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590970,Dondleru,Village,,Podili,1192,365,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590971,Obulakka Palle,Village,,Podili,966,390,1,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590972,Kambhalapadu,Village,,Podili,4210,1363,39,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590973,Jafala Puram,Village,,Podili,132,0,131,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590974,Nandi Palem,Village,,Podili,1364,627,55,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590975,Ramayana Kandrika,Village,,Podili,645,630,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590976,Madalavari Palem,Village,,Podili,993,318,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590977,Akka Cheruvu,Village,,Podili,1205,429,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590978,Nimmavaram,Village,,Podili,803,217,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590979,Teegadurthipadu,Village,,Podili,442,166,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590980,Amudala Palle,Village,,Podili,572,186,6,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590981,Anna Varam,Village,,Podili,792,18,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590982,Chintagum Palle,Village,,Podili,859,592,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590984,Thalamalla,Village,,Podili,2144,581,36,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590985,Uppala Padu,Village,,Podili,2991,934,161,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590986,Yeluru,Village,,Podili,2669,638,9,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05120-590987,T Salluru,Village,,Podili,540,228,0,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05130-591120,Annada Puram,Village,,Hanumanthuni Padu,114,0,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591121,Ummana Palle,Village,,Hanumanthuni Padu,1243,555,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591122,Hanumantha Puram,Village,,Hanumanthuni Padu,1392,504,22,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591123,Vemula Padu,Village,,Hanumanthuni Padu,3645,1070,2,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591124,Mohammada Puram,Village,,Hanumanthuni Padu,990,322,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591125,Thimmareddi Palle,Village,,Hanumanthuni Padu,2944,1165,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591126,Raseedu Puram,Village,,Hanumanthuni Padu,771,407,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591127,Kotathippala,Village,,Hanumanthuni Padu,539,266,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591128,Kondareddi Palle,Village,,Hanumanthuni Padu,834,514,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591129,Neelakanta Puram,Village,,Hanumanthuni Padu,414,0,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591130,Nallagandla,Village,,Hanumanthuni Padu,513,220,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591131,Chinagolla Palle,Village,,Hanumanthuni Padu,27,0,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591132,Pedagola Palle,Village,,Hanumanthuni Padu,1806,409,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591133,Valicherla,Village,,Hanumanthuni Padu,1615,664,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591134,Nandanavanam,Village,,Hanumanthuni Padu,2184,675,0,Kanigiri,113,4,0,5,1,5,1,6,0,6,0,3,0
+11-28-549-05130-591135,Veerarama Puram,Village,,Hanumanthuni Padu,719,240,0,Kanigiri,113,4,0,5,1,5,1,6,0,6,0,3,0
+11-28-549-05130-591136,Ramaya Palle,Village,,Hanumanthuni Padu,647,235,0,Kanigiri,113,4,0,5,1,5,1,6,0,6,0,3,0
+11-28-549-05130-591137,Muppala Padu,Village,,Hanumanthuni Padu,1171,594,1,Kanigiri,113,4,0,5,1,5,1,6,0,6,0,3,0
+11-28-549-05130-591138,Veeragareddi Palle,Village,,Hanumanthuni Padu,154,0,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591139,Dasalla Palle,Village,,Hanumanthuni Padu,600,180,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591140,Kutagundla,Village,,Hanumanthuni Padu,1605,521,4,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591141,Doddi Chintala,Village,,Hanumanthuni Padu,2726,978,12,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591142,Hanumanthunipadu,Village,,Hanumanthuni Padu,1896,556,6,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591143,Hazee Puram,Village,,Hanumanthuni Padu,1911,576,4,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05130-591144,Masaya Peta,Village,,Hanumanthuni Padu,504,296,0,Kanigiri,113,4,0,3,0,3,0,6,0,6,0,3,0
+11-28-549-05131-591146,Jaggambotla Krishnapuram,Village,,Bestawaripeta,1402,0,23,Giddalur,112,3,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591147,Ondutla,Village,,Bestawaripeta,449,0,0,Giddalur,112,3,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591148,Pusalapadu,Village,,Bestawaripeta,5466,1134,6,Giddalur,112,3,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591149,Bestawaripeta,Village,,Bestawaripeta,7606,980,80,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591150,Papayapalle,Village,,Bestawaripeta,3387,464,41,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591151,Somavarapeta,Village,,Bestawaripeta,1098,37,43,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591152,Chinthala Palem,Village,,Bestawaripeta,976,518,55,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591153,Nekunambad,Village,,Bestawaripeta,964,348,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591154,Salakalaveedu,Village,,Bestawaripeta,2681,536,11,Giddalur,112,3,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591156,China Obeneni Palle,Village,,Bestawaripeta,988,211,0,Giddalur,112,3,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591157,Retla Palle,Village,,Bestawaripeta,553,155,0,Giddalur,112,3,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591158,Peda Obeneni Palle,Village,,Bestawaripeta,1126,280,0,Giddalur,112,3,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591160,Pitikayagulla,Village,,Bestawaripeta,6197,1145,26,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591161,Basine Palle,Village,,Bestawaripeta,4741,1197,17,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591162,Madhana Pullala Cheruvu,Village,,Bestawaripeta,3575,599,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591163,Moksha Gundum,Village,,Bestawaripeta,2127,242,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591164,Pachala Venkata Puram,Village,,Bestawaripeta,1294,156,9,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591165,Galijerugulla,Village,,Bestawaripeta,4490,938,12,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05131-591166,Kona Palle,Village,,Bestawaripeta,1942,483,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05132-591167,Akaveedu,Village,,Racherla,5744,852,168,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591169,Chinnagani Palle,Village,,Racherla,1849,256,16,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591170,Chollaveedu,Village,,Racherla,3143,269,25,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591171,Jallivani Pullala Cheruvu,Village,,Racherla,2392,454,28,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591172,Anumula Palle,Village,,Racherla,3084,274,39,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591174,Somidevi Palle,Village,,Racherla,1449,52,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591175,Palakaveedu,Village,,Racherla,3118,677,11,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591177,Racherla,Village,,Racherla,6518,1275,74,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591178,Bhupana Guntla,Village,,Racherla,106,0,0,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591179,Edavalli,Village,,Racherla,3620,1039,14,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05132-591180,Gudimetla,Village,,Racherla,4057,562,3,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591183,Ambavaram,Village,,Giddalur,5351,1074,267,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591184,Thimma Puram,Village,,Giddalur,1048,195,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591185,Tripura Puram,Village,,Giddalur,868,0,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591186,Thamballa Palle,Village,,Giddalur,624,33,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591187,Podili Konda Palle,Village,,Giddalur,2494,515,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591188,Narava,Village,,Giddalur,2503,115,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591190,Kongala Veedu,Village,,Giddalur,1669,117,523,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591191,Modam Palle,Village,,Giddalur,973,30,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591192,Chatti Reddy Palle,Village,,Giddalur,1551,335,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591193,Kristam Setti Palle,Village,,Giddalur,8253,1849,1205,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591194,Kanchi Palle,Village,,Giddalur,2280,311,77,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591196,Mundla Padu,Village,,Giddalur,7781,949,553,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591197,Kotha Kota,Village,,Giddalur,1786,212,5,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591198,Kommunuru,Village,,Giddalur,2401,430,0,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591199,Sanjeevarao Peta,Village,,Giddalur,4732,1055,297,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591200,Gadikota,Village,,Giddalur,2397,382,194,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05133-591201,Uyyala Wada,Village,,Giddalur,4272,988,113,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05134-591203,Daddawada,Village,,Komarolu,3604,225,6,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591204,Nagireddipalle,Village,,Komarolu,743,238,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591205,Taticherla,Village,,Komarolu,2121,268,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591206,Nallaguntla,Village,,Komarolu,2273,763,11,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591207,Rajupalem,Village,,Komarolu,3404,239,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591209,Vennam Palle,Village,,Komarolu,186,3,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591210,Lingareddi Palle,Village,,Komarolu,56,0,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591211,Kristam Palle,Village,,Komarolu,449,91,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591212,Edamakallu,Village,,Komarolu,2837,629,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591213,Pullareddi Palle,Village,,Komarolu,856,204,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591214,Chinthala Palle,Village,,Komarolu,2918,481,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591215,Komarolu,Village,,Komarolu,10746,1307,57,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591216,Badineni Palle,Village,,Komarolu,627,158,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591217,Ramavari Palle,Village,,Komarolu,147,0,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591218,Suravari Palle,Village,,Komarolu,989,369,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591219,Mottu Palle,Village,,Komarolu,415,0,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591220,Bedusu Palle,Village,,Komarolu,257,83,0,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591221,Brahmana Palle,Village,,Komarolu,621,222,7,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591222,Reddicherla,Village,,Komarolu,5141,1061,62,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05134-591223,Allinagaram,Village,,Komarolu,2127,391,11,Giddalur,112,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05135-591224,Panduva Nagula Varam,Village,,Veligandla,5076,1918,2,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591225,Jangam Narasaya Palle,Village,,Veligandla,450,100,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591227,Pulikuntla Ralla Palle,Village,,Veligandla,2574,1088,16,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591228,Ganesuni Palle,Village,,Veligandla,771,86,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591229,Panduva,Village,,Veligandla,1040,701,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591231,Ganna Varam,Village,,Veligandla,1832,471,16,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591233,Kankanam Padu,Village,,Veligandla,2275,817,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591234,Kankanam Padu Agraharam,Village,,Veligandla,1087,223,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591235,Ballavaram,Village,,Veligandla,354,196,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591236,Perugupalle,Village,,Veligandla,267,0,19,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591237,Hussain Puram,Village,,Veligandla,2543,616,33,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591240,Mogallur,Village,,Veligandla,2623,581,11,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591241,Veligandla,Village,,Veligandla,3651,1207,11,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591242,Ramagopalapuram,Village,,Veligandla,1514,374,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591243,Ramalinga Puram,Village,,Veligandla,988,178,7,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591244,Immadi Cheruvu,Village,,Veligandla,2766,764,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591245,Vedulla Cheruvu,Village,,Veligandla,1492,476,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591246,Kotala Palle,Village,,Veligandla,1436,378,166,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591247,Chodavaram,Village,,Veligandla,776,129,6,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591248,Marapagunta,Village,,Veligandla,1120,435,0,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05135-591249,Nagireddy Palle,Village,,Veligandla,1316,325,5,Kanigiri,113,4,0,5,0,5,0,5,0,5,0,5,0
+11-28-549-05136-591250,Ganuga Penta,Village,,Kanigiri,488,82,54,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591251,Baduguleru,Village,,Kanigiri,1910,803,0,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591252,Challagirigala,Village,,Kanigiri,3163,1056,0,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591253,Dirisavancha,Village,,Kanigiri,1105,367,8,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591254,Yadavalli,Village,,Kanigiri,2263,387,25,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591256,Kanchipuram,Village,,Kanigiri,7,0,0,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591257,Punugodu,Village,,Kanigiri,2133,454,262,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591258,Thummagunta,Village,,Kanigiri,1936,601,0,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591259,Chakirala,Village,,Kanigiri,4399,1357,4,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591260,Sankavaram,Village,,Kanigiri,7335,2049,36,Kanigiri,113,6,0,5,0,5,0,3,1,3,1,5,0
+11-28-549-05136-591262,Bommireddi Palle,Village,,Kanigiri,2416,432,33,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591263,Gudipadu,Village,,Kanigiri,1788,324,43,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591264,Tallur,Village,,Kanigiri,2376,499,15,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591265,Hazis Puram,Village,,Kanigiri,2901,856,198,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591266,Kodigudla Padu West,Village,,Kanigiri,961,283,18,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591267,China Irlapadu,Village,,Kanigiri,890,372,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591268,Peramgudi Palle,Village,,Kanigiri,884,378,11,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591269,Polavaram,Village,,Kanigiri,540,168,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591270,Nimma Maheswarapuram,Village,,Kanigiri,336,199,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591271,Kalagatla,Village,,Kanigiri,430,181,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591272,Gosulaveedu,Village,,Kanigiri,1004,325,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591274,Rachagundlapadu,Village,,Kanigiri,168,25,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591276,Chinaalavala Padu,Village,,Kanigiri,2468,507,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591277,Takkellapadu,Village,,Kanigiri,1226,325,17,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591279,Jammalamadaka,Village,,Kanigiri,957,251,5,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591281,Vangapadu,Village,,Kanigiri,1467,271,103,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591282,Krishna Puram,Village,,Kanigiri,490,110,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591283,Guravajipeta,Village,,Kanigiri,2952,761,118,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591284,Chirla Dinne,Village,,Kanigiri,2450,726,25,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591285,Vijaya Gopala Puram,Village,,Kanigiri,468,65,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591286,Balavenkata Puram,Village,,Kanigiri,357,159,4,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591287,Balli Palle,Village,,Kanigiri,2396,871,169,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05136-591288,Viswanadha Puram,Village,,Kanigiri,382,130,118,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591416,Talakondapadu,Village,,Pedacherlo Palle,2147,570,5,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591417,Muddapadu,Village,,Pedacherlo Palle,1353,502,4,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591418,Battupalle,Village,,Pedacherlo Palle,805,309,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591419,Chowta Gogula Palle,Village,,Pedacherlo Palle,563,25,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591420,Peda Alavala Padu,Village,,Pedacherlo Palle,6385,1607,77,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591421,Neredu Palle,Village,,Pedacherlo Palle,2498,301,150,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591422,Pothavaram,Village,,Pedacherlo Palle,901,178,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591423,Marella,Village,,Pedacherlo Palle,1557,233,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591424,Rama Govinda Puram,Village,,Pedacherlo Palle,21,7,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591425,Pedacherlo Palle,Village,,Pedacherlo Palle,4299,971,32,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591426,Murugammi,Village,,Pedacherlo Palle,1884,299,61,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591427,Chinavari Madugu,Village,,Pedacherlo Palle,697,251,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591429,Pedavari Madugu,Village,,Pedacherlo Palle,595,213,7,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591431,Vepagum Palle,Village,,Pedacherlo Palle,746,64,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591432,Chinthagum Palle,Village,,Pedacherlo Palle,1815,406,94,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591433,Guntu Palle,Village,,Pedacherlo Palle,3626,998,31,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591434,Sankara Puram,Village,,Pedacherlo Palle,182,0,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591436,Peda Irla Padu,Village,,Pedacherlo Palle,6296,1405,172,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05144-591437,Lakshmakka Palle,Village,,Pedacherlo Palle,615,96,0,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05145-591438,Devaki Marri,Village,,Chandra Sekhara Puram,63,0,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591439,Thungodu,Village,,Chandra Sekhara Puram,139,0,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591440,Talaneelamala,Village,,Chandra Sekhara Puram,40,0,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591441,Venkataya Cheruvu,Village,,Chandra Sekhara Puram,1133,230,45,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591442,Boyamadugula,Village,,Chandra Sekhara Puram,1011,267,55,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591444,Pedagogulapalle,Village,,Chandra Sekhara Puram,3053,811,11,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591445,Mundlapadu,Village,,Chandra Sekhara Puram,907,202,12,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591446,Chintala Palem,Village,,Chandra Sekhara Puram,684,145,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591447,Arivemula,Village,,Chandra Sekhara Puram,1071,360,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591448,Yekunam Puram,Village,,Chandra Sekhara Puram,1619,289,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591449,Thummagunta,Village,,Chandra Sekhara Puram,118,0,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591450,Darsigunta Peta,Village,,Chandra Sekhara Puram,3300,673,35,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591451,Bontha Vari Palle,Village,,Chandra Sekhara Puram,195,0,4,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591452,Medanulu Vengana Palle,Village,,Chandra Sekhara Puram,476,53,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591453,Bodavula Dinne,Village,,Chandra Sekhara Puram,326,0,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591454,Kondabaina Palle,Village,,Chandra Sekhara Puram,822,345,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591455,Ranganayuni Palle,Village,,Chandra Sekhara Puram,489,0,62,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591456,Darsi Thimmakka Palle,Village,,Chandra Sekhara Puram,305,0,54,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591457,Chandra Sekhara Puram,Village,,Chandra Sekhara Puram,7544,597,370,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591458,Musunoor,Village,,Chandra Sekhara Puram,2691,576,30,Kanigiri,113,6,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591459,Komatigunta,Village,,Chandra Sekhara Puram,697,125,0,Kanigiri,113,6,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591460,Chinthapudi,Village,,Chandra Sekhara Puram,447,136,0,Kanigiri,113,6,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591461,Nagulavaram,Village,,Chandra Sekhara Puram,380,0,18,Kanigiri,113,6,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591462,Kovilam Padu,Village,,Chandra Sekhara Puram,2738,476,76,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591463,Anikalla Palle,Village,,Chandra Sekhara Puram,809,134,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591464,Nallamadugula,Village,,Chandra Sekhara Puram,1919,566,147,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591465,Uppalapadu,Village,,Chandra Sekhara Puram,1130,181,172,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591466,Guntachennam Palle,Village,,Chandra Sekhara Puram,1258,225,71,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591467,Regula Chilaka,Village,,Chandra Sekhara Puram,1652,208,69,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591468,Chennapanayuni Palle,Village,,Chandra Sekhara Puram,1264,251,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591469,Vatla Bayulu,Village,,Chandra Sekhara Puram,1853,325,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591471,Kotha Palle,Village,,Chandra Sekhara Puram,1034,1,0,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591472,Ambavaram,Village,,Chandra Sekhara Puram,877,9,2,Kanigiri,113,5,0,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591473,Pedaraju Palem,Village,,Chandra Sekhara Puram,2052,377,4,Kanigiri,113,6,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591474,Nalajanam Padu,Village,,Chandra Sekhara Puram,180,121,12,Kanigiri,113,6,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05145-591475,Kambham Padu,Village,,Chandra Sekhara Puram,677,67,8,Kanigiri,113,6,1,6,0,6,0,5,0,5,0,6,0
+11-28-549-05146-591476,Kattakinda Palli,Village,,Pamur,2204,607,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591477,Chilamkur,Village,,Pamur,1386,338,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591478,Dadireddi Pallle,Village,,Pamur,1552,623,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591479,Gummalampadu,Village,,Pamur,473,223,16,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591480,Vaggampalle,Village,,Pamur,2794,335,201,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,5,1
+11-28-549-05146-591481,Raviguntapalle,Village,,Pamur,2539,441,199,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591482,Nasikatrayambakam,Village,,Pamur,327,119,30,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,5,1
+11-28-549-05146-591483,Inimerla,Village,,Pamur,3530,1403,53,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,5,1
+11-28-549-05146-591484,Chilakapadu,Village,,Pamur,51,0,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591485,Motravulapadu,Village,,Pamur,593,301,27,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591486,Chinthalapalem,Village,,Pamur,1381,370,10,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591487,Anumalakonda,Village,,Pamur,7,0,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591488,Bukkapuram,Village,,Pamur,1211,310,43,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591489,Dubagunta,Village,,Pamur,2303,427,36,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591490,East Kodigudlapadu,Village,,Pamur,1778,389,20,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591491,Tiragandla Dinne,Village,,Pamur,1552,284,18,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591492,Puttamnaidu Palle,Village,,Pamur,577,81,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591493,Mopadu,Village,,Pamur,3962,967,234,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591494,Balijapalem,Village,,Pamur,528,80,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,5,1
+11-28-549-05146-591495,Ayyavaripalle,Village,,Pamur,1952,637,42,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,5,1
+11-28-549-05146-591496,Ayyannakota,Village,,Pamur,621,191,248,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,5,1
+11-28-549-05146-591497,Malakondapuram,Village,,Pamur,9,0,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,5,1
+11-28-549-05146-591498,Bodavada,Village,,Pamur,1269,175,34,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591499,Siddavaram,Village,,Pamur,459,101,5,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591500,Botla Gudur,Village,,Pamur,5616,1341,124,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591501,Karrollapadu,Village,,Pamur,372,46,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591502,Kambaladinne,Village,,Pamur,2597,649,0,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05146-591503,Renimadugu,Village,,Pamur,1374,267,81,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0
+11-28-549-05117-590896,Cumbum,Town,,Cumbum,15169,849,232,Giddalur,112,3,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05120-590988,Podili,Town,,Podili,31145,4191,1470,Markapuram,111,4,0,3,0,3,0,3,0,3,0,3,0
+11-28-549-05133-591202,Giddaluru,Town,,Giddalur,35150,3582,981,Giddalur,112,5,0,4,0,4,0,4,0,4,0,4,0
+11-28-549-05136-591289,Kanigiri,Town,,Kanigiri,37420,3561,1431,Kanigiri,113,6,0,5,0,5,0,6,0,6,0,5,0
+11-28-549-05146-591504,Pamur,Town,,Pamur,20000,1073,571,Kanigiri,113,6,0,6,0,6,0,6,0,6,0,6,0

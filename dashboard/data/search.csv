@@ -1,0 +1,29 @@
+district,plans_found,mandal_combinations,split_sets,min_extra_splits,big_mandals,slug
+Alluri Sitharama Raju,5,1,1,2,none,alluri_sitharama_raju
+Anakapalli,14,5,4,4,none,anakapalli
+Ananthapuramu,48,16,12,5,Anantapur,ananthapuramu
+Annamayya,12,6,5,2,Madanapalle,annamayya
+Bapatla,498,52,33,1,none,bapatla
+Chittoor,22,1,2,5,Chittoor,chittoor
+Dr. B.R. Ambedkar Konaseema,348,43,29,4,none,dr_b_r_ambedkar_konaseema
+East Godavari,157,15,8,4,Rajahmundry,east_godavari
+Eluru,58,8,11,5,Eluru,eluru
+Guntur,390,31,22,2,"Guntur, Tenali",guntur
+Kakinada,215,16,13,4,Kakinada,kakinada
+Krishna,331,56,13,1,Machilipatnam,krishna
+Kurnool,256,28,21,4,"Adoni, Kurnool",kurnool
+Markapuram,72,20,16,3,none,markapuram
+NTR,1186,13,15,2,Vijayawada,ntr
+Nandyal,9,5,4,3,Nandyal,nandyal
+Palnadu,880,37,18,4,Narasaraopet,palnadu
+Parvathipuram Manyam,548,58,85,2,none,parvathipuram_manyam
+Polavaram,5,2,2,0,none,polavaram
+Prakasam,1,1,1,3,Ongole,prakasam
+Sri Potti Sriramulu Nellore,140,21,9,6,Nellore,sri_potti_sriramulu_nellore
+Sri Sathya Sai,81,25,11,5,none,sri_sathya_sai
+Srikakulam,2611,269,68,3,none,srikakulam
+Tirupati,9,3,3,4,Tirupati,tirupati
+Visakhapatnam,3000,2,1,1,"Gajuwaka, Visakhapatnam",visakhapatnam
+Vizianagaram,469,32,18,8,Vizianagaram,vizianagaram
+West Godavari,93,22,16,4,Bhimavaram,west_godavari
+Y.S.R. Kadapa,1,1,1,5,"Kadapa, Proddatur",y_s_r_kadapa
