@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AP Delimitation 2026 · Parliament (PC)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/common.css">
+<script src="config.js"></script>
+<script src="assets/common.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+</head>
+<body>
+<main class="wrap">
+<div class="page-h"><h1 id="ttl">Parliament (PC)</h1><p id="sub">38 PCs of 7 ACs each, built on every AC plan. A PC may cross a district line; ±10% of the state PC average; SC/ST PCs are those with the highest SC/ST share. Click a PC to see its ACs, results, bias and caste make-up.</p></div>
+<div class="bar">
+<label class="fld"><span>Plan</span><select id="plan"></select></label>
+<div class="fld"><span>Colour</span><div class="seg" id="col"></div></div>
+<div class="fld"><span>Model B biased at</span><div class="seg" id="cut"><button data-v="1.5">1.5</button><button data-v="1">1.0</button></div></div>
+</div>
+<div id="cmp"></div>
+<div class="grid2">
+<div><svg class="map" id="map" role="img" aria-label="Map of seats"></svg><div class="legend" id="leg"></div></div>
+<div class="card" id="det"><p class="note">Click a seat.</p></div>
+</div>
+<section class="sec"><h2 id="th">Seats</h2><p class="note">Click a column to sort. <button class="btn" id="dl" style="min-height:32px">Download CSV</button></p><div class="tbl"><table id="tbl"></table></div></section>
+</main>
+<script src="assets/pcs.js"></script>
+</body>
+</html>

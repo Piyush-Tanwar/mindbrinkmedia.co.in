@@ -1,0 +1,1 @@
+window.APCFG={open:false};

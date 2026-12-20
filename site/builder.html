@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP Delimitation 2026 · AC builder & checker</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="assets/common.css">
+<script src="config.js"></script>
+<script src="assets/common.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--panel:#eef1f4;--ink:#101418;--mute:#59626b;--line:#d6dce1;--y:#1f5fa8;--a:#c98a00;--n:#4a5560;--ok:#1f9d55;--bad:#c0392b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+button,select,input{font:inherit}
+button{cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:20px 0 6px}
+header h1{font-size:clamp(26px,4vw,40px)}
+header p{color:var(--mute);margin:6px 0 0;max-width:80ch}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);position:sticky;top:52px;background:var(--bg);z-index:5}
+.bar select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:16px}
+.bar .sp{flex:1}
+.b{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:600;font-size:15px}
+.b.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#load{color:var(--mute)}
+</style>
+<header class="wrap">
+<h1>AC builder &amp; checker</h1>
+<p>Pick one of the 28 districts, open a present (2008) constituency, then tick whole mandals or single villages into a new seat. Each seat is checked against the delimitation rules (±10%, one district, one connected piece, nothing cut off), likely SC/ST reservation, Model A, Model B and caste make-up. Your work is kept in this browser only.</p>
+</header>
+<div class="wrap bar">
+<label for="dist" style="font-weight:600">District</label>
+<select id="dist" aria-label="District"></select>
+<span class="sp"></span>
+<button class="b" id="exp">Download as Excel</button>
+<button class="b" id="cpy">Copy as list</button>
+<button class="b" id="clr">Clear district</button>
+<span id="load">Loading villages…</span>
+</div>
+
+<style>
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.05fr);gap:16px;padding:16px 0}
+@media(max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}}
+.col h2{font-size:18px;margin-bottom:8px}
+.box{background:var(--panel);border-radius:10px;padding:10px;max-height:62vh;overflow:auto}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:18px;padding:6px 11px;font-size:14px;min-height:36px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip small{opacity:.7}
+.ml{list-style:none;margin:10px 0 0;padding:0}
+.ml li{display:flex;align-items:center;gap:8px;padding:7px 6px;border-bottom:1px solid var(--line);font-size:14px}
+.ml li button.nm{flex:1;text-align:left;background:none;border:0;color:var(--ink);font-weight:600;padding:4px 0;min-height:36px}
+.ml li.on{background:#e2e9f3}
+.tagu{font-size:12px;padding:1px 7px;border-radius:10px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.vl{list-style:none;margin:6px 0 0;padding:0}
+.vl li{display:flex;gap:8px;align-items:center;padding:5px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.vl input{width:20px;height:20px}
+.vl label{flex:1;display:flex;gap:8px;align-items:center;min-height:32px}
+.vl .pop{color:var(--mute);font-variant-numeric:tabular-nums}
+.vl .other{font-size:12px;color:var(--a);white-space:nowrap}
+.vl .sh{width:52px;text-align:right;font-variant-numeric:tabular-nums}.vl .km{width:44px;text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}.vl .Yc{color:var(--y);font-weight:600}.vl .Ac{color:var(--a);font-weight:600}
+.vl .nob{width:104px;text-align:center;font-size:12px;color:var(--mute)}
+.vl .vhd{font-size:12px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--line)}
+.vh{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.note{color:var(--mute);font-size:13px}
+</style>
+<main class="wrap grid">
+<section class="col">
+<h2>1. Present constituency</h2>
+<div class="box"><div class="chips" id="acs"></div><ul class="ml" id="mands"></ul></div>
+<p class="note">Bold number = people in that mandal not yet placed in a new seat. Vote shares are shown for whole seats and mandals only: not every village has a polling booth of its own.</p>
+</section>
+<section class="col">
+<h2 id="vt">2. Villages</h2>
+<div class="box"><div class="vh" id="vh"></div><ul class="vl" id="vill"><li class="note">Choose a mandal.</li></ul></div>
+</section>
+
+<style>
+.cur{border:2px solid var(--ink);border-radius:10px;padding:12px}
+.cur .top{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.cur input[type=text]{flex:1;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:16px;min-width:140px}
+.cur input[type=number]{width:84px;min-height:44px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:16px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0}
+.stats div{background:var(--panel);border-radius:8px;padding:6px 8px}
+.stats b{display:block;font:700 20px "Inter Tight",sans-serif}
+.stats small{color:var(--mute);font-size:12px}
+.comp{font-size:13px;color:var(--mute);margin:4px 0 8px}
+.chk{list-style:none;margin:0;padding:0;font-size:14px}
+.chk li{display:flex;gap:8px;padding:3px 0}
+.chk .i{width:18px;flex:none;font-weight:700}
+.g{color:var(--ok)}.r{color:var(--bad)}.w{color:var(--a)}
+.lean{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:12px;color:#fff;background:var(--c)}
+</style>
+<section class="col">
+<h2>3. New seat</h2>
+<div class="cur">
+<div class="top"><label for="acno" class="note">AC No.</label><input id="acno" type="number" min="1"><input id="acname" type="text" placeholder="Seat name" aria-label="Seat name"></div>
+<div class="stats" id="cstats"></div>
+<div class="comp" id="ccomp"></div>
+<ul class="chk" id="cchk"></ul>
+<div class="top" style="margin-top:10px"><button class="b main" id="save">Save seat</button><button class="b" id="newb">Start a new seat</button><button class="b" id="del">Delete seat</button></div>
+</div>
+</section>
+</main>
+
+<style>
+.lower{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;padding:0 0 40px}
+@media(max-width:1000px){.lower{grid-template-columns:minmax(0,1fr)}}
+svg#map{width:100%;height:auto;background:var(--panel);border-radius:10px;display:block}
+svg#map path[data-i]{cursor:pointer}
+svg#map text{font-family:Inter,sans-serif;paint-order:stroke;stroke:#fff;stroke-linejoin:round;pointer-events:none}
+svg#map .ml1{font-weight:600;fill:#222;stroke-width:2.5px}svg#map .ml2{fill:#444;stroke-width:2.5px}svg#map .acl{font-weight:800;fill:#000;stroke-width:4px}
+.dsum{background:var(--panel);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.dsum h3{font-size:20px;margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;background:var(--panel);padding:5px 6px;white-space:nowrap}
+td{padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.sel td{background:#e2e9f3}
+tbody tr{cursor:pointer}
+.scroll{overflow-x:auto}
+</style>
+<section class="wrap lower">
+<div>
+<h2 style="font-size:20px;margin-bottom:8px">Map of the district</h2>
+<svg id="map" role="img" aria-label="Villages of the district coloured by new seat"></svg>
+<p class="note">Thick black lines = saved new seats (with their number); red dashed line = the seat you are building (dark blue). Dashed grey lines = mandals, labelled with population. Grey = not placed yet. Tap the map to open a mandal.</p>
+</div>
+<div>
+<div class="dsum" id="dsum"></div>
+<div class="scroll"><table id="saved"></table></div>
+</div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Math.round(n).toLocaleString('en-IN');
+let D=null,V=null,VC=null,MM=null,ACS=null,ST={acs:{}},cur=null,dist=0,selAC=null,selMand=null;
+// ---- storage
+const KEY='ap-ac-builder-28d';
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.acs){Object.values(s.acs).forEach(a=>{a.v=(a.v||[]).filter(i=>Number.isInteger(i)&&i>=0&&i<V.length);if(!a.v.length)delete s.acs[a.no]});ST=s}}catch(e){}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
+// ---- data
+if(AP.guard()){AP.nav('builder.html');Promise.all([AP.get('data/builder.json'),AP.get('data/vcaste.json'),AP.get('data/meta.json'),AP.get('data/acs.json')]).then(([d,vc,m,a])=>{D=d;V=d.v;VC=vc;MM=m;ACS=a;try{init()}catch(e){$('load').textContent='Something went wrong while opening: '+e.message}}).catch(e=>$('load').textContent='Could not load village data: '+e.message);}
+const owner=new Map(); // village idx -> AC no
+function rebuildOwner(){owner.clear();Object.values(ST.acs).forEach(a=>a.v.forEach(i=>owner.set(i,a.no)))}
+function init(){
+  load();
+  $('dist').innerHTML=D.D.map((d,i)=>`<option value="${i}">${esc(d)} (${D.bench[d].seats} seats)</option>`).join('');
+  try{dist=+(localStorage.getItem(KEY+'-d')||0)}catch(e){}if(!(dist>=0&&dist<D.D.length))dist=0;
+  $('dist').value=dist;rebuildOwner();$('load').textContent='';newSeat();drawDistrict();
+}
+$('dist').onchange=()=>{dist=+$('dist').value;try{localStorage.setItem(KEY+'-d',dist)}catch(e){}selAC=null;selMand=null;if(!cur.v.size)newSeat();drawDistrict()};
+// ---- seat in progress
+function nextNo(){const used=Object.keys(ST.acs).map(Number);return (used.length?Math.max(...used):0)+1}
+function newSeat(){cur={no:nextNo(),name:'',v:new Set(),edit:false};$('acno').value=cur.no;$('acname').value='';renderCur();renderVill();renderMands()}
+$('newb').onclick=()=>{newSeat();drawDistrict()};
+$('acname').oninput=()=>cur.name=$('acname').value;
+$('acno').oninput=()=>cur.no=parseInt($('acno').value)||cur.no;
+$('save').onclick=()=>{
+  if(!cur.v.size){alertBox('Tick some villages first.');return}
+  const no=parseInt($('acno').value);if(!(no>0)){alertBox('Give the seat a number.');return}
+  if(ST.acs[no]&&!(cur.edit&&cur.orig===no)){if(!confirmBox(`Seat ${no} exists. Saving will replace it.`))return}
+  if(cur.edit&&cur.orig!==no)delete ST.acs[cur.orig];
+  // remove these villages from other seats
+  Object.values(ST.acs).forEach(a=>{if(a.no!==no)a.v=a.v.filter(i=>!cur.v.has(i))});
+  Object.keys(ST.acs).forEach(k=>{if(!ST.acs[k].v.length)delete ST.acs[k]});
+  ST.acs[no]={no,name:$('acname').value.trim(),v:[...cur.v]};store();rebuildOwner();newSeat();drawDistrict()};
+$('del').onclick=()=>{if(cur.edit&&ST.acs[cur.orig]){delete ST.acs[cur.orig];store();rebuildOwner()}newSeat();drawDistrict()};
+$('clr').onclick=()=>{const n=Object.values(ST.acs).filter(a=>seatDist(a.v)===dist).length;if(!n)return;
+  if(!confirmBox(`Delete all ${n} seats of ${D.D[dist]}?`))return;Object.values(ST.acs).forEach(a=>{if(seatDist(a.v)===dist)delete ST.acs[a.no]});store();rebuildOwner();newSeat();drawDistrict()};
+function alertBox(t){$('cchk').insertAdjacentHTML('afterbegin',`<li class="r"><span class="i">!</span>${esc(t)}</li>`)}
+let pendingConfirm=null;function confirmBox(t){if(pendingConfirm===t){pendingConfirm=null;return true}pendingConfirm=t;alertBox(t+' Press again to confirm.');return false}
+function editSeat(no){const a=ST.acs[no];cur={no,name:a.name,v:new Set(a.v),edit:true,orig:no};$('acno').value=no;$('acname').value=a.name;
+  const d=seatDist(a.v);if(d!==dist){dist=d;$('dist').value=d}renderCur();drawDistrict()}
+// ---- lists
+let DIX=null,DIXd=-1;function districtIdx(){if(DIXd!==dist){DIX=V.map((v,i)=>i).filter(i=>V[i][1]===dist);DIXd=dist}return DIX}
+function drawDistrict(){renderACs();renderMands();renderVill();drawMap();renderSaved()}
+function renderACs(){
+  const m=new Map();districtIdx().forEach(i=>{const a=V[i][4];m.set(a,(m.get(a)||0)+V[i][5])});
+  const list=[...m.entries()].sort((x,y)=>x[0]-y[0]);if(selAC==null||!m.has(selAC))selAC=list[0]?.[0];
+  $('acs').innerHTML=list.map(([a,p])=>`<button class="chip" data-a="${a}" aria-pressed="${a===selAC}">${a>0?a+' '+esc(D.ac8[a]||''):'No AC'} <small>${fmt(p/1000)}k</small></button>`).join('');
+}
+$('acs').onclick=e=>{const b=e.target.closest('button');if(!b)return;selAC=+b.dataset.a;selMand=null;renderACs();renderMands();renderVill()};
+function mandsOf(a){const m=new Map();districtIdx().forEach(i=>{if(V[i][4]!==a)return;const k=V[i][2];if(!m.has(k))m.set(k,[]);m.get(k).push(i)});return m}
+function renderMands(){
+  if(!V)return;const m=mandsOf(selAC);
+  $('mands').innerHTML=[...m.entries()].map(([k,ix])=>{const tot=ix.reduce((s,i)=>s+V[i][5],0),free=ix.filter(i=>!owner.has(i)&&!cur.v.has(i)).reduce((s,i)=>s+V[i][5],0);
+    const inCur=ix.filter(i=>cur.v.has(i)).length,full=inCur===ix.length;
+    return `<li class="${k===selMand?'on':''}"><button class="nm" data-m="${esc(k)}">${esc(k)}</button><span class="tagu">${inCur?(full?'all in seat':inCur+' in seat'):'<b>'+fmt(free)+'</b> / '+fmt(tot)}</span>
+      <button class="b" style="min-height:36px;padding:0 10px" data-w="${esc(k)}">${full?'Remove':'Add whole'}</button></li>`}).join('')||'<li class="note">Choose a constituency.</li>';
+}
+$('mands').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.m!=null){selMand=b.dataset.m;renderMands();renderVill();return}
+  const ix=mandsOf(selAC).get(b.dataset.w);const full=ix.every(i=>cur.v.has(i));
+  ix.forEach(i=>full?cur.v.delete(i):cur.v.add(i));selMand=b.dataset.w;renderMands();renderVill();renderCur();drawMap()};
+function renderVill(){
+  if(!V)return;
+  if(!selMand){$('vt').textContent='2. Villages';$('vh').innerHTML='';$('vill').innerHTML='<li class="note">Choose a mandal.</li>';return}
+  const ix=(mandsOf(selAC).get(selMand)||[]);$('vt').textContent='2. Villages of '+selMand;
+  $('vh').innerHTML=`<button class="b" id="va">Tick all</button><button class="b" id="vn">Untick all</button><button class="b" id="vf">Tick only unplaced</button><span class="note">${ix.length} villages / towns</span>`;
+  const ref=cur.v.size?[...cur.v]:ix;const rx=avg(ref.map(i=>V[i][8])),ry=avg(ref.map(i=>V[i][9]));
+  const dk=i=>Math.hypot((V[i][8]-rx)*107.3,(V[i][9]-ry)*110.6);
+  const sh=i=>V[i][25]||[null,null];
+  $('vill').innerHTML=`<li class="vhd"><span style="flex:1">Village / town (nearest to ${cur.v.size?'this seat':'the mandal centre'} first)</span><span>People</span><span class="km">km</span></li>`+
+   ix.slice().sort((a,b)=>dk(a)-dk(b)).map(i=>{const o=owner.get(i);const other=o&&!(cur.edit&&o===cur.orig);const[y,a]=sh(i);
+    return `<li><label><input type="checkbox" data-i="${i}" ${cur.v.has(i)?'checked':''}> <span>${esc(V[i][3])}${other?` <span class="other">seat ${o}</span>`:''}</span></label><span class="pop">${fmt(V[i][5])}</span><span class="km">${dk(i).toFixed(1)}</span></li>`}).join('');
+  $('va').onclick=()=>{ix.forEach(i=>cur.v.add(i));after()};$('vn').onclick=()=>{ix.forEach(i=>cur.v.delete(i));after()};$('vf').onclick=()=>{ix.forEach(i=>{if(!owner.has(i)||(cur.edit&&owner.get(i)===cur.orig))cur.v.add(i)});after()};
+}
+function after(){renderVill();renderMands();renderCur();drawMap()}
+$('vill').onchange=e=>{const c=e.target.closest('input');if(!c)return;const i=+c.dataset.i;c.checked?cur.v.add(i):cur.v.delete(i);renderMands();renderCur();drawMap()};
+// ---- analysis of one seat
+const Phi=z=>{const t=1/(1+.2316419*Math.abs(z)),d=.3989423*Math.exp(-z*z/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p};
+function seatDist(ix){return seatNewDist(ix)}
+function seatNewDist(ix){const m={};ix.forEach(i=>m[V[i][1]]=(m[V[i][1]]||0)+V[i][5]);return +Object.entries(m).sort((a,b)=>b[1]-a[1])[0]?.[0]}
+function analyse(ixs){return AP.checkSeat(ixs,D,{mandTotals:AP.mandTotals(D)})}
+const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+const leanTag=l=>`<span class="lean" style="--c:${l==='Neutral'?'var(--n)':/YSRCP/.test(l)?'var(--y)':'var(--a)'}">${l}</span>`;
+function seatCaste(ix){const t=new Float64Array(MM.castes.length);let P=0;ix.forEach(i=>{const row=VC.rows[VC.v[i]],p=V[i][5];P+=p;for(let g=0;g<t.length;g++)t[g]+=p*row[g]/1000});
+  const top=[...t].map((x,g)=>[g,100*x/(P||1)]).sort((a,b)=>b[1]-a[1]).slice(0,8),cat={};['BC','SC','ST','OC','NA'].forEach(c=>cat[c]=[...t].reduce((s,x,g)=>s+(MM.castecat[g]===c?100*x/(P||1):0),0));return {top,cat}}
+function renderCur(){
+  const r=analyse(cur.v);
+  if(!r){$('cstats').innerHTML='';$('ccomp').textContent='No villages ticked yet.';$('cchk').innerHTML='';return}
+  $('cstats').innerHTML=[[fmt(r.pop),'people'],[(r.dev>0?'+':'')+r.dev.toFixed(1)+'%','from average'],[r.n,'villages / towns']].map(([b,s])=>`<div><b>${b}</b><small>${s}</small></div>`).join('');
+  $('ccomp').textContent='Mandals: '+r.mands.join(', ');
+  const c=seatCaste([...cur.v]);
+  $('cchk').innerHTML=AP.checkList(r,D).map(([k,i,t])=>`<li><span class="i ${k}">${i}</span><span>${esc(t)}</span></li>`).join('')+AP.modelLines(r.r)+
+   `<li><span class="i">♦</span><span>Largest castes: ${c.top.slice(0,5).map(([g,p])=>esc(MM.castes[g])+' '+p.toFixed(1)+'%').join(', ')} · BC ${c.cat.BC.toFixed(0)}% SC ${c.cat.SC.toFixed(0)}% ST ${c.cat.ST.toFixed(0)}% OC ${c.cat.OC.toFixed(0)}%</span></li>`;
+}
+// ---- map
+const PAL=['#8fb8e8','#f7c38b','#a8d8a0','#f2a6a6','#c7b3e3','#d9b99b','#f3bde0','#9fe0e6','#e3e39a','#b7bde8','#c9dd9b','#e8cf9e','#e0a9a6','#d7a9cf'];
+let TOPO=null,TOPOd=-1,FEAT=null,PROJ=null,PATHS=null;
+async function loadTopo(){if(TOPOd===dist&&TOPO)return;const d=dist;const slug=D.D[d].toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');const t=await AP.get('geo/d/'+slug+'.json');if(d!==dist)return;
+  TOPO=t;TOPOd=d;const obj=Object.values(t.objects)[0];FEAT=topojson.feature(t,obj).features;
+  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;FEAT.forEach(f=>walk(f.geometry,([x,y])=>{x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}));
+  const k=Math.cos((y0+y1)/2*Math.PI/180),W=800,sc=W/((x1-x0)*k);PROJ={x0,y1,k,sc,W,H:(y1-y0)*sc};PATHS=FEAT.map(f=>pathOf(f.geometry));}
+function walk(g,fn){const c=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:g.type==='MultiLineString'?[g.coordinates]:[];c.forEach(p=>p.forEach(r=>r.forEach(fn)))}
+const P=([x,y])=>`${((x-PROJ.x0)*PROJ.k*PROJ.sc).toFixed(1)},${((PROJ.y1-y)*PROJ.sc).toFixed(1)}`;
+function pathOf(g){let s='';const polys=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[];polys.forEach(p=>p.forEach(r=>{s+='M'+r.map(P).join('L')+'Z'}));return s}
+function linesOf(m){return m.coordinates.map(l=>'M'+l.map(P).join('L')).join('')}
+async function drawMap(){
+  await loadTopo();if(!TOPO)return;const obj=Object.values(TOPO.objects)[0];
+  const acOf=f=>f?owner.get(f.properties.i):undefined,mOf=f=>f?V[f.properties.i][2]:'';
+  const fill=i=>cur.v.has(i)?'#1d3557':owner.has(i)?PAL[owner.get(i)%PAL.length]:'#dfe3e7';
+  const mandB=topojson.mesh(TOPO,obj,(a,b)=>a!==b&&mOf(a)!==mOf(b));
+  const acB=topojson.mesh(TOPO,obj,(a,b)=>a===b?acOf(a)!=null:acOf(a)!==acOf(b));
+  const curB=topojson.mesh(TOPO,obj,(a,b)=>a===b?cur.v.has(a.properties.i):cur.v.has(a.properties.i)!==cur.v.has(b.properties.i));
+  const out=topojson.mesh(TOPO,obj,(a,b)=>a===b);
+  // mandal labels: population-weighted centre, total population
+  const ML=new Map();districtIdx().forEach(i=>{const k=V[i][2];const o=ML.get(k)||{x:0,y:0,p:0};const w=V[i][5]+1;o.x+=V[i][8]*w;o.y+=V[i][9]*w;o.p+=V[i][5];ML.set(k,o)});
+  const AL=new Map();districtIdx().forEach(i=>{const a=owner.get(i);if(a==null)return;const o=AL.get(a)||{x:0,y:0,w:0};const w=V[i][5]+1;o.x+=V[i][8]*w;o.y+=V[i][9]*w;o.w+=w;AL.set(a,o)});
+  const fs=Math.max(9,PROJ.W/80);
+  $('map').setAttribute('viewBox',`-10 -10 ${PROJ.W+20} ${PROJ.H+20}`);
+  $('map').innerHTML=FEAT.map((f,j)=>`<path d="${PATHS[j]}" fill="${fill(f.properties.i)}" data-i="${f.properties.i}"/>`).join('')+
+    `<path d="${linesOf(mandB)}" fill="none" stroke="#6b7480" stroke-width="0.7" stroke-dasharray="3 2"/>`+
+    `<path d="${linesOf(out)}" fill="none" stroke="#222" stroke-width="1.2"/>`+
+    `<path d="${linesOf(acB)}" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>`+
+    (cur.v.size?`<path d="${linesOf(curB)}" fill="none" stroke="#e63946" stroke-width="2.4" stroke-dasharray="6 3"/>`:'')+
+    [...ML.entries()].map(([k,o])=>{const n=districtIdx().filter(i=>V[i][2]===k).length,w=o.p+n;const [x,y]=P([o.x/w,o.y/w]).split(',');
+      return `<text x="${x}" y="${y}" text-anchor="middle" class="ml1" style="font-size:${fs}px">${esc(k)}</text><text x="${x}" y="${(+y+fs*1.05).toFixed(1)}" text-anchor="middle" class="ml2" style="font-size:${fs*.85}px">${fmt(o.p)}</text>`}).join('')+
+    [...AL.entries()].map(([a,o])=>{const [x,y]=P([o.x/o.w,o.y/o.w]).split(',');return `<text x="${x}" y="${(+y-fs*1.2).toFixed(1)}" text-anchor="middle" class="acl" style="font-size:${fs*2}px">${a}</text>`}).join('');
+}
+$('map').onclick=e=>{const c=e.target.closest('path[data-i]');if(!c)return;const i=+c.dataset.i;selAC=V[i][4];selMand=V[i][2];renderACs();renderMands();renderVill()};
+// ---- saved seats + district verdict
+function renderSaved(){
+  const list=Object.values(ST.acs).filter(a=>seatDist(a.v)===dist).sort((a,b)=>a.no-b.no);
+  const R=list.map(a=>({a,r:analyse(a.v)}));
+  const dn=D.D[dist],BN=D.bench[dn],placed=districtIdx().filter(i=>owner.has(i)),all=districtIdx();
+  const pp=placed.reduce((s,i)=>s+V[i][5],0),tp=all.reduce((s,i)=>s+V[i][5],0),done=placed.length===all.length;
+  const cnt=rows=>{const o={aY:0,aA:0,bY:0,bA:0,w:0};rows.forEach(x=>{if(!x)return;if(x.modelA==='YSRCP')o.aY++;if(x.modelA==='Alliance')o.aA++;if(x.modelB==='YSRCP')o.bY++;if(x.modelB==='Alliance')o.bA++;if(x.avgWin==='YSRCP')o.w++});return o};
+  const me=cnt(R.map(x=>x.r.r));
+  const ranks=['R1','R2','R3','R4','R5','R6'].map(p=>cnt(ACS[p].filter(r=>r[3]===dn).map(r=>AP.res(r[9]))));
+  const rng=f=>{const a=ranks.map(f);return [Math.min(...a),Math.max(...a)]};
+  const verd=(v,[lo,hi])=>v>hi?'YSRCP':v<lo?'Alliance':'Neutral';
+  const [wl,wh]=rng(o=>o.w),[al,ah]=rng(o=>o.aY-o.aA),[bl,bh]=rng(o=>o.bY-o.bA);
+  const bad=R.filter(x=>Math.abs(x.r.dev)>10||x.r.parts>1||x.r.encl||x.r.dists.length>1).length;
+  $('dsum').innerHTML=`<h3>${esc(dn)}</h3><div>${list.length} of ${BN.seats} seats drawn · ${Math.round(100*pp/tp)}% of people placed${bad?` · <span class="r"><b>${bad} seats break a rule</b></span>`:''}</div>`+
+   (done?`<div style="margin-top:8px">YSRCP leads ${me.w} of ${R.length} on the 3-election average (Ranks 1–6: ${wl===wh?wl:wl+'–'+wh}; most tilted maps ${BN.bestA}–${BN.bestY}) ${AP.favTag(verd(me.w,[wl,wh]))}<br>Model A: YSRCP-biased ${me.aY}, Alliance-biased ${me.aA} (net ${me.aY-me.aA}; Ranks 1–6 ${al===ah?al:al+' to '+ah})<br>Model B: YSRCP-biased ${me.bY}, Alliance-biased ${me.bA} (net ${me.bY-me.bA}; Ranks 1–6 ${bl===bh?bl:bl+' to '+bh})<div class="note">${AP.PACK}</div></div>`:'<div class="note" style="margin-top:6px">The district verdict appears when every village is in a seat.</div>');
+  $('saved').innerHTML='<thead><tr><th>Seat</th><th class="n">People</th><th class="n">Dev %</th><th>Rules</th><th>Reserved?</th><th class="n">YSRCP avg</th><th class="n">Alliance avg</th><th>Model A</th><th>Model B</th></tr></thead><tbody>'+
+   R.map(({a,r})=>{const x=r.r,rules=[Math.abs(r.dev)<=10?'':'population',r.parts===1?'':'not connected',r.encl?'cuts off villages':'',r.dists.length===1?'':'crosses district',r.span>D.spanP[1]?'too long':''].filter(Boolean);
+     return `<tr data-no="${a.no}" class="${cur.edit&&cur.orig===a.no?'sel':''}"><td><b>${a.no}</b> ${esc(a.name)}</td><td class="n">${fmt(r.pop)}</td><td class="n ${Math.abs(r.dev)>10?'r':''}">${r.dev.toFixed(1)}</td><td class="${rules.length?'r':r.strictParts>1?'w':'g'}">${rules.length?esc(rules.join(', ')):r.strictParts>1?'! gap '+r.gapKm.toFixed(1)+' km':'✓ all met'}</td><td>${r.likely==='General'?'':esc(r.likely)}</td><td class="n">${x?x.avgY.toFixed(1)+'%':'–'}</td><td class="n">${x?x.avgA.toFixed(1)+'%':'–'}</td><td>${x?AP.leanTag(x.modelA):''}</td><td>${x?AP.leanTag(x.modelB):''}</td></tr>`}).join('')+'</tbody>';
+}
+$('saved').onclick=e=>{const tr=e.target.closest('tr[data-no]');if(tr)editSeat(+tr.dataset.no)};
+// ---- export
+function rowsForExport(){const out=[];Object.values(ST.acs).sort((a,b)=>a.no-b.no).forEach(a=>a.v.forEach(i=>out.push({'Village ID':V[i][0],'New district (2026)':D.D[V[i][1]],'Mandal (2011)':V[i][2],'Village / town':V[i][3],'Population 2011':V[i][5],'AC No.':a.no,'AC Name':a.name})));return out}
+$('cpy').onclick=()=>{const t=Object.values(ST.acs).sort((a,b)=>a.no-b.no).map(a=>{const r=analyse(a.v);const m=new Map();a.v.forEach(i=>{const k=V[i][2];m.set(k,(m.get(k)||0)+1)});
+  return `${a.no} | ${a.name} | `+[...m.entries()].map(([k,c])=>{let tot=0;for(const v of V)if(v[2]===k&&v[1]===V[a.v[0]][1])tot++;return c<tot?k+' (part)':k}).join(', ')}).join('\n');
+  navigator.clipboard.writeText(t).then(()=>$('load').textContent='Copied the seat list.',()=>$('load').textContent='Copy was blocked.')};
+$('exp').onclick=()=>{const ws=XLSX.utils.json_to_sheet(rowsForExport());const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'Villages');
+  const sum=Object.values(ST.acs).sort((a,b)=>a.no-b.no).map(a=>{const r=analyse(a.v),x=r.r;return {'AC No.':a.no,'AC Name':a.name,'District':D.D[r.d0],'Population':r.pop,'Deviation %':+r.dev.toFixed(2),'Connected':r.parts===1?'Yes':'No','Mandals':r.mands.join(', '),'Likely reservation':r.likely,'SC %':+r.scp.toFixed(1),'ST %':+r.stp.toFixed(1),'YSRCP avg %':x?+x.avgY.toFixed(1):'','Alliance avg %':x?+x.avgA.toFixed(1):'','Model A':x?x.modelA:'','Model B':x?x.modelB:''}});
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(sum),'Seats');XLSX.writeFile(wb,'Draft_ACs.xlsx');$('load').textContent='Saved Draft_ACs.xlsx.'};
+}
+</script>
+</body>
+</html>
