@@ -1,4 +1,6 @@
 /* Shared code: login/decryption, data, models, navigation, map drawing, seat checker. */
+// an address like /ap-delimitation (no slash at the end) would make every file load from the wrong folder
+if (!/\.html?$/i.test(location.pathname) && !location.pathname.endsWith('/')) location.replace(location.pathname + '/' + location.search + location.hash);
 window.AP = (() => {
   const CFG = window.APCFG || {};
   const $ = (i) => document.getElementById(i);
@@ -38,15 +40,20 @@ window.AP = (() => {
     return cache[name];
   }
   async function login(user, pass) {
-    const U = await fetch('users.json', {cache: 'no-store'}).then((r) => r.json());
+    if (!window.crypto || !crypto.subtle) throw new Error('this page must be opened over https:// (secure connection)');
+    const url = new URL('users.json', location.href).href;
+    const r = await fetch(url, {cache: 'no-store'});
+    if (!r.ok) throw new Error('users.json not found at ' + url);
+    let U; try { U = await r.json(); } catch (e) { throw new Error('the file at ' + url + ' is not users.json (the site returned a web page instead)'); }
     const h = hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(user.trim().toLowerCase())));
-    const u = U.users[h]; if (!u) return false;
+    const u = U.users && U.users[h];
+    if (!u) { console.warn('Sign-in: no such user name in', url, '(' + Object.keys(U.users || {}).length + ' users in file)'); return false; }
     const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
     const kek = await crypto.subtle.deriveKey({name: 'PBKDF2', salt: ub(u.salt), iterations: U.iter, hash: 'SHA-256'}, base, {name: 'AES-GCM', length: 256}, false, ['decrypt']);
     try {
       const raw = await crypto.subtle.decrypt({name: 'AES-GCM', iv: ub(u.iv)}, kek, ub(u.wk));
       sessionStorage.setItem('ap-k', bu(raw)); sessionStorage.setItem('ap-u', user.trim()); return true;
-    } catch (e) { return false; }
+    } catch (e) { console.warn('Sign-in: user name found, password does not match'); return false; }
   }
   function logout() { sessionStorage.removeItem('ap-k'); sessionStorage.removeItem('ap-u'); location.href = 'index.html'; }
   const locked = () => !CFG.open && !sessionStorage.getItem('ap-k');
