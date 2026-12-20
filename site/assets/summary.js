@@ -76,7 +76,7 @@ function draw(M, ACS, PCS) {
   <li><span class="i">2</span><span>YSRCP-biased / Alliance-biased: the same rules (±10%, one district, connected, at most 2 more split mandals), drawn to give the most seats to one side on the 3-election average.</span></li>
   <li><span class="i">3</span><span>PCs: 7 neighbouring ACs each; may cross districts but splits are kept low; ±10% of ${fmt(M.pcavg)}; SC/ST PCs are those with the highest SC/ST share.</span></li>
   <li><span class="i">4</span><span>Villages without a polling booth of their own vote at a nearby booth: they carry a share of that booth's votes in seat totals but show no result of their own.</span></li></ul></div></section>
-  <footer>Census 2011 population · Election results 2014, 2019, 2024 (booth level) · caste survey file "MANDAL WISE CASTE REVISED-F".</footer>`;
+  <footer>Census 2011 population".</footer>`;
   $('dt').onclick = (e) => { const tr = e.target.closest('tr[data-d]'); if (tr) location.href = 'plans.html#d=' + encodeURIComponent(tr.dataset.d); };
 }
 })();
