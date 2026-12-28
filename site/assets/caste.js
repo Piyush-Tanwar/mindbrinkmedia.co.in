@@ -6,8 +6,8 @@ const T = AP.tip();
 let M, ACS, PCS, B, VP, VC, STATE;
 const S = {plan: 'R1', dist: '', lvl: 'ac', caste: 'top', sel: null};
 const GEO = {};
-Promise.all(['meta', 'acs', 'pcs', 'builder', 'vplans', 'vcaste'].map((n) => AP.get(`data/${n}.json`)).concat([AP.get('geo/state.json')]))
-  .then(([m, a, p, b, vp, vc, st]) => { M = m; ACS = a; PCS = p; B = b; VP = vp; VC = vc; STATE = st; draw(); })
+Promise.all(['meta', 'acs', 'builder', 'vplans', 'vcaste'].map((n) => AP.get(`data/${n}.json`)).concat([AP.get('geo/state.json')]))
+  .then(([m, a, b, vp, vc, st]) => { M = m; ACS = a; PCS = {}; B = b; VP = vp; VC = vc; STATE = st; draw(); })
   .catch((e) => $('view').innerHTML = `<p class="r">Could not open the data: ${esc(e.message)}</p>`);
 
 const NG = () => M.castes.length;
@@ -31,7 +31,7 @@ async function draw() {
   if (S.dist && S.lvl === 'pc') S.lvl = 'ac'; if (!S.dist && S.lvl === 'm') S.lvl = 'ac';
   const opts = `<option value="top">All castes: largest in each</option>` + ['cat:BC', 'cat:SC', 'cat:ST', 'cat:OC'].map((c) => `<option value="${c}">${cname(c)} (category)</option>`).join('') +
     M.castes.map((n, g) => real(g) ? `<option value="${g}">${esc(n)} (${M.castecat[g]})</option>` : '').join('');
-  const lv = S.dist ? [['ac', 'ACs'], ['m', 'Mandals']] : [['ac', 'ACs'], ['pc', 'PCs']];
+  const lv = S.dist ? [['ac', 'ACs'], ['m', 'Mandals']] : [['ac', 'ACs']];
   $('view').innerHTML = `<div class="bar"><label class="fld"><span>Plan</span><select id="cp">${M.plans.map((p) => `<option value="${p.key}">${esc(p.label)}</option>`).join('')}</select></label>
   <label class="fld"><span>District</span><select id="cd"><option value="">Whole state</option>${M.districts.map((d) => `<option>${esc(d.name)}</option>`).join('')}</select></label>
   <div class="fld"><span>Show</span><div class="seg" id="cl">${lv.map(([k, t]) => `<button data-v="${k}" aria-pressed="${k === S.lvl}">${t}</button>`).join('')}</div></div>
@@ -47,7 +47,7 @@ async function draw() {
 
   // units, their caste mix and names
   const acName = {}; ACS[S.plan].forEach((r) => acName[r[0]] = r);
-  const pcName = {}; PCS[S.plan].forEach((r) => pcName[r[0]] = r);
+  const pcName = {};
   const acpc = {}; ACS[S.plan].forEach((r) => acpc[r[0]] = r[10]);
   const idx = S.dist ? dix(S.dist) : ALLIX();
   const key = S.lvl === 'm' ? (i) => B.v[i][2] : S.lvl === 'pc' ? (i) => acpc[VP[S.plan][i]] : (i) => VP[S.plan][i];

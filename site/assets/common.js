@@ -44,9 +44,9 @@ window.AP = (() => {
   function get(name) {
     if (cache[name]) return cache[name];
     cache[name] = (async () => {
-      if (CFG.open) { const r = await fetch(name); if (!r.ok) throw new Error('Could not load ' + name); const d = await r.json(); return MODE === 'tdp' ? toTDP(name, d) : d; }
+      if (CFG.open) { const r = await fetch(name + '?v=' + VERSION); if (!r.ok) throw new Error('Could not load ' + name); const d = await r.json(); return MODE === 'tdp' ? toTDP(name, d) : d; }
       const k = await masterKey(); if (!k) throw new Error('locked');
-      const r = await fetch(name.replace(/\.json$/, '.enc')); if (!r.ok) throw new Error('Could not load ' + name);
+      const r = await fetch(name.replace(/\.json$/, '.enc') + '?v=' + VERSION); if (!r.ok) throw new Error('Could not load ' + name);
       const buf = await r.arrayBuffer();
       const pt = await crypto.subtle.decrypt({name: 'AES-GCM', iv: buf.slice(0, 12)}, k, buf.slice(12));
       const d = JSON.parse(await gunzipText(pt)); return MODE === 'tdp' ? toTDP(name, d) : d;
@@ -83,10 +83,11 @@ window.AP = (() => {
     walk(document.body); new MutationObserver((ms) => ms.forEach((m) => { m.addedNodes.forEach(walk); if (m.type === 'characterData') fix(m.target); })).observe(document.body, {childList: true, subtree: true, characterData: true});
   }
   // ---------- navigation ----------
-  const PAGES = [['index.html', 'Summary'], ['plans.html', 'AC plans'], ['pcs.html', 'Parliament (PC)'], ['caste.html', 'Caste'], ['builder.html', 'AC builder & checker']];
+  const PAGES = [['index.html', 'Summary'], ['plans.html', 'AC plans'], ['caste.html', 'Caste'], ['support.html', 'Caste support'], ['heatmap.html', 'Heatmaps'], ['builder.html', 'AC builder & checker']];
+  const VERSION = '28 Dec 2026 c';
   function nav(active) {
     const h = document.createElement('header'); h.className = 'apnav';
-    h.innerHTML = `<div class="wrap"><span class="brand">AP Delimitation 2026</span><nav>${PAGES.map(([u, t]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>${CFG.open ? '' : '<button class="out" id="ap-out">Log out</button>'}</div>`;
+    h.innerHTML = `<div class="wrap"><span class="brand">AP Delimitation 2026 <small style="font-weight:500;opacity:.65;font-size:11px">v ${VERSION}</small></span><nav>${PAGES.map(([u, t]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>${CFG.open ? '' : '<button class="out" id="ap-out">Log out</button>'}</div>`;
     document.body.prepend(h);
     if (!CFG.open) $('ap-out').onclick = logout;
     const bar = document.createElement('div'); bar.className = 'apparty'; bar.dataset.keep = '1';
@@ -107,7 +108,7 @@ window.AP = (() => {
     const yrs = [];
     for (let k = 0; k < 3; k++) {
       const Y = +v[3 * k] || 0, A = +v[3 * k + 1] || 0, O = +v[3 * k + 2] || 0, T = Y + A + O;
-      if (T > 0) yrs.push({y: YRS[k], Y: 100 * Y / T, A: 100 * A / T, O: 100 * O / T, T, win: Y > A && Y > O ? 'YSRCP' : A > Y && A > O ? 'Alliance' : 'Others'});
+      if (T > 0) yrs.push({y: YRS[k], Y: 100 * Y / T, A: 100 * A / T, O: 100 * O / T, T, win: Y >= A ? 'YSRCP' : 'Alliance'});   // 'others' are many small parties added together, never one winner
     }
     if (!yrs.length) return null;
     const avgY = avg(yrs.map((d) => d.Y)), avgA = avg(yrs.map((d) => d.A)), avgO = avg(yrs.map((d) => d.O));
@@ -127,7 +128,10 @@ window.AP = (() => {
     const m = yrs.map((d) => d.Y - d.A), mu = avg(m), sd = m.length > 1 ? Math.sqrt(m.reduce((s, x) => s + (x - mu) ** 2, 0) / (m.length - 1)) : 6;
     const pY = Phi(mu / Math.max(6, sd));
     const avgWin = avgY > avgA ? 'YSRCP' : 'Alliance';
-    return {ref: R, yrs, avgY, avgA, avgO, modelA, modelA0, bY, bA, modelB, pY, avgWin, rec: yrs.filter((d) => d.win === 'YSRCP').length + '/' + yrs.length};
+    // Model C: the side that won the seat 2 or 3 times out of 3
+    const wY = yrs.filter((d) => d.win === 'YSRCP').length, nY = yrs.length, wins = nY ? Math.round(3 * wY / nY) : null;
+    const modelC = nY && wY / nY >= 2 / 3 - 1e-9 ? 'YSRCP' : nY && (nY - wY) / nY >= 2 / 3 - 1e-9 ? 'Alliance' : 'Neutral';
+    return {ref: R, yrs, avgY, avgA, avgO, modelA, modelA0, bY, bA, modelB, modelC, wins, pY, avgWin, rec: yrs.filter((d) => d.win === 'YSRCP').length + '/' + yrs.length};
   }
   const Phi = (z) => { const t = 1 / (1 + .2316419 * Math.abs(z)), d = .3989423 * Math.exp(-z * z / 2), p = d * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p; };
   const sumVotes = (rows, f) => { const s = [0, 0, 0, 0, 0, 0, 0, 0, 0]; rows.forEach((r) => f(r).forEach((x, i) => s[i] += +x || 0)); return s; };
@@ -161,6 +165,7 @@ window.AP = (() => {
   const PAL = ['#8fb8e8', '#f7c38b', '#a8d8a0', '#f2a6a6', '#c7b3e3', '#d9b99b', '#f3bde0', '#9fe0e6', '#e3e39a', '#b7bde8', '#c9dd9b', '#e8cf9e', '#e0a9a6', '#d7a9cf'];
   function tip() { let t = document.querySelector('.tip'); if (!t) { t = document.createElement('div'); t.className = 'tip'; document.body.append(t); } return {show: (e, h) => { t.innerHTML = h; t.style.display = 'block'; t.style.left = Math.min(innerWidth - 310, e.clientX + 14) + 'px'; t.style.top = (e.clientY + 14) + 'px'; }, hide: () => t.style.display = 'none'}; }
   // sequential colour for a share 0..max
+  const lseq = (x, max) => `hsl(28 75% ${Math.round(97 - 37 * Math.min(1, x / max))}%)`;
   const seq = (x, max, hue = 212) => x == null ? '#e3e6ea' : `hsl(${hue} 60% ${Math.round(94 - 58 * Math.min(1, x / max))}%)`;
 
   // ---------- seat checker (works on village indices of builder.json) ----------
@@ -215,8 +220,13 @@ window.AP = (() => {
     const a = `<li><span class="i">A</span><span>Model A: ${leanTag(r.modelA0)} <span class="note">(average YSRCP ${pct(r.avgY)}, Alliance ${pct(r.avgA)}; above 50% = biased)</span></span></li>` +
       (r.ref ? `<li><span class="i">•</span><span><span class="note">Against the same villages' old seats: YSRCP ${pct(r.avgY)} (${sgn(r.ref.dY)}), Alliance ${pct(r.avgA)} (${sgn(r.ref.dA)}); old seats led by ${r.ref.oldLead}.</span></span></li>` : '');
     return a +
-      `<li><span class="i">B</span><span>Model B: ${leanTag(r.modelB)} <span class="note">(score YSRCP ${r.bY.toFixed(2)}, Alliance ${r.bA.toFixed(2)}; ${bcut()} or more = biased)</span></span></li>`;
+      `<li><span class="i">B</span><span>Model B: ${leanTag(r.modelB)} <span class="note">(score YSRCP ${r.bY.toFixed(2)}, Alliance ${r.bA.toFixed(2)}; ${bcut()} or more = biased)</span></span></li>` +
+      `<li><span class="i">C</span><span>Model C: ${winChip(r.wins)} ${leanTag(r.modelC)} <span class="note">(won by YSRCP ${r.rec}; 2 or 3 wins = leans to that side)</span></span></li>`;
   }
+  // Model C colours: how many of 2014, 2019, 2024 YSRCP won
+  const WCOL = {3: '#7fb3e8', 2: '#8fd18a', 1: '#f7df7c', 0: '#f19a90'}, WNAME = {3: 'safe', 2: 'winnable', 1: 'battleground', 0: 'difficult'};
+  const winChip = (w) => w == null ? '<span class="note">–</span>' : `<span class="mchip" style="background:${WCOL[w]}">${w} of 3 · ${WNAME[w]}</span>`;
+  const wLegend = () => [3, 2, 1, 0].map((w) => `<span><i style="background:${WCOL[w]}"></i>YSRCP won ${w} of 3 · ${WNAME[w]}</span>`).join('');
   function yearTable(r) {
     if (!r) return '<p class="note">No polling booth of its own.</p>';
     if (r.ref) { const c = (x) => `<span class="note">(${sgn(x)})</span>`;
@@ -284,12 +294,12 @@ window.AP = (() => {
   const MCOL = {S: '#8fd18a', E: '#9cc6f0', W: '#f7df7c', V: '#f19a90'};
   const mcat = (l) => l >= MCUT ? 'S' : l >= 0 ? 'E' : l > -MCUT ? 'W' : 'V';
   // from a res() object: one entry per year 2014/2019/2024 (null when no votes that year)
-  const marg = (x) => YRS.map((y) => { const d = x && x.yrs.find((q) => q.y === y); if (!d) return null; const l = d.Y - Math.max(d.A, d.O); return {y, l, c: mcat(l)}; });
+  const marg = (x) => YRS.map((y) => { const d = x && x.yrs.find((q) => q.y === y); if (!d) return null; const l = d.Y - d.A; return {y, l, c: mcat(l)}; });
   const mColor = (c) => MCOL[c] || '#e3e6ea';
   const mCell = (m) => m ? `<td class="n mc" style="background:${MCOL[m.c]}">${sgn(m.l)}</td>` : '<td class="n note">–</td>';
   const mCells = (x) => marg(x).map(mCell).join('');
   const mChips = (x) => marg(x).map((m, k) => m ? `<span class="mchip" style="background:${MCOL[m.c]}">${YRS[k]}: <b>${sgn(m.l)}</b></span>` : `<span class="mchip">${YRS[k]}: –</span>`).join(' ');
-  const mLegend = () => MCAT.map(([k, t, c]) => `<span><i style="background:${c}"></i>${t}</span>`).join('') + `<span class="note">Lead = YSRCP vote share minus the strongest rival's, in points. Strong: +${MCUT} or more · edge: 0 to +${MCUT} · weak: 0 to −${MCUT} · very weak: below −${MCUT}.</span>`;
+  const mLegend = () => MCAT.map(([k, t, c]) => `<span><i style="background:${c}"></i>${t}</span>`).join('') + `<span class="note">Lead = YSRCP vote share minus the Alliance's, in points. Strong: +${MCUT} or more · edge: 0 to +${MCUT} · weak: 0 to −${MCUT} · very weak: below −${MCUT}.</span>`;
   // counts of seats in each margin class, per year
   const mCount = (resList) => YRS.map((y, k) => { const c = {S: 0, E: 0, W: 0, V: 0}; resList.forEach((x) => { const m = marg(x)[k]; if (m) c[m.c]++; }); return c; });
   const mCountCell = (c) => `<td class="n mcount">${['S', 'E', 'W', 'V'].map((k) => `<span style="background:${MCOL[k]}">${c[k]}</span>`).join('')}</td>`;
@@ -298,7 +308,7 @@ window.AP = (() => {
   // the plan is neutral when it has about as many seats biased to each side as the existing seats had (share × seats)
   function modelTest(list, baseList, which, t) {
     t = t ?? tol();
-    const lab = (v) => { const r = res(v); return r ? (which === 'A' ? r.modelA0 : r.modelB) : null; };
+    const lab = (v) => { const r = res(v); return r ? (which === 'A' ? r.modelA0 : which === 'C' ? r.modelC : r.modelB) : null; };
     const cnt = (L) => { const c = {YSRCP: 0, Alliance: 0, Neutral: 0}; L.forEach((v) => { const l = lab(v); if (l) c[l]++; }); return c; };
     const c = cnt(list), b = cnt(baseList), n = list.length, bn = baseList.length || 1;
     const out = {c, b, n, bn, rng: {}, x: {}};
@@ -309,7 +319,7 @@ window.AP = (() => {
     return out;
   }
   const mtCell = (T, k) => { const N = T.c[k], x = T.x[k]; return x ? `<b style="color:${x2c(x, k === 'YSRCP' ? 'Y' : 'A')}">${N}</b>` : N; };
-  const MODELNOTE = () => `Model A: a seat is biased to a side when that side's average vote over 2014, 2019 and 2024 is above 50%. Model B: a seat is biased to a side when the vote shares of the years it won add up to ${bcut()} or more (for example, two wins at 75% each). The plan is neutral when it has about as many biased seats of each side as the existing seats of the same area had (their share × number of seats, rounded down to rounded up). Coloured numbers are outside that range.`;
+  const MODELNOTE = () => `Model A: a seat is biased to a side when that side's average vote over 2014, 2019 and 2024 is above 50%. Model B: a seat is biased to a side when the vote shares of the years it won add up to ${bcut()} or more (for example, two wins at 75% each). Model C: a seat leans to the side that won it 2 or 3 times out of 3. The plan is neutral when it has about as many biased seats of each side as the existing seats of the same area had (their share × number of seats, rounded down to rounded up). Coloured numbers are outside that range.`;
   function modelTable(rowsBy, plans, baseVotes, which, labelOf) {
     return `<table><thead><tr><th>Plan</th><th class="n">Seats</th><th class="n">Biased to YSRCP <span class="note">(fair)</span></th><th class="n">Biased to Alliance <span class="note">(fair)</span></th><th class="n">Neutral</th><th>Verdict</th></tr></thead><tbody>${plans.map((p) => {
       const T = modelTest(rowsBy(p.key), baseVotes, which), ex = p.key === 'P0';
@@ -317,7 +327,23 @@ window.AP = (() => {
   }
   // one row of a plan's seat results for a single test: 'Y' year test, 'A' / 'B' model tests
   function testVerdict(which, list, base, baseList) { return which === 'Y' ? seatTest(list, base).verdict : modelTest(list, baseList, which).verdict; }
+
+  // ---------- caste support estimate for any set of villages (values set on the Caste support page) ----------
+  const SUPKEY = 'ap-caste-support-v1', SUPDEF = [40, 50, 5];
+  const supSet = () => { try { const s = JSON.parse(localStorage.getItem(SUPKEY) || 'null'); if (s && s.state) return s; } catch (e) {} return {state: {}, dist: {}, ac: {}}; };
+  const supSetCount = (S) => Object.keys(S.state).length + Object.values(S.dist).reduce((n, o) => n + Object.keys(o).length, 0) + Object.values(S.ac).reduce((n, o) => n + Object.keys(o).length, 0);
+  function supportEst(ix, B, VC, M, SET) {
+    SET = SET || supSet(); const NG = M.castes.length; let P = 0, YL = 0, YH = 0, O = 0;
+    ix.forEach((i) => { const v = B.v[i], row = VC.rows[VC.v[i]], d = B.D[v[1]], a = v[4];
+      for (let g = 0; g < NG; g++) { const x = v[5] * row[g] / 1000; if (!x) continue; const e = (SET.ac[a] && SET.ac[a][g]) || (SET.dist[d] && SET.dist[d][g]) || SET.state[g] || SUPDEF;
+        YL += x * e[0] / 100; YH += x * e[1] / 100; O += x * e[2] / 100; P += x; } });
+    if (!P) return null; const yl = 100 * YL / P, yh = 100 * YH / P, o = 100 * O / P, y = (yl + yh) / 2;
+    const L = (yy) => yy - (100 - yy - o), lo = L(yl), mid = L(y), hi = L(yh);
+    return {yl, yh, o, al: 100 - yl - o, ah: 100 - yh - o, lead: mid, lo, hi, c: mcat(mid), cl: mcat(lo), ch: mcat(hi)};
+  }
+  const CNAME = {S: 'strong', E: 'edge', W: 'weak', V: 'very weak'};
+  const supChips = (x) => x ? ['cl', 'c', 'ch'].map((k, j) => `<span class="mchip" style="background:${MCOL[x[k]]}" title="${['low end', 'middle', 'high end'][j]}">${CNAME[x[k]]}</span>`).join(' ') : '';
   const resAC = (r) => res(r[9], undefined, r[14]);
-  return {MCUT, MCAT, MCOL, mcat, marg, mColor, mCell, mCells, mChips, mLegend, mCount, mCountCell, modelTest, modelTable, MODELNOTE, testVerdict, rng, seatCell, MODE, officialRow, seatTest, verdictTag, baseFromRows, testTable, TESTNOTE, tolSeg, tolHook, winTags, tol, resAC, favours, favTag, PACK, CFG, $, esc, fmt, pct, sgn, avg, get, login, logout, guard, locked, nav, res, bcut, sumVotes, LC, tag, leanTag, safety, wasted, Phi,
+  return {YRS, WCOL, WNAME, winChip, wLegend, lseq, supSet, supSetCount, supportEst, supChips, CNAME, MCUT, MCAT, MCOL, mcat, marg, mColor, mCell, mCells, mChips, mLegend, mCount, mCountCell, modelTest, modelTable, MODELNOTE, testVerdict, rng, seatCell, MODE, officialRow, seatTest, verdictTag, baseFromRows, testTable, TESTNOTE, tolSeg, tolHook, winTags, tol, resAC, favours, favTag, PACK, CFG, $, esc, fmt, pct, sgn, avg, get, login, logout, guard, locked, nav, res, bcut, sumVotes, LC, tag, leanTag, safety, wasted, Phi,
     projFor, pathOf, linesOf, centroid, walk, PAL, tip, seq, checkSeat, mandTotals, checkList, modelLines, yearTable, casteBars, sortable, csv, download};
 })();

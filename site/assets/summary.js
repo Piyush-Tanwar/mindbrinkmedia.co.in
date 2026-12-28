@@ -15,13 +15,13 @@ if (AP.locked()) {
 }
 AP.nav('index.html');
 app.innerHTML = '<p class="loading">Loading…</p>';
-Promise.all([AP.get('data/meta.json'), AP.get('data/acs.json'), AP.get('data/pcs.json')]).then(([M, ACS, PCS]) => draw(M, ACS, PCS)).catch((e) => app.innerHTML = `<p class="r">Could not open the data: ${esc(e.message)}</p>`);
+Promise.all([AP.get('data/meta.json'), AP.get('data/acs.json')]).then(([M, ACS]) => draw(M, ACS)).catch((e) => app.innerHTML = `<p class="r">Could not open the data: ${esc(e.message)}</p>`);
 
-function draw(M, ACS, PCS) {
+function draw(M, ACS) {
   if (!M.base || !M.base.__state__) { app.innerHTML = '<p class="r">The data files on this site are older than the page code. Upload the data folder from the same update.</p>'; return; }
   const P = M.plans;
-  const AC = {}, PC = {}, pcBase = AP.baseFromRows(PCS.P0, 8);
-  P.forEach((p) => { AC[p.key] = AP.seatTest(ACS[p.key].map((r) => r[9]), M.base.__state__); if (p.key === 'P0') AP.officialRow(AC.P0, M.base.__state__); PC[p.key] = AP.seatTest(PCS[p.key].map((r) => r[8]), pcBase); });
+  const AC = {};
+  P.forEach((p) => { AC[p.key] = AP.seatTest(ACS[p.key].map((r) => r[9]), M.base.__state__); if (p.key === 'P0') AP.officialRow(AC.P0, M.base.__state__); });
   // state caste mix from Rank 1 ACs
   const cm = {}; let tp = 0; ACS.R1.forEach((r) => { tp += r[4]; (r[11] || []).forEach(([g, s]) => cm[g] = (cm[g] || 0) + s * r[4]); });
   const ctop = Object.entries(cm).map(([g, s]) => [+g, s / tp]).sort((a, b) => b[1] - a[1]);
@@ -53,31 +53,27 @@ function draw(M, ACS, PCS) {
   const P0all = ACS.P0.map((r) => r[9]);
   app.innerHTML = `
   <div class="page-h"><h1>Andhra Pradesh delimitation 2026: summary</h1>
-  <p>266 Assembly seats (ACs) and 38 Lok Sabha seats (PCs) on the 2011 Census: every AC within ±10% of ${fmt(M.avg)} people, inside one of the 28 districts, in one connected piece. Results are 2014, 2019 and 2024 votes added up village by village. <b>Alliance</b> = TDP + JSP + BJP in all three years.</p></div>
+  <p>266 Assembly seats (ACs) on the 2011 Census: every AC within ±10% of ${fmt(M.avg)} people, inside one of the 28 districts, in one connected piece. Results are 2014, 2019 and 2024 votes added up village by village. <b>Alliance</b> = TDP + JSP + BJP in all three years.</p></div>
   <div class="tiles">
     <div class="tile"><b>266</b><small>new ACs (now 175) · 45 SC, 15 ST</small></div>
-    <div class="tile"><b>38</b><small>new PCs (now 25) · ${M.nsc} SC, ${M.nst} ST (state SC ${M.sc_pct}%, ST ${M.st_pct}%)</small></div>
     <div class="tile"><b>${fmt(M.avg)}</b><small>people per AC (±10%)</small></div>
-    <div class="tile"><b>${fmt(M.pcavg)}</b><small>people per PC = 7 ACs</small></div>
     <div class="tile"><b>${AP.verdictTag(AC.R1.verdict)}</b><small>Rank 1 against the existing seats' seat share (2014, 2019, 2024)</small></div>
   </div>
   <div class="cards">
     <a href="plans.html"><b>AC plans →</b><span>Rank 1–6 and the two biased combinations, district by district: map, results by mandal and AC, rule check, and whether each plan is neutral or biased.</span></a>
-    <a href="pcs.html"><b>Parliament (PC) →</b><span>38 PCs of 7 ACs for each AC plan, with SC/ST reservation, results and bias.</span></a>
-    <a href="caste.html"><b>Caste →</b><span>Caste make-up of every new AC, PC and mandal, on a map you can colour by any caste.</span></a>
+    <a href="caste.html"><b>Caste →</b><span>Caste make-up of every new AC and mandal, on a map you can colour by any caste.</span></a>
     <a href="builder.html"><b>AC builder & checker →</b><span>Draw your own AC from whole mandals or villages and check it against every rule, and see the district's seat share against the existing seats.</span></a>
   </div>
   <section class="sec"><h2>Is each plan neutral or biased? (Assembly, whole state)</h2>
   <p class="note">${AP.TESTNOTE} Whole state: the benchmark is all 175 existing seats; coloured numbers are outside the fair range. The allowed difference can be changed on the AC plans page.</p>
   ${table(AC, 'Existing 2008 (175 ACs)')}${fb}</section>
-  <section class="sec"><h2>Is each plan neutral or biased? (Parliament)</h2>
-  ${table(PC, 'Existing 2008 (25 PCs)')}<p class="note">Benchmark: today's 25 PCs on the same Assembly votes.</p></section>
-  <section class="sec"><h2>Model A and Model B (Assembly, whole state)</h2>
+  <section class="sec"><h2>Model A, Model B and Model C (Assembly, whole state)</h2>
   <p class="note">${AP.MODELNOTE()} Benchmark: all 175 existing seats.</p>
   <div><h3>Model A</h3><div class="tbl" style="max-height:none">${AP.modelTable((k) => ACS[k].map((r) => r[9]), P, P0all, 'A', (p) => p.key === 'P0' ? 'Existing 2008 (175 ACs)' : p.label)}</div></div>
-  <div style="margin-top:14px"><h3>Model B</h3><div class="tbl" style="max-height:none">${AP.modelTable((k) => ACS[k].map((r) => r[9]), P, P0all, 'B', (p) => p.key === 'P0' ? 'Existing 2008 (175 ACs)' : p.label)}</div></div></div></section>
+  <div style="margin-top:14px"><h3>Model B</h3><div class="tbl" style="max-height:none">${AP.modelTable((k) => ACS[k].map((r) => r[9]), P, P0all, 'B', (p) => p.key === 'P0' ? 'Existing 2008 (175 ACs)' : p.label)}</div></div>
+  <div style="margin-top:14px"><h3>Model C</h3><p class="note">Seats YSRCP won 2 or 3 times, and seats the Alliance won 2 or 3 times. Neutral = about as many of each as the existing seats had; YSRCP-biased = more YSRCP seats than that; Alliance-biased = more Alliance seats.</p><div class="tbl" style="max-height:none">${AP.modelTable((k) => ACS[k].map((r) => r[9]), P, P0all, 'C', (p) => p.key === 'P0' ? 'Existing 2008 (175 ACs)' : p.label)}</div></div></div></section>
   <section class="sec"><h2>District by district</h2>
-  <div class="bar" style="border:0;padding:4px 0"><div class="fld"><span>Test</span><div class="seg" id="dtest"><button data-v="Y">2014 / 2019 / 2024 seat test</button><button data-v="A">Model A</button><button data-v="B">Model B</button></div></div></div>
+  <div class="bar" style="border:0;padding:4px 0"><div class="fld"><span>Test</span><div class="seg" id="dtest"><button data-v="Y">2014 / 2019 / 2024 seat test</button><button data-v="A">Model A</button><button data-v="B">Model B</button><button data-v="C">Model C</button></div></div></div>
   <p class="note" id="dnote"></p>
   <div class="tbl" style="max-height:none"><table><thead><tr><th>District</th><th class="n">Seats</th>${DCOLS.map(([, t]) => `<th>${t}</th>`).join('')}</tr></thead><tbody id="dt"></tbody></table></div></section>
   <section class="sec"><h2>Margins district by district</h2>
@@ -89,8 +85,7 @@ function draw(M, ACS, PCS) {
   <div class="card"><h2>How the plans were made</h2><ul class="chk">
   <li><span class="i">1</span><span>Rank 1–6: the six best ways to draw each district's ACs, fewest split mandals first, then compactness and keeping 2008 seats together.</span></li>
   <li><span class="i">2</span><span>YSRCP-biased / Alliance-biased: the same rules (±10%, one district, connected, SC/ST seats by population; any mandal may be split), drawn to give one side the most seats over 2014, 2019 and 2024.</span></li>
-  <li><span class="i">3</span><span>PCs: 7 neighbouring ACs each; may cross districts but splits are kept low; ±10% of ${fmt(M.pcavg)}; SC/ST PCs are those with the highest SC/ST share.</span></li>
-  <li><span class="i">4</span><span>Villages without a polling booth of their own vote at a nearby booth: they carry a share of that booth's votes in seat totals but show no result of their own.</span></li></ul></div></section>
+  <li><span class="i">3</span><span>Villages without a polling booth of their own vote at a nearby booth: they carry a share of that booth's votes in seat totals but show no result of their own.</span></li></ul></div></section>
   <footer>Census 2011 population · Election results 2014, 2019, 2024 (booth level) · caste survey file "MANDAL WISE CASTE REVISED-F".</footer>`;
   const go = (e) => { const tr = e.target.closest('tr[data-d]'); if (tr) location.href = 'plans.html#d=' + encodeURIComponent(tr.dataset.d); };
   const drawD = () => { [...$('dtest').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === TEST)); $('dt').innerHTML = dRowsOf();
