@@ -92,3 +92,4 @@ tr.tot td{background:var(--panel);font-weight:600}
 .hv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}.hc.big{padding:8px}
 .wt{display:flex;gap:3px;flex-wrap:wrap}.wt i{font-style:normal;font-size:12px;font-weight:600;padding:1px 6px;border-radius:4px;color:#14202e}
 @media (max-width:900px){.hg{grid-template-columns:110px repeat(4,minmax(0,1fr))}.hv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hc svg text{pointer-events:none}

@@ -83,8 +83,8 @@ window.AP = (() => {
     walk(document.body); new MutationObserver((ms) => ms.forEach((m) => { m.addedNodes.forEach(walk); if (m.type === 'characterData') fix(m.target); })).observe(document.body, {childList: true, subtree: true, characterData: true});
   }
   // ---------- navigation ----------
-  const PAGES = [['index.html', 'Summary'], ['plans.html', 'AC plans'], ['caste.html', 'Caste'], ['support.html', 'Caste support'], ['heatmap.html', 'Heatmaps'], ['builder.html', 'AC builder & checker']];
-  const VERSION = '28 Dec 2026 c';
+  const PAGES = [['index.html', 'Summary'], ['plans.html', 'AC plans'], ['caste.html', 'Caste'], ['heatmap.html', 'Heatmaps'], ['builder.html', 'AC builder & checker']];
+  const VERSION = '28 Dec 2026 e';
   function nav(active) {
     const h = document.createElement('header'); h.className = 'apnav';
     h.innerHTML = `<div class="wrap"><span class="brand">AP Delimitation 2026 <small style="font-weight:500;opacity:.65;font-size:11px">v ${VERSION}</small></span><nav>${PAGES.map(([u, t]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>${CFG.open ? '' : '<button class="out" id="ap-out">Log out</button>'}</div>`;
@@ -256,7 +256,7 @@ window.AP = (() => {
     t = t ?? tol(); const n = votesList.length, yrs = [];
     ['14', '19', '24'].forEach((y, k) => {
       let Y = 0, A = 0, vy = 0, va = 0, vt = 0;
-      votesList.forEach((v) => { const a = +v[3 * k] || 0, b = +v[3 * k + 1] || 0, c = +v[3 * k + 2] || 0; if (a > b && a > c) Y++; else if (b > a && b > c) A++; vy += a; va += b; vt += a + b + c; });
+      votesList.forEach((v) => { const a = +v[3 * k] || 0, b = +v[3 * k + 1] || 0, c = +v[3 * k + 2] || 0; if (a + b + c > 0) { if (a >= b) Y++; else A++; } vy += a; va += b; vt += a + b + c; });
       const [sY, sA, pY, pA] = base.yrs[y], eY = sY * n, eA = sA * n;
       const lo = (e) => Math.max(0, Math.floor(e + 1e-9) - t), hi = (e) => Math.min(n, Math.ceil(e - 1e-9) + t);
       const ex = (N, e) => N > hi(e) ? N - hi(e) : N < lo(e) ? N - lo(e) : 0;

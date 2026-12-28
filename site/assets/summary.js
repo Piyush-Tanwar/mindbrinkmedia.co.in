@@ -28,7 +28,7 @@ function draw(M, ACS) {
   const cat = {}; ACS.R1.forEach((r) => Object.entries(r[12]).forEach(([k, s]) => cat[k] = (cat[k] || 0) + s * r[4] / tp));
   const fbd = (k) => [...new Set(M.fallback.filter((f) => f[0] === k).map((f) => f[1]))];
   const r2 = fbd('R2'), b2 = [...new Set([...fbd('BY2'), ...fbd('BA2')])];
-  const fb = `<p class="note">${r2.length ? `Rank 2–6 do not exist for ${r2.join(' and ')} (only one valid plan): Rank 1 is used there. ` : ''}${b2.length ? `No second, different biased map was found for ${b2.join(', ')}: map 2 repeats map 1 there.` : ''}</p>`;
+  const fb = '';
   const cell = (d) => { const c = (N, x, q) => x ? `<b style="color:${(x > 0) === (q === 'Y') ? '#1f5fa8' : '#b87800'}">${N}</b>` : N; return `${c(d.Y, d.xY, 'Y')} / ${c(d.A, d.xA, 'A')}`; };
   const table = (S, lab) => { const y0 = S.R1.yrs;
     return `<div class="tbl"><table><thead><tr><th>Plan</th>${y0.map((d) => `<th class="n">${d.y} YSRCP / Alliance<br><span class="note">fair: ${d.rY[0] === d.rY[1] ? d.rY[0] : d.rY[0] + '–' + d.rY[1]} / ${d.rA[0] === d.rA[1] ? d.rA[0] : d.rA[0] + '–' + d.rA[1]}</span></th>`).join('')}<th>Verdict</th></tr></thead><tbody>${P.map((p) => { const t = S[p.key], ex = p.key === 'P0';

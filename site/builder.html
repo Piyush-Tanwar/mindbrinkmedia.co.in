@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AP Delimitation 2026 · AC builder & checker</title>
+<meta name="claude:search" content="A dashboard for redrawing Andhra Pradesh assembly constituencies from village data. It compares delimitation plans with maps, tables and seat-by-seat results for 2014, 2019 and 2024, and has a tool for drawing your own constituencies. Also known as a delimitation or redistricting map viewer.">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="assets/common.css?v=20261228c">
-<script src="config.js?v=20261228c"></script>
-<script src="assets/common.js?v=20261228c"></script>
+<link rel="stylesheet" href="assets/common.css?v=20261228e">
+<script src="config.js?v=20261228e"></script>
+<script src="assets/common.js?v=20261228e"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#ffffff;--panel:#eef1f4;--ink:#101418;--mute:#59626b;--line:#d6dce1;--y:#1f5fa8;--a:#c98a00;--n:#4a5560;--ok:#1f9d55;--bad:#c0392b}
@@ -240,7 +241,6 @@ function renderCur(){
   $('ccomp').textContent='Mandals: '+r.mands.join(', ');
   const c=seatCaste([...cur.v]);
   $('cchk').innerHTML=AP.checkList(r,D).map(([k,i,t])=>`<li><span class="i ${k}">${i}</span><span>${esc(t)}</span></li>`).join('')+`<li><span class="i">•</span><span>Winner 2014 / 2019 / 2024: ${r.r?r.r.yrs.map(d=>d.win).join(' / '):'–'}</span></li>`+(r.r?`<li><span class="i">±</span><span>YSRCP margin (lead over the strongest rival, points):<br>${AP.mChips(r.r)}</span></li>`+AP.modelLines(r.r):'')+
-   (()=>{const e=AP.supportEst([...cur.v],D,VC,MM);return e?`<li><span class="i">◆</span><span>Caste support estimate: YSRCP ${e.yl.toFixed(1)}–${e.yh.toFixed(1)}%, Alliance ${e.ah.toFixed(1)}–${e.al.toFixed(1)}% · ${AP.supChips(e)} <span class="note">(low · middle · high; set the values on the <a href="support.html">Caste support</a> page)</span></span></li>`:''})()+
    `<li><span class="i">♦</span><span>Largest castes: ${c.top.slice(0,5).map(([g,p])=>esc(MM.castes[g])+' '+p.toFixed(1)+'%').join(', ')} · BC ${c.cat.BC.toFixed(0)}% SC ${c.cat.SC.toFixed(0)}% ST ${c.cat.ST.toFixed(0)}% OC ${c.cat.OC.toFixed(0)}%</span></li>`;
 }
 // ---- map
@@ -289,9 +289,9 @@ function renderSaved(){
      return `<h3 style="font-size:16px;margin-top:10px">2014 / 2019 / 2024 seat test: ${AP.verdictTag(AP.seatTest(L,MM.base[dn]).verdict)}</h3><div class="scroll">${AP.testTable(AP.seatTest(L,MM.base[dn]),'Your seats')}</div><p class="note">${AP.TESTNOTE}</p>`+
      `<h3 style="font-size:16px;margin-top:10px">Model A, B and C</h3><div class="scroll"><table><thead><tr><th>Model</th><th class="n">Biased to YSRCP <span class="note">(fair)</span></th><th class="n">Biased to Alliance <span class="note">(fair)</span></th><th class="n">Neutral</th><th>Verdict</th></tr></thead><tbody>${[['Model A',TA],['Model B',TB],['Model C',TC]].map(([n,T])=>`<tr><td><b>${n}</b></td><td class="n">${mt(T,'YSRCP')} <span class="note">(${AP.rng(T.rng.YSRCP)})</span></td><td class="n">${mt(T,'Alliance')} <span class="note">(${AP.rng(T.rng.Alliance)})</span></td><td class="n">${T.c.Neutral}</td><td>${AP.verdictTag(T.verdict)}</td></tr>`).join('')}</tbody></table></div><p class="note">${AP.MODELNOTE()} Benchmark: the ${B0.length} existing seats of ${esc(dn)}.</p>`+
      `<h3 style="font-size:16px;margin-top:10px">Margins of your seats</h3><table><thead><tr><th></th><th class="n">2014</th><th class="n">2019</th><th class="n">2024</th></tr></thead><tbody><tr><td>strong · edge · weak · very weak</td>${C.map(AP.mCountCell).join('')}</tr></tbody></table><div class="legend" style="margin-top:6px">${AP.mLegend()}</div>`})():'<div class="note" style="margin-top:6px">The district verdict appears when every village is in a seat.</div>');
-  $('saved').innerHTML='<thead><tr><th>Seat</th><th class="n">People</th><th class="n">Dev %</th><th>Rules</th><th>Reserved?</th><th class="n">YSRCP avg</th><th class="n">Alliance avg</th><th class="n">Margin 2014</th><th class="n">Margin 2019</th><th class="n">Margin 2024</th><th>Model A / B / C</th><th>Caste support<br><span class="note">low · middle · high</span></th></tr></thead><tbody>'+
+  $('saved').innerHTML='<thead><tr><th>Seat</th><th class="n">People</th><th class="n">Dev %</th><th>Rules</th><th>Reserved?</th><th class="n">YSRCP avg</th><th class="n">Alliance avg</th><th class="n">Margin 2014</th><th class="n">Margin 2019</th><th class="n">Margin 2024</th><th>Model A / B / C</th></tr></thead><tbody>'+
    R.map(({a,r})=>{const x=r.r,rules=[Math.abs(r.dev)<=10?'':'population',r.parts===1?'':'not connected',r.encl?'cuts off villages':'',r.dists.length===1?'':'crosses district',r.span>D.spanP[1]?'too long':''].filter(Boolean);
-     return `<tr data-no="${a.no}" class="${cur.edit&&cur.orig===a.no?'sel':''}"><td style="white-space:nowrap"><b>${a.no}</b> ${esc(a.name)}</td><td class="n">${fmt(r.pop)}</td><td class="n ${Math.abs(r.dev)>10?'r':''}">${r.dev.toFixed(1)}</td><td class="${rules.length?'r':r.strictParts>1?'w':'g'}">${rules.length?esc(rules.join(', ')):r.strictParts>1?'! gap '+r.gapKm.toFixed(1)+' km':'✓ all met'}</td><td>${r.likely==='General'?'':esc(r.likely)}</td><td class="n">${x?x.avgY.toFixed(1)+'%':'–'}</td><td class="n">${x?x.avgA.toFixed(1)+'%':'–'}</td>${AP.mCells(x)}<td>${x?`A ${AP.tag(x.modelA0)}<br>B ${AP.tag(x.modelB)}<br>C ${AP.winChip(x.wins)}`:''}</td><td style="white-space:nowrap">${AP.supChips(AP.supportEst(a.v,D,VC,MM,SUP))}</td></tr>`}).join('')+'</tbody>';renderSavedCaste(list);
+     return `<tr data-no="${a.no}" class="${cur.edit&&cur.orig===a.no?'sel':''}"><td style="white-space:nowrap"><b>${a.no}</b> ${esc(a.name)}</td><td class="n">${fmt(r.pop)}</td><td class="n ${Math.abs(r.dev)>10?'r':''}">${r.dev.toFixed(1)}</td><td class="${rules.length?'r':r.strictParts>1?'w':'g'}">${rules.length?esc(rules.join(', ')):r.strictParts>1?'! gap '+r.gapKm.toFixed(1)+' km':'✓ all met'}</td><td>${r.likely==='General'?'':esc(r.likely)}</td><td class="n">${x?x.avgY.toFixed(1)+'%':'–'}</td><td class="n">${x?x.avgA.toFixed(1)+'%':'–'}</td>${AP.mCells(x)}<td>${x?`A ${AP.tag(x.modelA0)}<br>B ${AP.tag(x.modelB)}<br>C ${AP.winChip(x.wins)}`:''}</td></tr>`}).join('')+'</tbody>';renderSavedCaste(list);
 }
 function renderSavedCaste(list){const NG=MM.castes.length,tot=new Float64Array(NG);let TP=0;const vec=a=>{const t=new Float64Array(NG);let P=0;a.v.forEach(i=>{const row=VC.rows[VC.v[i]],p=V[i][5];P+=p;for(let g=0;g<NG;g++)t[g]+=p*row[g]/1000});return {t,P}};
   const S2=list.map(a=>({a,...vec(a)}));S2.forEach(o=>{o.t.forEach((x,g)=>tot[g]+=x);TP+=o.P});
