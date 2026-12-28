@@ -18,6 +18,7 @@ app.innerHTML = '<p class="loading">Loading…</p>';
 Promise.all([AP.get('data/meta.json'), AP.get('data/acs.json'), AP.get('data/pcs.json')]).then(([M, ACS, PCS]) => draw(M, ACS, PCS)).catch((e) => app.innerHTML = `<p class="r">Could not open the data: ${esc(e.message)}</p>`);
 
 function draw(M, ACS, PCS) {
+  if (!M.base || !M.base.__state__) { app.innerHTML = '<p class="r">The data files on this site are older than the page code. Upload the data folder from the same update.</p>'; return; }
   const P = M.plans;
   const AC = {}, PC = {}, pcBase = AP.baseFromRows(PCS.P0, 8);
   P.forEach((p) => { AC[p.key] = AP.seatTest(ACS[p.key].map((r) => r[9]), M.base.__state__); if (p.key === 'P0') AP.officialRow(AC.P0, M.base.__state__); PC[p.key] = AP.seatTest(PCS[p.key].map((r) => r[8]), pcBase); });

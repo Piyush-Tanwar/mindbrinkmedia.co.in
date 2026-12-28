@@ -53,7 +53,8 @@ function draw() {
 }
 // ---- plan comparison for the district (or state)
 function compare() {
-  const base = S.dist ? M.base[S.dist] : M.base.__state__;
+  const base = M.base && (S.dist ? M.base[S.dist] : M.base.__state__);
+  if (!base) { $('cmp').innerHTML = '<p class="r">The data files on this site are older than the page code. Upload the data folder from the same update.</p>'; return; }
   const T = {}; M.plans.forEach((p) => T[p.key] = AP.seatTest(ACS[p.key].filter((r) => !S.dist || r[3] === S.dist).map((r) => r[9]), base));
   AP.officialRow(T.P0, base);
   const byPlan = (k) => ACS[k].filter((r) => !S.dist || r[3] === S.dist).map((r) => r[9]), base0 = byPlan('P0');
