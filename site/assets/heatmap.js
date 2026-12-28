@@ -45,11 +45,11 @@ function mandalsOf(d) { const s = new Set(); B.v.forEach((v) => { if (B.D[v[1]] 
 async function draw() {
   [...$('lvl').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === S.lvl));
   [...$('unit').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === S.unit));
-  $('fu').style.display = S.lvl === 'mand' ? 'none' : ''; $('fd').style.display = S.lvl === 'state' ? 'none' : ''; $('fm').style.display = S.lvl === 'mand' ? '' : 'none';
+  $('fu').style.display = S.lvl === 'dist' ? '' : 'none'; $('fd').style.display = S.lvl === 'state' ? 'none' : ''; $('fm').style.display = S.lvl === 'mand' ? '' : 'none';
   if (S.lvl === 'mand') { const ms = mandalsOf(S.dist); if (!ms.includes(S.mand)) S.mand = ms[0]; $('mand').innerHTML = ms.map((m) => `<option>${esc(m)}</option>`).join(''); $('mand').value = S.mand; }
   $('grid').innerHTML = '<p class="loading">Drawing…</p>';
   try {
-    if (S.lvl === 'state') S.unit === 'ac' ? drawStateAC() : drawStateMandal();
+    if (S.lvl === 'state') drawStateAC();
     else if (S.lvl === 'dist') S.unit === 'ac' ? await drawDistAC() : await drawDistMandal();
     else await drawVillages();
   } catch (e) { $('grid').innerHTML = `<p class="r">${esc(e.message)}</p>`; }
@@ -73,15 +73,6 @@ function drawStateAC() {
     return card(l, `${ACS[p].length} seats · YSRCP won 3 / 2 / 1 / 0 times`, seatTally(ACS[p]), svgOf(pr, paths + `<path d="${dl}" fill="none" stroke="#222" stroke-width=".8"/>`)); }).join('');
   $('grid').innerHTML = `<div class="hv">${html}</div><p class="note">Click a seat to open its district.</p>`; hook('seat');
 }
-// ---- state, by mandal (the same mandal colours under every plan; each plan's seat borders on top)
-function drawStateMandal() {
-  const fs = topojson.feature(MTOPO, MTOPO.objects.m).features, pr = AP.projFor(fs, 420);
-  const fill = fs.map((f) => { const r = MR.get(f.properties.k); return `<path class="f" data-m="${esc(f.properties.k)}" d="${AP.pathOf(f.geometry, pr)}" fill="${colW(r ? r.wins : null)}" stroke="#fff" stroke-width=".2"/>`; }).join('');
-  const w = mandTally(fs.map((f) => f.properties.k));
-  const html = PLANS.map(([p, l]) => { const sl = AP.linesOf(topojson.mesh(STATE, STATE.objects['ac_' + p], (a, b) => a !== b), pr);
-    return card(l, `${fs.length} mandals · YSRCP won 3 / 2 / 1 / 0 times · ${ACS[p].length} seat borders`, w, svgOf(pr, fill + `<path d="${sl}" fill="none" stroke="#111" stroke-width=".5"/>`)); }).join('');
-  $('grid').innerHTML = `<div class="hv">${html}</div><p class="note">Click a mandal to see its villages.</p>`; hook('mand');
-}
 // ---- district, by AC
 async function drawDistAC() {
   const topo = await dtopo(), obj = topo.objects.v, fs = topojson.feature(topo, obj).features, pr = AP.projFor(fs, 420);
@@ -91,23 +82,21 @@ async function drawDistAC() {
     let paths = '', labs = '';
     groups.forEach((gs, k) => { const g = topojson.merge(topo, gs), r = byNo.get(k), x = r && sres(r), on = S.sel && S.sel.p === p && S.sel.k === k;
       paths += `<path class="f" data-p="${p}" data-k="${k}" d="${AP.pathOf(g, pr)}" fill="${colW(x ? x.wins : null)}" stroke="${on ? '#e63946' : '#111'}" stroke-width="${on ? 3 : 1.2}"/>`;
-      const c = AP.centroid(g, pr); if (c && r) labs += `<text x="${c[0].toFixed(0)}" y="${c[1].toFixed(0)}" text-anchor="middle" style="font-size:10px;font-weight:800;stroke-width:2.5px">${rows.indexOf(r) + 1}</text>`; });
+      const c = AP.centroid(g, pr); if (c && r) labs += `<text x="${c[0].toFixed(0)}" y="${c[1].toFixed(0)}" text-anchor="middle" style="font-size:8.5px;font-weight:700;stroke-width:2.5px">${esc(r[1])}</text>`; });
     return card(l, `${rows.length} seats · YSRCP won 3 / 2 / 1 / 0 times`, seatTally(rows), svgOf(pr, paths + labs)); }).join('');
-  $('grid').innerHTML = `<div class="hv">${html}</div><p class="note">Numbers = the seat's number inside the district. Click a seat for its results.</p>`; hook('seat');
+  $('grid').innerHTML = `<div class="hv">${html}</div><p class="note">Click a seat for its results.</p>`; hook('seat');
 }
 // ---- district, by mandal (each plan's seat borders on top)
 async function drawDistMandal() {
   const topo = await dtopo(), obj = topo.objects.v, pr = AP.projFor(topojson.feature(topo, obj).features, 420);
   const pre = S.dist + '|', mf = topojson.feature(MTOPO, {type: 'GeometryCollection', geometries: MTOPO.objects.m.geometries.filter((g) => g.properties.k.startsWith(pre))}).features;
   const fill = mf.map((f) => { const r = MR.get(f.properties.k); return `<path class="f" data-m="${esc(f.properties.k)}" d="${AP.pathOf(f.geometry, pr)}" fill="${colW(r ? r.wins : null)}" stroke="#fff" stroke-width=".6"/>`; }).join('');
+  const mlabs = mf.map((f) => { const c = AP.centroid(f.geometry, pr); return c ? `<text x="${c[0].toFixed(0)}" y="${c[1].toFixed(0)}" text-anchor="middle" style="font-size:6.5px;font-weight:600;stroke-width:2px">${esc(f.properties.k.split('|')[1])}</text>` : ''; }).join('');
   const w = mandTally(mf.map((f) => f.properties.k));
   const outer = AP.linesOf(topojson.mesh(topo, obj, (a, b) => a === b), pr);
   const html = PLANS.map(([p, l]) => { const vp = VP[p], sl = AP.linesOf(topojson.mesh(topo, obj, (a, b) => a !== b && vp[a.properties.i] !== vp[b.properties.i]), pr);
-    const rows = ACS[p].filter((r) => r[3] === S.dist), idx = new Map(rows.map((r, j) => [r[0], j + 1])), groups = new Map();
-    obj.geometries.forEach((g) => { const k = vp[g.properties.i]; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(g); });
-    let labs = ''; groups.forEach((gs, k) => { const c = AP.centroid(topojson.merge(topo, gs), pr); if (c && idx.has(k)) labs += `<text x="${c[0].toFixed(0)}" y="${c[1].toFixed(0)}" text-anchor="middle" style="font-size:11px;font-weight:800;stroke-width:3px">${idx.get(k)}</text>`; });
-    return card(l, `${mf.length} mandals · YSRCP won 3 / 2 / 1 / 0 times`, w, svgOf(pr, fill + `<path d="${sl}" fill="none" stroke="#111" stroke-width="1.8"/><path d="${outer}" fill="none" stroke="#111" stroke-width="1.2"/>` + labs)); }).join('');
-  $('grid').innerHTML = `<div class="hv">${html}</div><p class="note">Thick lines = seat borders; numbers = the seat's number inside the district. Click a mandal to see its villages.</p>`; hook('mand');
+    return card(l, `${mf.length} mandals · YSRCP won 3 / 2 / 1 / 0 times`, w, svgOf(pr, fill + `<path d="${sl}" fill="none" stroke="#111" stroke-width="1.8"/><path d="${outer}" fill="none" stroke="#111" stroke-width="1.2"/>` + mlabs)); }).join('');
+  $('grid').innerHTML = `<div class="hv">${html}</div><p class="note">Thick lines = seat borders. Click a mandal to see its villages.</p>`; hook('mand');
 }
 // ---- one mandal, by village
 async function drawVillages() {
@@ -156,7 +145,7 @@ function detail() {
   const x = sres(r);
   el.innerHTML = `<div class="card"><h2>${esc(PLANS.find((q) => q[0] === S.sel.p)[1])} · ${esc(r[1])} ${r[2] ? `<span class="tag res">${r[2]}</span>` : ''}</h2><p class="note">${esc(r[3])} · ${fmt(r[4])} people · ${esc(String(r[8] || ''))}</p>
   <table><thead><tr><th></th>${x.yrs.map((d) => `<th class="n">${d.y}</th>`).join('')}<th>Wins of 3</th></tr></thead><tbody>
-  <tr><td>YSRCP / Alliance</td>${x.yrs.map((d) => `<td class="n">${pct(d.Y)} / ${pct(d.A)}</td>`).join('')}<td rowspan="2">${AP.winChip(x.wins)}</td></tr>
+  <tr><td>YSRCP / Alliance</td>${x.yrs.map((d) => `<td class="n">${pct(d.Y)} / ${pct(d.A)}</td>`).join('')}<td rowspan="2">${AP.winChip(x.wins)}<br><span class="note">Model C score ${AP.cFmt(x.cScore)}</span> ${AP.leanTag(x.modelC)}</td></tr>
   <tr><td>Lead (points)</td>${x.yrs.map((d) => `<td class="n">${sgn(d.Y - d.A)}</td>`).join('')}</tr></tbody></table></div>`;
 }
 })();

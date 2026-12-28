@@ -6,9 +6,9 @@
 <title>AP Delimitation 2026 · AC builder & checker</title>
 <meta name="claude:search" content="A dashboard for redrawing Andhra Pradesh assembly constituencies from village data. It compares delimitation plans with maps, tables and seat-by-seat results for 2014, 2019 and 2024, and has a tool for drawing your own constituencies. Also known as a delimitation or redistricting map viewer.">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="assets/common.css?v=20261228f">
-<script src="config.js?v=20261228f"></script>
-<script src="assets/common.js?v=20261228f"></script>
+<link rel="stylesheet" href="assets/common.css?v=20261228h">
+<script src="config.js?v=20261228h"></script>
+<script src="assets/common.js?v=20261228h"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#ffffff;--panel:#eef1f4;--ink:#101418;--mute:#59626b;--line:#d6dce1;--y:#1f5fa8;--a:#c98a00;--n:#4a5560;--ok:#1f9d55;--bad:#c0392b}
@@ -291,7 +291,7 @@ function renderSaved(){
      `<h3 style="font-size:16px;margin-top:10px">Margins of your seats</h3><table><thead><tr><th></th><th class="n">2014</th><th class="n">2019</th><th class="n">2024</th></tr></thead><tbody><tr><td>strong · edge · weak · very weak</td>${C.map(AP.mCountCell).join('')}</tr></tbody></table><div class="legend" style="margin-top:6px">${AP.mLegend()}</div>`})():'<div class="note" style="margin-top:6px">The district verdict appears when every village is in a seat.</div>');
   $('saved').innerHTML='<thead><tr><th>Seat</th><th class="n">People</th><th class="n">Dev %</th><th>Rules</th><th>Reserved?</th><th class="n">YSRCP avg</th><th class="n">Alliance avg</th><th class="n">Margin 2014</th><th class="n">Margin 2019</th><th class="n">Margin 2024</th><th>Model A / B / C</th></tr></thead><tbody>'+
    R.map(({a,r})=>{const x=r.r,rules=[Math.abs(r.dev)<=10?'':'population',r.parts===1?'':'not connected',r.encl?'cuts off villages':'',r.dists.length===1?'':'crosses district',r.span>D.spanP[1]?'too long':''].filter(Boolean);
-     return `<tr data-no="${a.no}" class="${cur.edit&&cur.orig===a.no?'sel':''}"><td style="white-space:nowrap"><b>${a.no}</b> ${esc(a.name)}</td><td class="n">${fmt(r.pop)}</td><td class="n ${Math.abs(r.dev)>10?'r':''}">${r.dev.toFixed(1)}</td><td class="${rules.length?'r':r.strictParts>1?'w':'g'}">${rules.length?esc(rules.join(', ')):r.strictParts>1?'! gap '+r.gapKm.toFixed(1)+' km':'✓ all met'}</td><td>${r.likely==='General'?'':esc(r.likely)}</td><td class="n">${x?x.avgY.toFixed(1)+'%':'–'}</td><td class="n">${x?x.avgA.toFixed(1)+'%':'–'}</td>${AP.mCells(x)}<td>${x?`A ${AP.tag(x.modelA0)}<br>B ${AP.tag(x.modelB)}<br>C ${AP.winChip(x.wins)}`:''}</td></tr>`}).join('')+'</tbody>';renderSavedCaste(list);
+     return `<tr data-no="${a.no}" class="${cur.edit&&cur.orig===a.no?'sel':''}"><td style="white-space:nowrap"><b>${a.no}</b> ${esc(a.name)}</td><td class="n">${fmt(r.pop)}</td><td class="n ${Math.abs(r.dev)>10?'r':''}">${r.dev.toFixed(1)}</td><td class="${rules.length?'r':r.strictParts>1?'w':'g'}">${rules.length?esc(rules.join(', ')):r.strictParts>1?'! gap '+r.gapKm.toFixed(1)+' km':'✓ all met'}</td><td>${r.likely==='General'?'':esc(r.likely)}</td><td class="n">${x?x.avgY.toFixed(1)+'%':'–'}</td><td class="n">${x?x.avgA.toFixed(1)+'%':'–'}</td>${AP.mCells(x)}<td>${x?`A ${AP.tag(x.modelA0)}<br>B ${AP.tag(x.modelB)}<br>C ${AP.tag(x.modelC)} <span class="note">${AP.cFmt(x.cScore)}</span>`:''}</td></tr>`}).join('')+'</tbody>';renderSavedCaste(list);
 }
 function renderSavedCaste(list){const NG=MM.castes.length,tot=new Float64Array(NG);let TP=0;const vec=a=>{const t=new Float64Array(NG);let P=0;a.v.forEach(i=>{const row=VC.rows[VC.v[i]],p=V[i][5];P+=p;for(let g=0;g<NG;g++)t[g]+=p*row[g]/1000});return {t,P}};
   const S2=list.map(a=>({a,...vec(a)}));S2.forEach(o=>{o.t.forEach((x,g)=>tot[g]+=x);TP+=o.P});

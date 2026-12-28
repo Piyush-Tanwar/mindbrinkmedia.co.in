@@ -30,15 +30,14 @@ const vVotes = (i) => { const v = B.v[i]; return [v[10], v[11], v[12] - v[10] - 
 function colourOf(r, no) {
   if (S.col === 'plan') return AP.PAL[no % AP.PAL.length];
   if (!r) return '#e3e6ea';
-  if (S.col === 'A') return AP.LC[r.modelA0]; if (S.col === 'B') return AP.LC[r.modelB]; if (S.col === 'C') return r.wins == null ? '#e3e6ea' : AP.WCOL[r.wins];
+  if (S.col === 'A') return AP.LC[r.modelA0]; if (S.col === 'B') return AP.LC[r.modelB]; if (S.col === 'C') return AP.LC[r.modelC];
   if (S.col[0] === 'm') { const m = AP.marg(r)[['14', '19', '24'].indexOf(S.col.slice(1))]; return m ? AP.mColor(m.c) : '#e3e6ea'; }
   const y = r.yrs.find((d) => d.y === '20' + S.col.slice(1)); return y ? AP.LC[y.win] : '#e3e6ea';
 }
 function legend() {
   if (S.col === 'plan') return '<span class="note">Each colour = one seat. Thick lines = seat borders.</span>';
-  if (S.col === 'C') return AP.wLegend();
   if (S.col[0] === 'm') return AP.mLegend() + (S.lvl === 'm' && S.dist ? '<span class="note">Coloured by each mandal\'s own result; dashed lines = mandals.</span>' : '');
-  const L = S.col === 'A' || S.col === 'B' ? [['YSRCP', 'Biased to YSRCP'], ['Alliance', 'Biased to Alliance'], ['Neutral', 'Neutral']] : [['YSRCP', 'YSRCP won'], ['Alliance', 'Alliance won'], ['Others', 'Others won']];
+  const L = S.col === 'A' || S.col === 'B' || S.col === 'C' ? [['YSRCP', 'Biased to YSRCP'], ['Alliance', 'Biased to Alliance'], ['Neutral', 'Neutral']] : [['YSRCP', 'YSRCP won'], ['Alliance', 'Alliance won'], ['Others', 'Others won']];
   return L.map(([k, t]) => `<span><i style="background:${AP.LC[k]}"></i>${t}</span>`).join('') + (S.lvl === 'm' && S.dist ? '<span class="note">Coloured by each mandal\'s own result; dashed lines = mandals.</span>' : '');
 }
 function draw() {
@@ -68,7 +67,7 @@ function compare() {
     return `<tr class="click ${p.key === S.plan ? 'sel' : ''}" data-p="${p.key}"><td><b>${esc(ex && S.dist ? 'Existing 2008 seats' : p.label)}</b></td><td class="n">${t.yrs[0].n}</td>${t.yrs.map((d) => `<td class="n">${ex ? d.Y + ' / ' + d.A : AP.seatCell ? '' : ''}${ex ? '' : cellHTML(d)}</td>`).join('')}<td>${ex ? '<span class="note">the benchmark</span>' : AP.verdictTag(t.verdict)}</td></tr>`; }).join('')}</tbody></table></div>
   <p class="note">${AP.TESTNOTE}${S.dist ? '' : ' Whole state: existing = all 175 seats.'} Coloured numbers are outside the fair range. Click a row to open that plan.</p>
   <h3 style="margin:14px 0 6px">Model A, B and C ${S.dist ? 'in ' + esc(S.dist) : '(whole state)'}</h3>
-  <div><b>Model A</b><div class="tbl" style="max-height:none">${AP.modelTable(byPlan, M.plans, base0, 'A', labOf)}</div></div><div style="margin-top:10px"><b>Model B</b><div class="tbl" style="max-height:none">${AP.modelTable(byPlan, M.plans, base0, 'B', labOf)}</div></div><div style="margin-top:10px"><b>Model C</b> <span class="note">(seats won 2 or 3 times by each side)</span><div class="tbl" style="max-height:none">${AP.modelTable(byPlan, M.plans, base0, 'C', labOf)}</div></div>
+  <div><b>Model A</b><div class="tbl" style="max-height:none">${AP.modelTable(byPlan, M.plans, base0, 'A', labOf)}</div></div><div style="margin-top:10px"><b>Model B</b><div class="tbl" style="max-height:none">${AP.modelTable(byPlan, M.plans, base0, 'B', labOf)}</div></div><div style="margin-top:10px"><b>Model C</b> <span class="note">(margins added up + win rate; 0.70+ YSRCP, 0.40 or less Alliance)</span><div class="tbl" style="max-height:none">${AP.modelTable(byPlan, M.plans, base0, 'C', labOf)}</div></div>
   <p class="note">${AP.MODELNOTE()}</p>
   <h3 style="margin:14px 0 6px">Margins: every plan ${S.dist ? 'in ' + esc(S.dist) : '(whole state)'}</h3>
   <div class="legend">${AP.mLegend()}</div>
@@ -196,11 +195,11 @@ function table() {
   $('th').textContent = `Seats (${rows.length})`;
   const cols = {no: (o) => o.r[0], name: (o) => o.r[1], dist: (o) => o.r[3], pop: (o) => o.r[4], y: (o) => o.x ? o.x.avgY : -1, a: (o) => o.x ? o.x.avgA : -1, pc: (o) => o.r[10], m14: (o) => ml(o, 0), m19: (o) => ml(o, 1), m24: (o) => ml(o, 2)};
   const render = () => { $('tbl').querySelector('tbody').innerHTML = TR.map(({r, x}) => `<tr class="click ${r[0] === S.sel ? 'sel' : ''}" data-no="${r[0]}"><td class="n">${r[0]}</td><td><b>${esc(r[1])}</b>${r[2] ? ` <span class="tag res">${r[2]}</span>` : ''}</td>${S.dist ? '' : `<td>${esc(r[3])}</td>`}<td class="n">${fmt(r[4])}${r[7] == null ? '' : ` <span class="note">(${sgn(r[7])}%)</span>`}</td><td style="min-width:230px">${mandChips(r[0])}</td>
-    <td class="n">${x ? pct(x.avgY) : '–'}</td><td class="n">${x ? pct(x.avgA) : '–'}</td>${AP.mCells(x)}<td>${x ? AP.leanTag(x.modelA0) : ''}</td><td>${x ? AP.leanTag(x.modelB) : ''}</td><td style="white-space:nowrap">${x ? AP.winChip(x.wins) : ''}</td></tr>`).join(''); };
+    <td class="n">${x ? pct(x.avgY) : '–'}</td><td class="n">${x ? pct(x.avgA) : '–'}</td>${AP.mCells(x)}<td>${x ? AP.leanTag(x.modelA0) : ''}</td><td>${x ? AP.leanTag(x.modelB) : ''}</td><td style="white-space:nowrap">${x ? AP.leanTag(x.modelC) + ' <span class="note">' + AP.cFmt(x.cScore) + '</span>' : ''}</td></tr>`).join(''); };
   $('tbl').innerHTML = `<thead><tr><th class="n" data-k="no">AC</th><th data-k="name">Name</th>${S.dist ? '' : '<th data-k="dist">District</th>'}<th class="n" data-k="pop">People</th><th>Mandals <span class="note">(click for villages)</span></th><th class="n" data-k="y">YSRCP (avg)</th><th class="n" data-k="a">Alliance (avg)</th><th class="n" data-k="m14">Margin 2014</th><th class="n" data-k="m19">Margin 2019</th><th class="n" data-k="m24">Margin 2024</th><th>Model A</th><th>Model B</th><th>Model C</th></tr></thead><tbody></tbody>`;
   AP.sortable($('tbl'), TR, cols, render); render();
   $('tbl').querySelector('tbody').onclick = (e) => { const tr = e.target.closest('tr[data-no]'); if (!tr) return; const r = acRow(+tr.dataset.no); if (!S.dist) S.dist = r[3]; S.sel = r[0]; S.selM = null; draw(); $('det').scrollIntoView({behavior: 'smooth', block: 'nearest'}); };
-  $('dl').onclick = () => AP.download(`AC_${S.plan}${S.dist ? '_' + S.dist : ''}.csv`, AP.csv([['AC No', 'AC Name', 'Reserved', 'District', 'Population', 'Deviation %', 'Mandals', 'YSRCP 2014 %', 'Alliance 2014 %', 'YSRCP 2019 %', 'Alliance 2019 %', 'YSRCP 2024 %', 'Alliance 2024 %', 'YSRCP avg %', 'Alliance avg %', 'YSRCP lead 2014', 'YSRCP lead 2019', 'YSRCP lead 2024', 'Model A', 'Model B', 'Model C (YSRCP wins of 3)']].concat(TR.map(({r, x}) => [r[0], r[1], r[2], r[3], r[4], r[7], r[8], ...(x ? [0, 1, 2].flatMap((k) => x.yrs[k] ? [x.yrs[k].Y.toFixed(1), x.yrs[k].A.toFixed(1)] : ['', '']) : ['', '', '', '', '', '']), x ? x.avgY.toFixed(1) : '', x ? x.avgA.toFixed(1) : '', ...AP.marg(x).map((m) => m ? m.l.toFixed(1) : ''), x ? x.modelA0 : '', x ? x.modelB : '', x ? x.wins : '']))));
+  $('dl').onclick = () => AP.download(`AC_${S.plan}${S.dist ? '_' + S.dist : ''}.csv`, AP.csv([['AC No', 'AC Name', 'Reserved', 'District', 'Population', 'Deviation %', 'Mandals', 'YSRCP 2014 %', 'Alliance 2014 %', 'YSRCP 2019 %', 'Alliance 2019 %', 'YSRCP 2024 %', 'Alliance 2024 %', 'YSRCP avg %', 'Alliance avg %', 'YSRCP lead 2014', 'YSRCP lead 2019', 'YSRCP lead 2024', 'Model A', 'Model B', 'Model C', 'Model C score']].concat(TR.map(({r, x}) => [r[0], r[1], r[2], r[3], r[4], r[7], r[8], ...(x ? [0, 1, 2].flatMap((k) => x.yrs[k] ? [x.yrs[k].Y.toFixed(1), x.yrs[k].A.toFixed(1)] : ['', '']) : ['', '', '', '', '', '']), x ? x.avgY.toFixed(1) : '', x ? x.avgA.toFixed(1) : '', ...AP.marg(x).map((m) => m ? m.l.toFixed(1) : ''), x ? x.modelA0 : '', x ? x.modelB : '', x ? x.modelC : '', x && x.cScore != null ? x.cScore.toFixed(2) : '']))));
 }
 function mandals() {
   if (!S.dist) { $('msec').style.display = 'none'; return; } $('msec').style.display = '';
