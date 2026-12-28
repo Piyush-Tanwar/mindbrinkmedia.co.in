@@ -28,8 +28,8 @@ function init() {
    <div class="fld"><span>Show</span><div class="seg" id="lvl"><button data-v="dist">District</button><button data-v="ac">AC</button><button data-v="mand">Mandal</button></div></div>
    <label class="fld"><span>District</span><select id="dist">${M.districts.map((d) => `<option>${esc(d.name)}</option>`).join('')}</select></label>
    <label class="fld" id="fm"><span>Mandal</span><select id="mand"></select></label></div>
-  <div class="legend">${AP.wLegend()}<span class="note">grey = no polling booth of its own</span></div>
-  <p class="note" id="lvlnote"></p>
+   <div class="legend">${AP.wLegend()}</div>
+  
   <div id="grid"></div>
   <section class="sec" id="dsec"></section>`;
   S.dist = M.districts[0].name; $('dist').value = S.dist;
@@ -42,11 +42,11 @@ const dobj = () => M.districts.find((d) => d.name === S.dist);
 async function dtopo() { const d = dobj(); try { return GEO[d.slug] || (GEO[d.slug] = await AP.get(`geo/d/${d.slug}.json`)); } catch (e) { delete GEO[d.slug]; throw new Error(`The district map file geo/d/${d.slug}.enc could not be opened.`); } }
 function mandalsOf(d) { const s = new Set(); B.v.forEach((v) => { if (B.D[v[1]] === d) s.add(v[2]); }); return [...s].sort(); }
 const NOTE = {dist: 'Each seat coloured by how many of 2014, 2019 and 2024 YSRCP won it. Click a seat for its results.',
-  ac: 'Every village coloured by how many of the three YSRCP won there, with each plan\'s seat borders on top: you can see which strong and weak villages each seat takes in. Click a village to open its mandal.',
+  ac: '',
   mand: 'The mandal\'s villages coloured by how many of the three YSRCP won there, with each plan\'s seat borders. The table below has every village, year by year.'};
 async function draw() {
   [...$('lvl').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === S.lvl));
-  $('fm').style.display = S.lvl === 'mand' ? '' : 'none'; $('lvlnote').textContent = NOTE[S.lvl];
+  $('fm').style.display = S.lvl === 'mand' ? '' : 'none'; 
   if (S.lvl === 'mand') { const ms = mandalsOf(S.dist); if (!ms.includes(S.mand)) S.mand = ms[0]; $('mand').innerHTML = ms.map((m) => `<option>${esc(m)}</option>`).join(''); $('mand').value = S.mand; }
   $('grid').innerHTML = '<p class="loading">Drawing…</p>';
   try { if (S.lvl === 'dist') await drawSeats(); else await drawVillages(); } catch (e) { $('grid').innerHTML = `<p class="r">${esc(e.message)}</p>`; }
@@ -83,7 +83,7 @@ async function drawVillages() {
     geoms.forEach((g) => { const k = vp[g.properties.i]; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(g); });
     let labs = ''; groups.forEach((gs, k) => { const c = AP.centroid(topojson.merge(topo, gs), pr); if (c && idx.has(k)) labs += `<text x="${c[0].toFixed(0)}" y="${c[1].toFixed(0)}" text-anchor="middle" style="font-size:11px;font-weight:800;stroke-width:3px">${idx.get(k)}</text>`; });
     return `<div class="hc big"><div class="hh">${l}</div><svg viewBox="-4 -4 ${pr.W + 8} ${pr.H + 8}">${fill}<path d="${mandl}" fill="none" stroke="#555" stroke-width=".7" stroke-dasharray="3 2"/><path d="${seat}" fill="none" stroke="#111" stroke-width="1.8"/><path d="${outer}" fill="none" stroke="#111" stroke-width="1.2"/>${labs}</svg></div>`; }).join('');
-  $('grid').innerHTML = `<p style="margin:8px 0 0">People living in villages YSRCP won 3 / 2 / 1 / 0 times: ${[3, 2, 1, 0].map((k) => `<span class="mchip" style="background:${AP.WCOL[k]}">${k} of 3: ${(100 * w[k] / (tp || 1)).toFixed(0)}%</span>`).join(' ')}</p>
+  $('grid').innerHTML = `<p style="margin:8px 0 0">villages YSRCP won 3 / 2 / 1 / 0 times: ${[3, 2, 1, 0].map((k) => `<span class="mchip" style="background:${AP.WCOL[k]}">${k} of 3: ${(100 * w[k] / (tp || 1)).toFixed(0)}%</span>`).join(' ')}</p>
   <div class="hv">${html}</div><p class="note">${S.lvl === 'mand' ? `${esc(S.mand)} mandal: ${geoms.length} villages.` : `${esc(S.dist)}: ${geoms.length} villages; dashed lines = mandals.`} Thick lines = seat borders; numbers = the seat's number inside the district.</p>`;
   hookVillages();
 }
