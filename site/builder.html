@@ -36,7 +36,7 @@ header p{color:var(--mute);margin:6px 0 0;max-width:80ch}
 </style>
 <header class="wrap">
 <h1>AC builder &amp; checker</h1>
-<p>Pick one of the 28 districts, open a present (2008) constituency, then tick whole mandals or single villages into a new seat. Each seat is checked against the delimitation rules (±10%, one district, one connected piece, nothing cut off), likely SC/ST reservation, Model A, Model B and caste make-up. Your work is kept in this browser only.</p>
+<p>Pick one of the 28 districts, open a present (2008) constituency, then tick whole mandals or single villages into a new seat. Each seat is checked against the delimitation rules (±10%, one district, one connected piece, nothing cut off), likely SC/ST reservation, results and caste make-up. When the whole district is drawn, its seat share is tested against the existing seats. Your work is kept in this browser only.</p>
 </header>
 <div class="wrap bar">
 <label for="dist" style="font-weight:600">District</label>
@@ -227,7 +227,7 @@ $('vill').onchange=e=>{const c=e.target.closest('input');if(!c)return;const i=+c
 const Phi=z=>{const t=1/(1+.2316419*Math.abs(z)),d=.3989423*Math.exp(-z*z/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p};
 function seatDist(ix){return seatNewDist(ix)}
 function seatNewDist(ix){const m={};ix.forEach(i=>m[V[i][1]]=(m[V[i][1]]||0)+V[i][5]);return +Object.entries(m).sort((a,b)=>b[1]-a[1])[0]?.[0]}
-function analyse(ixs){return AP.checkSeat(ixs,D,{mandTotals:AP.mandTotals(D)})}
+function analyse(ixs){return AP.checkSeat(ixs,D,{mandTotals:AP.mandTotals(D),useRef:dn=>(MM.newA||[]).includes(dn)})}
 const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
 const leanTag=l=>`<span class="lean" style="--c:${l==='Neutral'?'var(--n)':/YSRCP/.test(l)?'var(--y)':'var(--a)'}">${l}</span>`;
 function seatCaste(ix){const t=new Float64Array(MM.castes.length);let P=0;ix.forEach(i=>{const row=VC.rows[VC.v[i]],p=V[i][5];P+=p;for(let g=0;g<t.length;g++)t[g]+=p*row[g]/1000});
@@ -238,7 +238,7 @@ function renderCur(){
   $('cstats').innerHTML=[[fmt(r.pop),'people'],[(r.dev>0?'+':'')+r.dev.toFixed(1)+'%','from average'],[r.n,'villages / towns']].map(([b,s])=>`<div><b>${b}</b><small>${s}</small></div>`).join('');
   $('ccomp').textContent='Mandals: '+r.mands.join(', ');
   const c=seatCaste([...cur.v]);
-  $('cchk').innerHTML=AP.checkList(r,D).map(([k,i,t])=>`<li><span class="i ${k}">${i}</span><span>${esc(t)}</span></li>`).join('')+AP.modelLines(r.r)+
+  $('cchk').innerHTML=AP.checkList(r,D).map(([k,i,t])=>`<li><span class="i ${k}">${i}</span><span>${esc(t)}</span></li>`).join('')+`<li><span class="i">•</span><span>Winner 2014 / 2019 / 2024: ${r.r?r.r.yrs.map(d=>d.win).join(' / '):'–'}</span></li>`+(r.r?`<li><span class="i">±</span><span>YSRCP margin (lead over the strongest rival, points):<br>${AP.mChips(r.r)}</span></li>`+AP.modelLines(r.r):'')+
    `<li><span class="i">♦</span><span>Largest castes: ${c.top.slice(0,5).map(([g,p])=>esc(MM.castes[g])+' '+p.toFixed(1)+'%').join(', ')} · BC ${c.cat.BC.toFixed(0)}% SC ${c.cat.SC.toFixed(0)}% ST ${c.cat.ST.toFixed(0)}% OC ${c.cat.OC.toFixed(0)}%</span></li>`;
 }
 // ---- map
@@ -281,18 +281,15 @@ function renderSaved(){
   const R=list.map(a=>({a,r:analyse(a.v)}));
   const dn=D.D[dist],BN=D.bench[dn],placed=districtIdx().filter(i=>owner.has(i)),all=districtIdx();
   const pp=placed.reduce((s,i)=>s+V[i][5],0),tp=all.reduce((s,i)=>s+V[i][5],0),done=placed.length===all.length;
-  const cnt=rows=>{const o={aY:0,aA:0,bY:0,bA:0,w:0};rows.forEach(x=>{if(!x)return;if(x.modelA==='YSRCP')o.aY++;if(x.modelA==='Alliance')o.aA++;if(x.modelB==='YSRCP')o.bY++;if(x.modelB==='Alliance')o.bA++;if(x.avgWin==='YSRCP')o.w++});return o};
-  const me=cnt(R.map(x=>x.r.r));
-  const ranks=['R1','R2','R3','R4','R5','R6'].map(p=>cnt(ACS[p].filter(r=>r[3]===dn).map(r=>AP.res(r[9]))));
-  const rng=f=>{const a=ranks.map(f);return [Math.min(...a),Math.max(...a)]};
-  const verd=(v,[lo,hi])=>v>hi?'YSRCP':v<lo?'Alliance':'Neutral';
-  const [wl,wh]=rng(o=>o.w),[al,ah]=rng(o=>o.aY-o.aA),[bl,bh]=rng(o=>o.bY-o.bA);
   const bad=R.filter(x=>Math.abs(x.r.dev)>10||x.r.parts>1||x.r.encl||x.r.dists.length>1).length;
   $('dsum').innerHTML=`<h3>${esc(dn)}</h3><div>${list.length} of ${BN.seats} seats drawn · ${Math.round(100*pp/tp)}% of people placed${bad?` · <span class="r"><b>${bad} seats break a rule</b></span>`:''}</div>`+
-   (done?`<div style="margin-top:8px">YSRCP leads ${me.w} of ${R.length} on the 3-election average (Ranks 1–6: ${wl===wh?wl:wl+'–'+wh}; most tilted maps ${BN.bestA}–${BN.bestY}) ${AP.favTag(verd(me.w,[wl,wh]))}<br>Model A: YSRCP-biased ${me.aY}, Alliance-biased ${me.aA} (net ${me.aY-me.aA}; Ranks 1–6 ${al===ah?al:al+' to '+ah})<br>Model B: YSRCP-biased ${me.bY}, Alliance-biased ${me.bA} (net ${me.bY-me.bA}; Ranks 1–6 ${bl===bh?bl:bl+' to '+bh})<div class="note">${AP.PACK}</div></div>`:'<div class="note" style="margin-top:6px">The district verdict appears when every village is in a seat.</div>');
-  $('saved').innerHTML='<thead><tr><th>Seat</th><th class="n">People</th><th class="n">Dev %</th><th>Rules</th><th>Reserved?</th><th class="n">YSRCP avg</th><th class="n">Alliance avg</th><th>Model A</th><th>Model B</th></tr></thead><tbody>'+
+   (done?(()=>{const L=R.map(x=>x.r.votes),B0=ACS.P0.filter(q=>q[3]===dn).map(q=>q[9]),TA=AP.modelTest(L,B0,'A'),TB=AP.modelTest(L,B0,'B'),C=AP.mCount(R.map(x=>x.r.r)),mt=(T,k)=>T.x[k]?`<b style="color:${(T.x[k]>0)===(k==='YSRCP')?'#1f5fa8':'#b87800'}">${T.c[k]}</b>`:T.c[k];
+     return `<h3 style="font-size:16px;margin-top:10px">2014 / 2019 / 2024 seat test: ${AP.verdictTag(AP.seatTest(L,MM.base[dn]).verdict)}</h3><div class="scroll">${AP.testTable(AP.seatTest(L,MM.base[dn]),'Your seats')}</div><p class="note">${AP.TESTNOTE}</p>`+
+     `<h3 style="font-size:16px;margin-top:10px">Model A and Model B</h3><div class="scroll"><table><thead><tr><th>Model</th><th class="n">Biased to YSRCP <span class="note">(fair)</span></th><th class="n">Biased to Alliance <span class="note">(fair)</span></th><th class="n">Neutral</th><th>Verdict</th></tr></thead><tbody>${[['Model A',TA],['Model B',TB]].map(([n,T])=>`<tr><td><b>${n}</b></td><td class="n">${mt(T,'YSRCP')} <span class="note">(${AP.rng(T.rng.YSRCP)})</span></td><td class="n">${mt(T,'Alliance')} <span class="note">(${AP.rng(T.rng.Alliance)})</span></td><td class="n">${T.c.Neutral}</td><td>${AP.verdictTag(T.verdict)}</td></tr>`).join('')}</tbody></table></div><p class="note">${AP.MODELNOTE()} Benchmark: the ${B0.length} existing seats of ${esc(dn)}.</p>`+
+     `<h3 style="font-size:16px;margin-top:10px">Margins of your seats</h3><table><thead><tr><th></th><th class="n">2014</th><th class="n">2019</th><th class="n">2024</th></tr></thead><tbody><tr><td>strong · edge · weak · very weak</td>${C.map(AP.mCountCell).join('')}</tr></tbody></table><div class="legend" style="margin-top:6px">${AP.mLegend()}</div>`})():'<div class="note" style="margin-top:6px">The district verdict appears when every village is in a seat.</div>');
+  $('saved').innerHTML='<thead><tr><th>Seat</th><th class="n">People</th><th class="n">Dev %</th><th>Rules</th><th>Reserved?</th><th class="n">YSRCP avg</th><th class="n">Alliance avg</th><th class="n">Margin 2014</th><th class="n">Margin 2019</th><th class="n">Margin 2024</th><th>Model A / B</th></tr></thead><tbody>'+
    R.map(({a,r})=>{const x=r.r,rules=[Math.abs(r.dev)<=10?'':'population',r.parts===1?'':'not connected',r.encl?'cuts off villages':'',r.dists.length===1?'':'crosses district',r.span>D.spanP[1]?'too long':''].filter(Boolean);
-     return `<tr data-no="${a.no}" class="${cur.edit&&cur.orig===a.no?'sel':''}"><td><b>${a.no}</b> ${esc(a.name)}</td><td class="n">${fmt(r.pop)}</td><td class="n ${Math.abs(r.dev)>10?'r':''}">${r.dev.toFixed(1)}</td><td class="${rules.length?'r':r.strictParts>1?'w':'g'}">${rules.length?esc(rules.join(', ')):r.strictParts>1?'! gap '+r.gapKm.toFixed(1)+' km':'✓ all met'}</td><td>${r.likely==='General'?'':esc(r.likely)}</td><td class="n">${x?x.avgY.toFixed(1)+'%':'–'}</td><td class="n">${x?x.avgA.toFixed(1)+'%':'–'}</td><td>${x?AP.leanTag(x.modelA):''}</td><td>${x?AP.leanTag(x.modelB):''}</td></tr>`}).join('')+'</tbody>';
+     return `<tr data-no="${a.no}" class="${cur.edit&&cur.orig===a.no?'sel':''}"><td style="white-space:nowrap"><b>${a.no}</b> ${esc(a.name)}</td><td class="n">${fmt(r.pop)}</td><td class="n ${Math.abs(r.dev)>10?'r':''}">${r.dev.toFixed(1)}</td><td class="${rules.length?'r':r.strictParts>1?'w':'g'}">${rules.length?esc(rules.join(', ')):r.strictParts>1?'! gap '+r.gapKm.toFixed(1)+' km':'✓ all met'}</td><td>${r.likely==='General'?'':esc(r.likely)}</td><td class="n">${x?x.avgY.toFixed(1)+'%':'–'}</td><td class="n">${x?x.avgA.toFixed(1)+'%':'–'}</td>${AP.mCells(x)}<td>${x?`A ${AP.tag(x.modelA0)}<br>B ${AP.tag(x.modelB)}`:''}</td></tr>`}).join('')+'</tbody>';
 }
 $('saved').onclick=e=>{const tr=e.target.closest('tr[data-no]');if(tr)editSeat(+tr.dataset.no)};
 // ---- export
@@ -301,7 +298,7 @@ $('cpy').onclick=()=>{const t=Object.values(ST.acs).sort((a,b)=>a.no-b.no).map(a
   return `${a.no} | ${a.name} | `+[...m.entries()].map(([k,c])=>{let tot=0;for(const v of V)if(v[2]===k&&v[1]===V[a.v[0]][1])tot++;return c<tot?k+' (part)':k}).join(', ')}).join('\n');
   navigator.clipboard.writeText(t).then(()=>$('load').textContent='Copied the seat list.',()=>$('load').textContent='Copy was blocked.')};
 $('exp').onclick=()=>{const ws=XLSX.utils.json_to_sheet(rowsForExport());const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'Villages');
-  const sum=Object.values(ST.acs).sort((a,b)=>a.no-b.no).map(a=>{const r=analyse(a.v),x=r.r;return {'AC No.':a.no,'AC Name':a.name,'District':D.D[r.d0],'Population':r.pop,'Deviation %':+r.dev.toFixed(2),'Connected':r.parts===1?'Yes':'No','Mandals':r.mands.join(', '),'Likely reservation':r.likely,'SC %':+r.scp.toFixed(1),'ST %':+r.stp.toFixed(1),'YSRCP avg %':x?+x.avgY.toFixed(1):'','Alliance avg %':x?+x.avgA.toFixed(1):'','Model A':x?x.modelA:'','Model B':x?x.modelB:''}});
+  const sum=Object.values(ST.acs).sort((a,b)=>a.no-b.no).map(a=>{const r=analyse(a.v),x=r.r;return {'AC No.':a.no,'AC Name':a.name,'District':D.D[r.d0],'Population':r.pop,'Deviation %':+r.dev.toFixed(2),'Connected':r.parts===1?'Yes':'No','Mandals':r.mands.join(', '),'Likely reservation':r.likely,'SC %':+r.scp.toFixed(1),'ST %':+r.stp.toFixed(1),'YSRCP avg %':x?+x.avgY.toFixed(1):'','Alliance avg %':x?+x.avgA.toFixed(1):'','Winner 2014':x?x.yrs[0].win:'','Winner 2019':x?x.yrs[1]?.win:'','Winner 2024':x?x.yrs[2]?.win:''}});
   XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(sum),'Seats');XLSX.writeFile(wb,'Draft_ACs.xlsx');$('load').textContent='Saved Draft_ACs.xlsx.'};
 }
 </script>
