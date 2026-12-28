@@ -84,7 +84,7 @@ window.AP = (() => {
   }
   // ---------- navigation ----------
   const PAGES = [['index.html', 'Summary'], ['plans.html', 'AC plans'], ['caste.html', 'Caste'], ['heatmap.html', 'Heatmaps'], ['builder.html', 'AC builder & checker']];
-  const VERSION = '28 Dec 2026 e';
+  const VERSION = '28 Dec 2026 f';
   function nav(active) {
     const h = document.createElement('header'); h.className = 'apnav';
     h.innerHTML = `<div class="wrap"><span class="brand">AP Delimitation 2026 <small style="font-weight:500;opacity:.65;font-size:11px">v ${VERSION}</small></span><nav>${PAGES.map(([u, t]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>${CFG.open ? '' : '<button class="out" id="ap-out">Log out</button>'}</div>`;
