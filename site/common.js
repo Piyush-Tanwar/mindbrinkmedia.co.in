@@ -44,9 +44,9 @@ window.AP = (() => {
   function get(name) {
     if (cache[name]) return cache[name];
     cache[name] = (async () => {
-      if (CFG.open) { const r = await fetch(name); if (!r.ok) throw new Error('Could not load ' + name); const d = await r.json(); return MODE === 'tdp' ? toTDP(name, d) : d; }
+      if (CFG.open) { const r = await fetch(name + '?v=' + VERSION); if (!r.ok) throw new Error('Could not load ' + name); const d = await r.json(); return MODE === 'tdp' ? toTDP(name, d) : d; }
       const k = await masterKey(); if (!k) throw new Error('locked');
-      const r = await fetch(name.replace(/\.json$/, '.enc')); if (!r.ok) throw new Error('Could not load ' + name);
+      const r = await fetch(name.replace(/\.json$/, '.enc') + '?v=' + VERSION); if (!r.ok) throw new Error('Could not load ' + name);
       const buf = await r.arrayBuffer();
       const pt = await crypto.subtle.decrypt({name: 'AES-GCM', iv: buf.slice(0, 12)}, k, buf.slice(12));
       const d = JSON.parse(await gunzipText(pt)); return MODE === 'tdp' ? toTDP(name, d) : d;
@@ -83,10 +83,11 @@ window.AP = (() => {
     walk(document.body); new MutationObserver((ms) => ms.forEach((m) => { m.addedNodes.forEach(walk); if (m.type === 'characterData') fix(m.target); })).observe(document.body, {childList: true, subtree: true, characterData: true});
   }
   // ---------- navigation ----------
-  const PAGES = [['index.html', 'Summary'], ['plans.html', 'AC plans'], ['caste.html', 'Caste'], ['support.html', 'Caste support'], ['heatmap.html', 'Heatmaps'], ['builder.html', 'AC builder & checker']];
+  const PAGES = [['index.html', 'Summary'], ['plans.html', 'AC plans'], ['caste.html', 'Caste'], ['heatmap.html', 'Heatmaps'], ['builder.html', 'AC builder & checker']];
+  const VERSION = '29 Dec 2026 c';
   function nav(active) {
     const h = document.createElement('header'); h.className = 'apnav';
-    h.innerHTML = `<div class="wrap"><span class="brand">AP Delimitation 2026</span><nav>${PAGES.map(([u, t]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>${CFG.open ? '' : '<button class="out" id="ap-out">Log out</button>'}</div>`;
+    h.innerHTML = `<div class="wrap"><span class="brand">AP Delimitation 2026 <small style="font-weight:500;opacity:.65;font-size:11px">v ${VERSION}</small></span><nav>${PAGES.map(([u, t]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>${CFG.open ? '' : '<button class="out" id="ap-out">Log out</button>'}</div>`;
     document.body.prepend(h);
     if (!CFG.open) $('ap-out').onclick = logout;
     const bar = document.createElement('div'); bar.className = 'apparty'; bar.dataset.keep = '1';
@@ -99,6 +100,8 @@ window.AP = (() => {
   // ---------- election models ----------
   // votes = [Y14,A14,O14,Y19,A19,O19,Y24,A24,O24]
   const YRS = ['2014', '2019', '2024'];
+  const C_HI = 0.70, C_LO = 0.40;
+  const cFmt = (x) => x == null ? '–' : (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(2);
   const bcut = () => +(localStorage.getItem('ap-bcut') || 1.5);
   // ref = shares of the same villages under their existing (2008) seats: [Y14,A14,Y19,A19,Y24,A24] in %
   // With ref, Model A compares the new seat with those old seats (±2 points = neutral; biased = a party gains and now leads).
@@ -127,10 +130,12 @@ window.AP = (() => {
     const m = yrs.map((d) => d.Y - d.A), mu = avg(m), sd = m.length > 1 ? Math.sqrt(m.reduce((s, x) => s + (x - mu) ** 2, 0) / (m.length - 1)) : 6;
     const pY = Phi(mu / Math.max(6, sd));
     const avgWin = avgY > avgA ? 'YSRCP' : 'Alliance';
-    // Model C: the side that won the seat 2 or 3 times out of 3
+    // Model C score = sum of YSRCP's margins (as fractions) over 2014, 2019, 2024 + YSRCP's win rate (0 to 1).
+    // Runs from about -0.9 to +2.2. 0.70 or more = leans YSRCP; 0.40 or less = leans Alliance; in between = neutral.
     const wY = yrs.filter((d) => d.win === 'YSRCP').length, nY = yrs.length, wins = nY ? Math.round(3 * wY / nY) : null;
-    const modelC = nY && wY / nY >= 2 / 3 - 1e-9 ? 'YSRCP' : nY && (nY - wY) / nY >= 2 / 3 - 1e-9 ? 'Alliance' : 'Neutral';
-    return {ref: R, yrs, avgY, avgA, avgO, modelA, modelA0, bY, bA, modelB, modelC, wins, pY, avgWin, rec: yrs.filter((d) => d.win === 'YSRCP').length + '/' + yrs.length};
+    const cScore = nY ? yrs.reduce((s, d) => s + (d.Y - d.A) / 100, 0) * 3 / nY + wY / nY : null;
+    const modelC = cScore == null ? 'Neutral' : cScore >= C_HI ? 'YSRCP' : cScore <= C_LO ? 'Alliance' : 'Neutral';
+    return {ref: R, yrs, avgY, avgA, avgO, modelA, modelA0, bY, bA, modelB, modelC, cScore, wins, pY, avgWin, rec: yrs.filter((d) => d.win === 'YSRCP').length + '/' + yrs.length};
   }
   const Phi = (z) => { const t = 1 / (1 + .2316419 * Math.abs(z)), d = .3989423 * Math.exp(-z * z / 2), p = d * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p; };
   const sumVotes = (rows, f) => { const s = [0, 0, 0, 0, 0, 0, 0, 0, 0]; rows.forEach((r) => f(r).forEach((x, i) => s[i] += +x || 0)); return s; };
@@ -220,7 +225,7 @@ window.AP = (() => {
       (r.ref ? `<li><span class="i">•</span><span><span class="note">Against the same villages' old seats: YSRCP ${pct(r.avgY)} (${sgn(r.ref.dY)}), Alliance ${pct(r.avgA)} (${sgn(r.ref.dA)}); old seats led by ${r.ref.oldLead}.</span></span></li>` : '');
     return a +
       `<li><span class="i">B</span><span>Model B: ${leanTag(r.modelB)} <span class="note">(score YSRCP ${r.bY.toFixed(2)}, Alliance ${r.bA.toFixed(2)}; ${bcut()} or more = biased)</span></span></li>` +
-      `<li><span class="i">C</span><span>Model C: ${winChip(r.wins)} ${leanTag(r.modelC)} <span class="note">(won by YSRCP ${r.rec}; 2 or 3 wins = leans to that side)</span></span></li>`;
+      `<li><span class="i">C</span><span>Model C: ${leanTag(r.modelC)} <span class="note">(score ${cFmt(r.cScore)} = margins ${cFmt(r.cScore - r.yrs.filter((d) => d.win === 'YSRCP').length / r.yrs.length)} + win rate ${r.rec}; ${C_HI.toFixed(2)} or more = YSRCP, ${C_LO.toFixed(2)} or less = Alliance)</span></span></li>`;
   }
   // Model C colours: how many of 2014, 2019, 2024 YSRCP won
   const WCOL = {3: '#7fb3e8', 2: '#8fd18a', 1: '#f7df7c', 0: '#f19a90'}, WNAME = {3: 'safe', 2: 'winnable', 1: 'battleground', 0: 'difficult'};
@@ -255,7 +260,7 @@ window.AP = (() => {
     t = t ?? tol(); const n = votesList.length, yrs = [];
     ['14', '19', '24'].forEach((y, k) => {
       let Y = 0, A = 0, vy = 0, va = 0, vt = 0;
-      votesList.forEach((v) => { const a = +v[3 * k] || 0, b = +v[3 * k + 1] || 0, c = +v[3 * k + 2] || 0; if (a > b && a > c) Y++; else if (b > a && b > c) A++; vy += a; va += b; vt += a + b + c; });
+      votesList.forEach((v) => { const a = +v[3 * k] || 0, b = +v[3 * k + 1] || 0, c = +v[3 * k + 2] || 0; if (a + b + c > 0) { if (a >= b) Y++; else A++; } vy += a; va += b; vt += a + b + c; });
       const [sY, sA, pY, pA] = base.yrs[y], eY = sY * n, eA = sA * n;
       const lo = (e) => Math.max(0, Math.floor(e + 1e-9) - t), hi = (e) => Math.min(n, Math.ceil(e - 1e-9) + t);
       const ex = (N, e) => N > hi(e) ? N - hi(e) : N < lo(e) ? N - lo(e) : 0;
@@ -318,7 +323,7 @@ window.AP = (() => {
     return out;
   }
   const mtCell = (T, k) => { const N = T.c[k], x = T.x[k]; return x ? `<b style="color:${x2c(x, k === 'YSRCP' ? 'Y' : 'A')}">${N}</b>` : N; };
-  const MODELNOTE = () => `Model A: a seat is biased to a side when that side's average vote over 2014, 2019 and 2024 is above 50%. Model B: a seat is biased to a side when the vote shares of the years it won add up to ${bcut()} or more (for example, two wins at 75% each). Model C: a seat leans to the side that won it 2 or 3 times out of 3. The plan is neutral when it has about as many biased seats of each side as the existing seats of the same area had (their share × number of seats, rounded down to rounded up). Coloured numbers are outside that range.`;
+  const MODELNOTE = () => `Model A: a seat is biased to a side when that side's average vote over 2014, 2019 and 2024 is above 50%. Model B: a seat is biased to a side when the vote shares of the years it won add up to ${bcut()} or more (for example, two wins at 75% each). Model C: score = YSRCP's margins over 2014, 2019 and 2024 added up (as fractions) + YSRCP's win rate; 0.70 or more leans YSRCP, 0.40 or less leans Alliance, in between is neutral. The plan is neutral when it has about as many biased seats of each side as the existing seats of the same area had (their share × number of seats, rounded down to rounded up). Coloured numbers are outside that range.`;
   function modelTable(rowsBy, plans, baseVotes, which, labelOf) {
     return `<table><thead><tr><th>Plan</th><th class="n">Seats</th><th class="n">Biased to YSRCP <span class="note">(fair)</span></th><th class="n">Biased to Alliance <span class="note">(fair)</span></th><th class="n">Neutral</th><th>Verdict</th></tr></thead><tbody>${plans.map((p) => {
       const T = modelTest(rowsBy(p.key), baseVotes, which), ex = p.key === 'P0';
@@ -343,6 +348,6 @@ window.AP = (() => {
   const CNAME = {S: 'strong', E: 'edge', W: 'weak', V: 'very weak'};
   const supChips = (x) => x ? ['cl', 'c', 'ch'].map((k, j) => `<span class="mchip" style="background:${MCOL[x[k]]}" title="${['low end', 'middle', 'high end'][j]}">${CNAME[x[k]]}</span>`).join(' ') : '';
   const resAC = (r) => res(r[9], undefined, r[14]);
-  return {YRS, WCOL, WNAME, winChip, wLegend, lseq, supSet, supSetCount, supportEst, supChips, CNAME, MCUT, MCAT, MCOL, mcat, marg, mColor, mCell, mCells, mChips, mLegend, mCount, mCountCell, modelTest, modelTable, MODELNOTE, testVerdict, rng, seatCell, MODE, officialRow, seatTest, verdictTag, baseFromRows, testTable, TESTNOTE, tolSeg, tolHook, winTags, tol, resAC, favours, favTag, PACK, CFG, $, esc, fmt, pct, sgn, avg, get, login, logout, guard, locked, nav, res, bcut, sumVotes, LC, tag, leanTag, safety, wasted, Phi,
+  return {C_HI, C_LO, cFmt, YRS, WCOL, WNAME, winChip, wLegend, lseq, supSet, supSetCount, supportEst, supChips, CNAME, MCUT, MCAT, MCOL, mcat, marg, mColor, mCell, mCells, mChips, mLegend, mCount, mCountCell, modelTest, modelTable, MODELNOTE, testVerdict, rng, seatCell, MODE, officialRow, seatTest, verdictTag, baseFromRows, testTable, TESTNOTE, tolSeg, tolHook, winTags, tol, resAC, favours, favTag, PACK, CFG, $, esc, fmt, pct, sgn, avg, get, login, logout, guard, locked, nav, res, bcut, sumVotes, LC, tag, leanTag, safety, wasted, Phi,
     projFor, pathOf, linesOf, centroid, walk, PAL, tip, seq, checkSeat, mandTotals, checkList, modelLines, yearTable, casteBars, sortable, csv, download};
 })();
